@@ -171,7 +171,7 @@
   "pi_email": "",
   "pi_affiliation": "Gastrointestinal Department, Hadassah Medical Center, Jerusalem, Israel, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 13,
+  "prev_score": "13",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The article describes a clinical technique for jejunostomy placement; it does not identify a specific molecule or target, nor link it to a disease, and it does not present a biochemical assay suitable for HTS.",
@@ -268,42 +268,31 @@
   "date": "2026 Nov 21",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43067474/",
   "source": "PubMed",
-  "score": 8,
-  "summary": "The paper critically examines the safety profile of finasteride, arguing that current medical education lacks sufficient independent evidence free from industry bias. It calls for enhanced continuing medical education to better inform clinicians and patients about potential risks.",
-  "opportunity": "Develop an AI-driven, evidence-based decision support platform that aggregates unbiased drug safety data to improve prescriber confidence and patient outcomes.",
+  "score": 3,
+  "summary": "The paper critiques current medical perspectives on the safety of finasteride, arguing that industry influence has potentially biased clinical education. It calls for a reassessment of side-effect profiles through independent, evidence-based scientific training for healthcare providers.",
+  "opportunity": "There is a potential market for independent clinical decision support tools and third-party safety data platforms that provide unbiased pharmacological assessments to clinicians.",
   "fields": [
-   "Clinical"
+   "Clinical",
+   "Other"
   ],
   "added_date": "2026-11-23",
   "score_breakdown": {
    "novelty": {
     "score": 2,
-    "reason": "The paper appears to be a socio-medical critique and an advocacy piece for educational reform rather than a presentation of new scientific discovery, novel data, or technological innovation. It focuses on the interpretation and communication of existing knowledge rather than generating groundbreaking prior art."
+    "reason": "The paper appears to be a policy critique or opinion piece regarding medical education and industry bias rather than the presentation of a novel scientific discovery, technological invention, or new biological mechanism."
    },
    "commercial_potential": {
     "score": 1,
-    "reason": "This is a critical commentary/opinion piece focusing on medical education and industry influence rather than a technical disclosure of a new product, service, or patentable technology. It lacks any direct pathway to commercialization or intellectual property generation."
-   },
-   "market_size": {
-    "score": 1,
-    "reason": "This paper is a scientific critique focusing on medical education and drug safety perspectives, which does not represent a commercial product, platform, or addressable market in itself. It lacks any direct commercial or industrial application that would generate market value."
-   },
-   "trl": {
-    "score": 2,
-    "reason": "The paper is a critical review of existing safety data on finasteride and calls for better education; it does not present new experimental technology or a prototype, so its readiness for real-world application is very low."
-   },
-   "ip_strength": {
-    "score": 2,
-    "reason": "The paper presents a critique of existing drug safety perspectives rather than a novel invention or technology, offering little basis for patentable or defensible intellectual property."
+    "reason": "This is a critique and a call for medical education reform rather than a technical invention or a new therapeutic approach; it offers no protectable IP or productizable technology."
    }
   },
   "pi": "M Brezis",
   "pi_full_name": "M Brezis",
   "pi_email": "brezis@mail.huji.ac.il.",
   "pi_affiliation": "Braun School of Public Health and Faculty of Medicine Hadassah-Hebrew University Medical Center Jerusalem, Israel. Electronic address: brezis@mail.huji.ac.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 8,
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The article discusses finasteride, a known drug, but does not identify a new molecule or target, nor does it link it to a specific disease beyond general use, and it provides no assay or method for testing.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -583,7 +572,7 @@
   "pi_email": "",
   "pi_affiliation": "Department of Clinical Pharmacy, School of Pharmacy, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 17,
+  "prev_score": "17",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The title and lack of abstract provide no specific molecule or target, no clear disease association, and no assay description, so fewer than two elements are present.",
@@ -867,44 +856,37 @@
   "date": "2026-11-18",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43048498/",
   "source": "PubMed",
-  "score": 14,
-  "summary": "The study establishes normative reference values for distal radius radiological measurements, examining how these vary with age, gender, and menopause status. It provides clinicians with a baseline for assessing wrist bone health and diagnosing related conditions.",
-  "opportunity": "Develop AI-powered imaging software that automatically applies these normative values to detect early wrist osteopenia or fracture risk in clinical settings.",
+  "score": 10,
+  "summary": "This study establishes localized radiological reference values for the distal radius in the Israeli population, accounting for variables like age, gender, and menopause. These norms help clinicians differentiate between healthy anatomical variations and actual fractures in patients from this specific demographic.",
+  "opportunity": "These population-specific datasets can be used to train and validate AI-driven diagnostic imaging software to reduce false positives and improve surgical planning accuracy.",
   "fields": [
+   "Diagnostics",
    "Imaging",
-   "Medical Device",
-   "Diagnostics"
+   "Software/AI",
+   "Clinical"
   ],
   "added_date": "2026-11-23",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The study provides updated normative data for distal radius measurements stratified by age, gender, and menopausal status, which is useful clinically but builds on well-established radiographic assessment methods without introducing fundamentally new concepts or technologies."
-   },
-   "commercial_potential": {
-    "score": 2,
-    "reason": "The paper describes normative radiological data, which is foundational basic research but lacks a proprietary product, device, or actionable therapeutic intervention. Its value is academic/diagnostic reference rather than a protectable commercial asset."
+    "reason": "The study provides localized demographic data rather than introducing a new methodology, technology, or paradigm-shifting discovery. While clinically useful for regional precision, it is an incremental refinement of existing anatomical reference frameworks."
    },
    "market_size": {
-    "score": 4,
-    "reason": "The study focuses on a specific clinical measurement in a niche segment of orthopedic imaging, implying a modest but not large addressable market."
+    "score": 3,
+    "reason": "The study produces clinical reference data rather than a scalable product or platform, limiting its market size to niche academic or localized clinical utility. While essential for precision medicine, the findings represent a data subset rather than a high-value, addressable commercial market."
    },
    "trl": {
-    "score": 3,
-    "reason": "The study is an observational clinical research paper that establishes normative data for distal radius measurements; it does not present a new device, algorithm, or prototype, so it is still at the laboratory/knowledge generation stage rather than near-market."
-   },
-   "ip_strength": {
-    "score": 2,
-    "reason": "The study provides descriptive normative data on distal radius measurements, which is standard clinical knowledge and unlikely to be patentable or defensible as a unique innovation."
+    "score": 4,
+    "reason": "This is a clinical observational study establishing normative data rather than a technological development. While the data is highly relevant for refining diagnostic tools, it represents fundamental clinical research (TRL 4) rather than a functional medical device or software platform."
    }
   },
   "pi": "Yoram Weil",
   "pi_full_name": "Yoram Weil",
   "pi_email": "",
   "pi_affiliation": "Orthopedic Trauma Unit, Hadassah Hebrew University Hospital, Jerusalem, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 14,
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The article does not identify a specific new molecule or target, nor link it to a disease, and it only describes normative measurements rather than a testable assay.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -1195,7 +1177,7 @@
   "pi_email": "",
   "pi_affiliation": "Faculty of Medicine, Department of Surgery, The Eisenberg R&D Authority, Shaare Zedek Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 16,
+  "prev_score": "16",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The article discusses surgical management of appendicitis in pregnancy and does not identify a specific new molecule or target, nor link it to a disease beyond appendicitis, and it does not describe a testable assay for a molecular target.",
@@ -1436,7 +1418,7 @@
   "pi_email": "",
   "pi_affiliation": "Medical Corps, Surgeon General's Headquarters, Israel Defense Forces, Ramat Gan, Israel.; Department of Military Medicine, Hebrew University of Jerusalem Faculty of Medicine, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 10,
+  "prev_score": "10",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The paper describes an epidemiological or comparative clinical study and does not identify a specific molecular target, a specific molecule, or a laboratory assay suitable for high-throughput screening.",
