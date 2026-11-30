@@ -1,5 +1,2114 @@
 [
  {
+  "id": "pubmed_43110402",
+  "title": "Daily Online Adaptive Radiotherapy Improves Per-Fraction Reliability and Organ-at-Risk Sparing in Postoperative Endometrial Cancer: Dosimetric Outcomes of an ITV-Free, Reduced-PTV-Margin Adaptive Workflow.",
+  "abstract": "",
+  "authors": [
+   "Daniel Levy",
+   "Einat Pellow",
+   "Yair Hillman",
+   "Ayman Salhab",
+   "Ella Wajnryt",
+   "Eduard Arbit",
+   "Aviad Berger",
+   "Noam Weizman",
+   "Stanislav Raskin",
+   "Jon Feldman",
+   "Marc Wygoda",
+   "Aron Popovtzer",
+   "Philip Blumenfeld",
+   "Marcel Fang"
+  ],
+  "journal": "Practical radiation oncology",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43110402/",
+  "source": "PubMed",
+  "pi": "Marcel Fang",
+  "pi_affiliation": "Department of Radiation Oncology, Sharett Institute of Oncology, Hadassah Hebrew University Hospital, Jerusalem 91120, Israel. Electronic address: mfang@hadassah.org.il.",
+  "pi_full_name": "Marcel Fang",
+  "pi_email": "mfang@hadassah.org.il.",
+  "score": 32,
+  "summary": "The study demonstrates that a daily online adaptive radiotherapy workflow for postoperative endometrial cancer can reduce planning target volume margins and improve organ-at-risk sparing without relying on internal target volume delineation. It shows that real-time image guidance and dose recalculation enhance per-fraction treatment reliability and potentially improve patient outcomes.",
+  "opportunity": "A commercial opportunity exists to develop or license adaptive radiotherapy software platforms and integrated imaging systems that enable margin reduction and improved organ protection for gynecologic and other cancer treatments.",
+  "fields": [
+   "Medical Device",
+   "Imaging",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 6,
+    "reason": "While the implementation of daily online adaptive radiotherapy is a significant clinical advancement that optimizes PTV margins, it represents an iterative refinement of existing adaptive workflows rather than a foundational or platform-level technological breakthrough. The research is highly relevant for clinical precision but builds upon established adaptive radiotherapy frameworks already utilized in other cancer sites."
+   },
+   "commercial_potential": {
+    "score": 8,
+    "reason": "This study validates a high-value, clinically actionable adaptive radiotherapy workflow that directly addresses the market demand for precision oncology tools that improve patient outcomes while reducing toxicity. The implementation of an ITV-free, reduced-margin protocol provides a clear, licensable pathway for integration into existing high-end linear accelerator software suites."
+   },
+   "market_size": {
+    "score": 7,
+    "reason": "The market addresses the large and growing global incidence of endometrial cancer, where improved precision radiotherapy provides significant clinical value by reducing toxicity and enabling higher adoption. While the addressable market is substantial, it remains limited to advanced oncology centers capable of implementing complex online adaptive radiotherapy workflows."
+   },
+   "trl": {
+    "score": 8,
+    "reason": "This study evaluates a clinical workflow using established radiotherapy technology on patient cohorts, representing a late-stage translational application that is ready for immediate adoption in standard clinical practice."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "This study focuses on a clinical workflow and process optimization for radiotherapy rather than a novel hardware or software composition of matter. Methodological clinical refinements are notoriously difficult to protect via intellectual property as they often lack patentable subject matter and are challenging to enforce in a clinical setting."
+   }
+  },
+  "eval_model": "groq:openai/gpt-oss-20b",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper focuses on radiotherapy workflow and dosimetric outcomes rather than identifying a molecular target, disease-linked molecule, or a screenable biochemical assay.",
+  "hts_eval_model": "gemma-4-31b-it"
+ },
+ {
+  "id": "pubmed_43109320",
+  "title": "Association between cerclage indication and pregnancy outcomes.",
+  "abstract": "",
+  "authors": [
+   "Keren Kogan",
+   "Tamar Greenstein-Wasser",
+   "Netta Nebenzahl-Berkovits",
+   "Inbal Akavian",
+   "Tehilla Stemler-Yaacobi",
+   "Doron Kabiri"
+  ],
+  "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109320/",
+  "source": "PubMed",
+  "pi": "Doron Kabiri",
+  "pi_affiliation": "Department of Obstetrics and Gynecology, Hadassah Medical Organization and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Doron Kabiri",
+  "score": 17,
+  "summary": "This study analyzes how the specific clinical reason for a cervical cerclage procedure correlates with subsequent pregnancy outcomes. It aims to clarify clinical decision-making for high-risk pregnancies by evaluating the efficacy of surgical intervention across different patient profiles.",
+  "opportunity": "The findings provide essential clinical data for optimizing patient stratification algorithms in AI-driven prenatal risk assessment software.",
+  "fields": [
+   "Clinical",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This study addresses a well-established clinical intervention (cerclage) and likely performs a retrospective observational analysis, which typically adds incremental clinical data rather than introducing a novel scientific or technical innovation. Research of this nature generally refines existing best practices rather than establishing new paradigms or platform-enabling technologies."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This study focuses on clinical retrospective analysis of an existing, well-established surgical procedure (cervical cerclage), which lacks the novelty required for IP protection or commercial product development. It represents incremental clinical research rather than a scalable technology, service, or platform innovation."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "This study addresses a specific clinical procedure (cervical cerclage) for a niche subset of obstetric patients, representing a relatively small and highly specialized clinical market rather than a broad, high-growth investment opportunity. The lack of innovation or scalable platform potential limits its commercial impact to incremental clinical practice adjustments."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This study analyzes clinical data on an established, widely adopted medical procedure (cervical cerclage), meaning the intervention itself is already at a TRL 9 level and fully integrated into standard obstetric practice."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This study is an observational clinical analysis of a standard surgical procedure, which lacks any novel technical invention or proprietary methodology eligible for patent protection. There is no underlying IP to defend as the research pertains to medical practice rather than a protectable therapeutic or diagnostic innovation."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper is a clinical observational study that lacks a specific molecular target, a new molecule, and a testable biochemical or cellular assay suitable for HTS.",
+  "hts_eval_model": "gemma-4-26b-a4b-it"
+ },
+ {
+  "id": "pubmed_43110142",
+  "title": "Prospective clinical trial of upright image-guided proton therapy for thoracic re-irradiation: interim results.",
+  "abstract": "",
+  "authors": [
+   "Philip Blumenfeld",
+   "Alexander Pryanichnikov",
+   "Aviad Berger",
+   "Daniel Levy",
+   "Yair Hillman",
+   "Shimshon Winograd",
+   "Marcel Fang",
+   "Sarit Appel",
+   "Wen-Chien Hsi",
+   "Jon Feldman",
+   "Aron Popovtzer"
+  ],
+  "journal": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+  "date": "2026-11-29",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43110142/",
+  "source": "PubMed",
+  "pi": "Aron Popovtzer",
+  "pi_affiliation": "Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Aron Popovtzer",
+  "score": 25,
+  "summary": "This clinical trial evaluates the safety and feasibility of treating thoracic tumors with proton therapy while the patient is in an upright seated position rather than lying down. This novel approach potentially reduces setup complexity and offers more ergonomic treatment positioning for patients with breathing difficulties or mobility constraints.",
+  "opportunity": "Developing upright proton therapy hardware and specialized patient positioning systems represents a high-value hardware innovation in the rapidly growing radiation oncology market.",
+  "fields": [
+   "Medical Device",
+   "Imaging",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 6,
+    "reason": "While moving proton therapy to an upright position is a significant engineering and clinical workflow shift with potential for dose-sparing, it is an incremental refinement of existing radiotherapy delivery rather than a fundamental breakthrough in cancer biology or curative mechanism."
+   },
+   "commercial_potential": {
+    "score": 4,
+    "reason": "While this represents a meaningful clinical application, it describes a procedural study rather than a novel, protectable, or scalable medical device or platform technology. The commercial value is limited to potential service-based revenue for existing proton therapy centers rather than a high-growth deep-tech product opportunity."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "The market is limited to a highly specialized niche of patients requiring thoracic re-irradiation, which represents a very small fraction of the broader oncology addressable market. Furthermore, the technology focuses on a specific delivery modality (upright proton therapy) rather than a scalable, platform-wide therapeutic solution."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "The technology is currently being evaluated in a prospective clinical trial, demonstrating that it has moved beyond proof-of-concept into active clinical validation in humans. This represents a mature, high-readiness stage where the system is integrated into actual patient care workflows."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "This study reports on the clinical application and interim outcomes of an existing proton therapy modality rather than a novel, proprietary technological invention. The innovation is procedural and clinical in nature, offering little in terms of patentable intellectual property or barriers to entry for competitors."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper describes a clinical trial for radiation therapy (proton therapy), not a molecular target or a biochemical assay suitable for HTS.",
+  "hts_eval_model": "gemma-4-31b-it"
+ },
+ {
+  "id": "pubmed_43107027",
+  "title": "Clinical and molecular characteristics of H syndrome: A systematic review and pooled analysis of published cases.",
+  "abstract": "",
+  "authors": [
+   "Naama Stepanov",
+   "Vered Molho-Pessach",
+   "Adi Chowers",
+   "Ori Meidler",
+   "Yuval Ramot",
+   "Zvi Gilula",
+   "Abraham Zlotogorski"
+  ],
+  "journal": "JAAD international",
+  "date": "2026-11-29",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107027/",
+  "source": "PubMed",
+  "pi": "Abraham Zlotogorski",
+  "pi_affiliation": "Department of Dermatology, The Faculty of Medicine, Hebrew University of Jerusalem, Hadassah Medical Center, Jerusalem, Israel.",
+  "pi_full_name": "Abraham Zlotogorski",
+  "score": 8,
+  "summary": "This systematic review consolidates clinical and molecular data on H syndrome, a rare genetic disorder characterized by hyperpigmentation, hypertrichosis, hepatosplenomegaly, and heart anomalies caused by SLC29A3 mutations. By synthesizing patient outcomes and phenotypic patterns, the research provides a foundational reference for clinicians to better identify and manage this multisystem condition.",
+  "opportunity": "The standardization of clinical profiles for this ultra-rare disease creates an opportunity for developing targeted diagnostic panels and specialized patient registries to support future orphan drug clinical trials.",
+  "fields": [
+   "Clinical",
+   "Genomics"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "As a systematic review and pooled analysis of existing literature on a known rare disease (H syndrome), this paper synthesizes prior knowledge rather than introducing a novel discovery, therapeutic innovation, or groundbreaking technological platform."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This paper is a retrospective systematic review of an ultra-rare genetic condition, which offers descriptive clinical insights rather than a scalable therapeutic, diagnostic, or platform technology. It lacks the novel intellectual property or product-oriented development pipeline required for high commercial potential."
+   },
+   "market_size": {
+    "score": 1,
+    "reason": "H syndrome is an ultra-rare genetic disorder with a very limited patient population, making it commercially unattractive as a standalone market for traditional life-science investment. The lack of scalability and small addressable demand relegate this research to a niche clinical interest rather than a high-value industrial opportunity."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This paper is a retrospective clinical systematic review of a rare genetic disorder, which contributes to academic understanding rather than advancing a specific technology, diagnostic tool, or therapeutic product toward commercialization."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper is a systematic review and pooled analysis of existing clinical data rather than original invention or novel technology development. It provides no novel intellectual property, patentable claims, or proprietary methodology that would confer market defensibility."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "This is a descriptive systematic review that identifies a known genetic cause (SLC29A3 mutations) but lacks a novel therapeutic target and does not describe a high-throughput assay for drug discovery.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43107687",
+  "title": "mTOR Inhibitor-Based Immunosuppression Is Associated with Lower Parathyroid Hormone Levels in Kidney Transplant Recipients: A Multinational Database Analysis and Longitudinal Single-Center Study.",
+  "abstract": "",
+  "authors": [
+   "Yael Lein",
+   "Iddo Z Ben-Dov",
+   "Keren Tzukert"
+  ],
+  "journal": "Journal of nephrology",
+  "date": "2026-11-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107687/",
+  "source": "PubMed",
+  "pi": "Keren Tzukert",
+  "pi_affiliation": "Department of Nephrology and Hypertension, Hadassah-Hebrew University Medical Center, Jerusalem, Israel.",
+  "pi_full_name": "Keren Tzukert",
+  "score": 18,
+  "summary": "This study identifies a novel link between mTOR inhibitor-based immunosuppression and reduced parathyroid hormone levels in kidney transplant patients. The findings suggest that existing mTOR inhibitors could be repurposed to manage secondary hyperparathyroidism in transplant populations.",
+  "opportunity": "The research highlights an opportunity for pharmaceutical companies to explore mTOR-targeted therapies as an off-label or secondary indication for managing metabolic bone disease in transplant recipients.",
+  "fields": [
+   "Clinical",
+   "Immunology"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "This study is an observational clinical analysis confirming existing pharmacological correlations rather than introducing a novel therapeutic modality or a breakthrough scientific mechanism. It provides incremental clinical data on known drug-class effects, which is valuable for practice optimization but lacks the foundational innovation or platform-enabling novelty required for higher scores."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This study is an observational clinical analysis of existing drugs rather than a novel therapeutic or diagnostic platform, offering limited commercial value as there is no clear path to IP generation or proprietary product development. The findings merely inform clinical practice guidelines for off-label use or existing drug management rather than creating a new market opportunity."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "This study focuses on a specific clinical observation regarding secondary hyperparathyroidism in a narrow sub-population of kidney transplant recipients already on existing immunosuppressants. The potential market impact is limited to optimizing dosing protocols rather than addressing a large-scale, high-value commercial opportunity."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This study involves a multinational database analysis and a longitudinal clinical assessment of already FDA-approved drugs (mTOR inhibitors) in a standard clinical setting, representing a near-market application of existing therapeutic protocols."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This study is a retrospective observational analysis of existing clinical data regarding known pharmacological agents and does not describe novel composition-of-matter, unique formulation, or proprietary therapeutic methods. Consequently, there is no underlying innovation or intellectual property to protect."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 3,
+  "hts_reason": "The paper identifies a target (mTOR) and a disease link (kidney transplant/parathyroid hormone levels), but it is a clinical/observational study lacking a novel assay or screening methodology for further drug development.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43106177",
+  "title": "Letter: Anticoagulation After Gastrointestinal Bleeding-Prognostic Associations Are Not Treatment Effects. Authors' Reply.",
+  "abstract": "",
+  "authors": [
+   "Esther Forkosh",
+   "David Hakimian",
+   "Ian M Gralnek",
+   "Lior Katz",
+   "Aviv Talmon"
+  ],
+  "journal": "Alimentary pharmacology & therapeutics",
+  "date": "2026-11-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106177/",
+  "source": "PubMed",
+  "pi": "Aviv Talmon",
+  "pi_affiliation": "Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.; Allergy and Clinical Immunology Unit, Department of Medicine, Hadassah Medical Center, Jerusalem, Israel.",
+  "pi_full_name": "Aviv Talmon",
+  "score": 14,
+  "summary": "This correspondence clarifies that observational data regarding the resumption of anticoagulation after gastrointestinal bleeding often reflects confounding factors rather than direct treatment efficacy. It emphasizes the need for rigorous randomized clinical trial evidence to guide medical decision-making in high-risk patient populations.",
+  "opportunity": "There is a significant commercial need for AI-driven clinical decision support tools that utilize causal inference algorithms to better interpret observational health data for personalized treatment strategies.",
+  "fields": [
+   "Clinical",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 1,
+    "reason": "This is a correspondence/reply piece regarding existing clinical data rather than original research, meaning it provides no new experimental findings or methodological innovations."
+   },
+   "commercial_potential": {
+    "score": 1,
+    "reason": "This paper is a methodological commentary/reply regarding statistical interpretation of existing clinical data rather than the development of a novel product, therapeutic, or licensable technology. It offers no commercial value as it is purely analytical discourse intended for academic peer review."
+   },
+   "market_size": {
+    "score": 2,
+    "reason": "This paper is a methodological rebuttal regarding the interpretation of clinical data in a specific patient cohort rather than a commercially scalable technology, platform, or therapeutic product. It provides no intellectual property or market-creating value, as it serves only to refine clinical statistical interpretation for existing pharmaceutical use cases."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This paper addresses clinical practice guidelines for an established medical procedure, moving beyond exploratory research to refine real-world therapeutic decision-making. It directly impacts current standards of care and clinical safety protocols for patients on anticoagulation therapy."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This is a letter/reply regarding clinical prognostic associations and statistical interpretations, which constitutes scientific commentary rather than a patentable technology or proprietary platform."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This is a correspondence letter discussing clinical data analysis and statistical methodology rather than proposing a specific molecular target, disease mechanism, or HTS-compatible assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43104680",
+  "title": "What Predicts Adaptive Functioning in the First Year After Autism Diagnosis? A Prospective Study of RRBs, Developmental Level, and Family Accommodation.",
+  "abstract": "",
+  "authors": [
+   "Tamar Matz Vaisman",
+   "Mohamed Tarabeih",
+   "Judah Koller"
+  ],
+  "journal": "Autism : the international journal of research and practice",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43104680/",
+  "source": "PubMed",
+  "pi": "Judah Koller",
+  "pi_affiliation": "The Hebrew University of Jerusalem, Israel.",
+  "pi_full_name": "Judah Koller",
+  "pi_email": "judah.koller@mail.huji.ac.il",
+  "score": 14,
+  "summary": "This study analyzes how repetitive behaviors and parental accommodation patterns influence the functional progress of children during the initial year following an autism diagnosis. The findings highlight key behavioral markers that can help predict developmental trajectories and guide the timing of clinical interventions.",
+  "opportunity": "These longitudinal predictive models provide a foundation for developing digital health screening tools or clinical decision support software that tailors personalized therapeutic pathways for families of newly diagnosed autistic children.",
+  "fields": [
+   "Software/AI",
+   "Clinical",
+   "Neuroscience"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "This study focuses on observational longitudinal analysis of well-established clinical markers rather than proposing a new methodology, therapeutic intervention, or diagnostic technology. While clinically descriptive, it does not represent a shift in the scientific paradigm or introduce a novel intellectual property-driven approach to autism management."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This study is observational and descriptive in nature, focusing on psychological assessment rather than the development of a therapeutic, diagnostic tool, or scalable technology. It lacks a clear path to commercialization as it does not propose a proprietary intervention or platform that could be protected or monetized."
+   },
+   "market_size": {
+    "score": 6,
+    "reason": "While autism affects a significant and growing global population, this paper focuses on psychological predictors of adaptive functioning rather than a commercial product, therapeutic, or diagnostic tool. Its value lies in informing clinical practice rather than capturing direct market share, limiting its immediate industrial scalability."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This is an observational clinical psychology study aimed at identifying descriptive predictors of patient outcomes rather than developing a commercializable diagnostic tool, therapeutic, or technology."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This study is an academic clinical observation focusing on behavioral and developmental metrics, which lacks novel composition-of-matter, hardware, or proprietary technical methodology suitable for IP protection. It provides insights into psychological phenomena rather than a defensible, exclusionary technological asset."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This paper is a behavioral/clinical study focused on psychological and developmental outcomes in autism, lacking a molecular target or a biochemical assay suitable for high-throughput screening.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43103803",
+  "title": "Editorial: When It Comes to Gastrointestinal Bleeding, It's Not the Anticoagulant Therapy Itself That's the Problem, but How It's Being Managed. Authors' Reply.",
+  "abstract": "",
+  "authors": [
+   "Esther Forkosh",
+   "David Hakimian",
+   "Ian M Gralnek",
+   "Lior Katz",
+   "Aviv Talmon"
+  ],
+  "journal": "Alimentary pharmacology & therapeutics",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43103803/",
+  "source": "PubMed",
+  "pi": "Aviv Talmon",
+  "pi_affiliation": "Allergy and Clinical Immunology Unit, Department of Medicine, Hadassah Medical Center, and Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Aviv Talmon",
+  "score": 19,
+  "summary": "This editorial argues that the incidence of gastrointestinal bleeding in patients on anticoagulants is often a result of suboptimal clinical management and monitoring rather than the inherent properties of the drugs themselves. The authors emphasize the need for better protocols and proactive patient oversight to reduce these avoidable adverse clinical outcomes.",
+  "opportunity": "There is a commercial opportunity for developing AI-driven clinical decision support systems that automate anticoagulant monitoring and predict gastrointestinal bleeding risks to optimize patient safety.",
+  "fields": [
+   "Clinical",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 1,
+    "reason": "This paper is an editorial response letter rather than a primary research study, offering commentary on existing clinical management protocols rather than presenting new scientific discoveries, technologies, or methodology."
+   },
+   "commercial_potential": {
+    "score": 1,
+    "reason": "This paper is an editorial response/commentary rather than original research, technology development, or clinical data, offering no tangible IP or scalable product pathway."
+   },
+   "market_size": {
+    "score": 7,
+    "reason": "Gastrointestinal bleeding is a high-frequency, clinically significant complication associated with the widespread use of anticoagulant therapy in aging populations, representing a massive addressable market. However, as an editorial response rather than a novel technology or therapeutic platform, it lacks the proprietary intellectual property required for a higher investment score."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This paper represents a clinical expert consensus on the management of an existing, well-defined medical protocol, meaning the 'technology' (anticoagulant therapy management) is already in wide-scale commercial and clinical use. The focus is on optimization and protocol refinement rather than technical development, placing it at the highest level of real-world application."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper is an editorial response discussing clinical management strategies for anticoagulation rather than a technical invention or novel technology. There is no underlying intellectual property, patentable process, or proprietary innovation to assess."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This is an editorial/opinion piece discussing clinical management strategies rather than identifying a specific molecular target or describing a biological assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43102008",
+  "title": "Disability in rheumatoid arthritis: capability is the target to achieve.",
+  "abstract": "",
+  "authors": [
+   "S Aamar",
+   "D Aamar"
+  ],
+  "journal": "Scandinavian journal of rheumatology",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43102008/",
+  "source": "PubMed",
+  "pi": "D Aamar",
+  "pi_affiliation": "Rheumatology Clinic, Hadassah-Hebrew University Medical Center, Mount Scopus Hospital, Jerusalem, Israel.",
+  "pi_full_name": "D Aamar",
+  "score": 16,
+  "summary": "This paper reevaluates the measurement of disability in rheumatoid arthritis patients by prioritizing functional capability and patient-centered goals over traditional clinical symptom scores. It advocates for a paradigm shift in treatment management that emphasizes the attainment of daily life activities as the primary metric for therapeutic success.",
+  "opportunity": "There is a significant commercial opening for digital health platforms or decision-support software that integrates patient-reported capability metrics into clinical workflows to optimize value-based care and biologic therapy selection.",
+  "fields": [
+   "Clinical",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This paper represents a synthesis of existing clinical perspectives on health outcomes rather than original experimental research or a novel therapeutic innovation. It provides a conceptual shift in clinical management rather than a breakthrough, patentable technology or a platform-enabling discovery."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This paper appears to be a clinical or policy-oriented discussion on patient-reported outcomes and functional capability rather than a technical discovery or novel platform technology. It lacks a defined, scalable, or proprietary solution that could be easily translated into a commercial product or licensable IP."
+   },
+   "market_size": {
+    "score": 9,
+    "reason": "Rheumatoid arthritis is a massive, high-burden chronic condition affecting millions globally with significant unmet needs, representing a multi-billion dollar addressable market for both pharmacological and assistive-tech interventions. The focus on 'capability' as a target aligns with the growing high-value sectors of digital health and precision rehabilitation."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This paper is a conceptual or clinical perspective piece focusing on defining patient-centered outcomes rather than developing or validating a specific technical solution, product, or intervention. It lacks the experimental data or engineering framework necessary to advance toward commercialization or real-world industrial application."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper discusses a conceptual shift in clinical evaluation and patient outcomes rather than a novel, proprietary technological intervention. It contains no patentable subject matter, engineering breakthroughs, or protectable intellectual property."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The title indicates a conceptual or clinical perspective on disability management in rheumatoid arthritis rather than the identification of a molecular target, disease-linked protein, or screening assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43100762",
+  "title": "Casting the networks wide: three facets of technological organization from the late Middle Paleolithic of Kalavan-2, Armenia.",
+  "abstract": "",
+  "authors": [
+   "David Nora",
+   "Ellery Frahm",
+   "Boris Gasparyan",
+   "Ariel Malinsky-Buller"
+  ],
+  "journal": "Landscape ecology",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43100762/",
+  "source": "PubMed",
+  "pi": "Ariel Malinsky-Buller",
+  "pi_affiliation": "Human-Environment Dynamics Laboratory (HUMENDY), Institute of Archaeology, The Hebrew University of Jerusalem, Mt. Scopus, 91905 Jerusalem, Israel.",
+  "pi_full_name": "Ariel Malinsky-Buller",
+  "score": 6,
+  "summary": "This research analyzes lithic technology and stone tool production patterns from the Kalavan-2 site in Armenia to reconstruct early human organizational and adaptive strategies. It provides granular data on how prehistoric populations optimized raw material usage and technological efficiency in response to environmental demands.",
+  "opportunity": "The principles of prehistoric resource optimization and modular tool-kit design can be applied to develop biomimetic design algorithms or supply-chain logistics for materials science and additive manufacturing.",
+  "fields": [
+   "Materials",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This research provides a descriptive archaeological analysis of Middle Paleolithic lithic assemblages, which offers academic insight into human behavioral evolution but lacks the commercial, technological, or industrial applicability required for a high novelty score in a deep-tech investment context."
+   },
+   "commercial_potential": {
+    "score": 1,
+    "reason": "This paper is a paleoanthropological study focused on Middle Paleolithic stone tool typology and human behavior, offering no discernible path to a commercial product, intellectual property, or industrial application."
+   },
+   "market_size": {
+    "score": 1,
+    "reason": "This paper focuses on archaeological analysis of Middle Paleolithic lithic technology, which has zero commercial application or addressable market size within the life-science or deep-tech investment landscape."
+   },
+   "trl": {
+    "score": 1,
+    "reason": "The paper focuses on the analysis of Middle Paleolithic archaeological artifacts, which provides historical insight into ancestral tool-making rather than developing modern, commercially applicable or scalable technology."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper is a work of archaeological research concerning Middle Paleolithic stone tool technology and lacks any novel industrial, technical, or patentable innovation that could be protected under intellectual property law."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This paper is an archaeological study of Middle Paleolithic lithic technology and contains no biological targets, disease links, or HTS-relevant assays.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43099884",
+  "title": "Acceptability of a Contextually Adapted Trauma-Informed Digital Parenting Program for Displaced Families: A Multimodal Study With Syrian, Congolese, and Latin American Parents.",
+  "abstract": "",
+  "authors": [
+   "Lynn Muldrew",
+   "Ana Maria Melendez Guevara",
+   "Melissa Uribe",
+   "Qiyue Cai",
+   "Jasmine Banegas",
+   "Tori Simenec",
+   "Abigail H Gewirtz"
+  ],
+  "journal": "Family process",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099884/",
+  "source": "PubMed",
+  "pi": "Abigail H Gewirtz",
+  "pi_affiliation": "Department of Psychology, Research Education Advancing Children's Health Institute, Arizona State University, Tempe, Arizona, USA.; Paul Baerwald School of Social Work & Social Welfare, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Abigail H Gewirtz",
+  "pi_email": "abigail.gewirtz@asu.edu",
+  "score": 18,
+  "summary": "This study evaluates the effectiveness and cultural suitability of a trauma-informed digital parenting program designed to support displaced families from diverse backgrounds. By employing a multimodal assessment approach, the researchers aim to improve mental health outcomes for populations navigating significant humanitarian crises.",
+  "opportunity": "The program offers a scalable Software-as-a-Service (SaaS) opportunity for global NGOs and government agencies seeking evidence-based digital mental health interventions for refugee and migrant populations.",
+  "fields": [
+   "Software/AI",
+   "Clinical",
+   "Other"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 4,
+    "reason": "The research focuses on the clinical adaptation and user acceptability of existing psychosocial frameworks rather than developing new technological platforms or scientific breakthroughs. It represents an incremental improvement in social service delivery for specific demographics rather than a paradigm-shifting innovation in deep-tech or life sciences."
+   },
+   "commercial_potential": {
+    "score": 4,
+    "reason": "While addressing a critical social need, the intervention appears highly dependent on manual cultural adaptation and specialized human delivery, limiting its scalability as a standalone commercial product or platform. It lacks a clear intellectual property moat or a defined revenue model typical of high-growth digital health ventures."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "While the target population of displaced families is a significant global humanitarian concern, it represents a niche, non-commercial market with limited monetization pathways and heavy reliance on NGO or public sector funding. The focus on a highly context-specific digital intervention lacks the broad scalability and clear revenue model required for significant market value in a deep-tech investment context."
+   },
+   "trl": {
+    "score": 6,
+    "reason": "The intervention is a digital program undergoing user acceptability testing with specific refugee populations, indicating it has moved past basic conceptual research but remains in the pilot or feasibility evaluation stage before full clinical deployment or commercial scale."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "The study focuses on the social and psychological implementation of a parenting program, which involves non-patentable clinical protocols and educational content. There is no underlying technical innovation or proprietary technological architecture that offers a defensible competitive moat."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This paper focuses on behavioral psychology and public health intervention for displaced families rather than molecular biology. It contains no specific molecular targets, disease-linked pathways amenable to small-molecule screening, or biochemical assays.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43110887",
+  "title": "Burn-injured casualties in the Swords of Iron war: Patterns, surgical management, and outcomes.",
+  "abstract": "",
+  "authors": [
+   "Mor Rittblat",
+   "Stav Sarna Cahan",
+   "Alexander Margulis",
+   "Shiran Katabi",
+   "Amir Abu Rabia",
+   "Teva Amir",
+   "Irina Radomislensky",
+   "Nir Tsur",
+   "Dmitry Kotovich",
+   "Adam J Rose"
+  ],
+  "journal": "Burns : journal of the International Society for Burn Injuries",
+  "date": "2026-11-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43110887/",
+  "source": "PubMed",
+  "pi": "Adam J Rose",
+  "pi_affiliation": "Israel Defense Forces, Medical Corps, Tel Hashomer, Ramat Gan, Israel; Department of Plastic and Reconstructive Surgery, Burn and hand units, Hadassah Hebrew University Medical Center, Jerusalem, Israel; Department of Military Medicine and \"Tzameret,\" Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Mor Rittblat",
+  "pi_email": "mor.rittblat@mail.huji.ac.il.",
+  "score": 11,
+  "summary": "The study examines burn injuries sustained by soldiers in the Swords of Iron conflict, detailing injury patterns, surgical interventions, and patient outcomes. It provides clinical insights into burn care management in a warzone setting.",
+  "opportunity": "The findings highlight unmet needs for rapid, field‑deployable burn treatment devices and AI‑assisted triage systems, offering a commercial opportunity in medical device and software solutions for battlefield medicine.",
+  "fields": [
+   "Clinical",
+   "Medical Device",
+   "Diagnostics"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This study is a descriptive clinical retrospective analysis of trauma care, which provides valuable medical data but does not introduce a novel technology, platform, or scientific discovery. It serves as a report on established surgical practices within a specific conflict rather than an innovative advancement in life sciences."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This paper is a retrospective clinical observational study focused on surgical management and trauma epidemiology rather than the development of novel medical devices, therapeutics, or scalable technologies. It provides data for clinical practice improvement but lacks the intellectual property, proprietary technology, or market-disruptive potential required for a commercial investment profile."
+   },
+   "market_size": {
+    "score": 2,
+    "reason": "The paper is a retrospective clinical study on a specific conflict's casualties, offering narrow epidemiological insights rather than a scalable product or platform with a broad addressable market."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "The paper presents clinical observations and management strategies for burn injuries, which are well-established medical practices; it does not introduce new technology or bring a product close to market, placing it at an early TRL level."
+   },
+   "ip_strength": {
+    "score": 2,
+    "reason": "The study focuses on clinical patterns and surgical outcomes, which are descriptive and unlikely to yield novel, patentable inventions; defensibility is minimal."
+   }
+  },
+  "eval_model": "groq:openai/gpt-oss-20b",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The article focuses on clinical patterns and surgical outcomes of burn injuries; it does not identify a specific new molecule or target, nor link it to a disease beyond burn injury, and it does not describe a testable assay for a molecular target.",
+  "hts_eval_model": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "id": "pubmed_43104428",
+  "title": "Systematic discovery of potential regulators of transcriptional variability reveals NAP1L1 as a transcriptional stabilizer in mouse ESCs.",
+  "abstract": "",
+  "authors": [
+   "Tamar Segal",
+   "Elad Dvir",
+   "Matan Sorek",
+   "Amal Gharbi",
+   "Xue Sun",
+   "Michal Shoshkes-Carmel",
+   "Oren Ram",
+   "Eran Meshorer"
+  ],
+  "journal": "Genome biology",
+  "date": "2026-09-03",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43104428/",
+  "source": "PubMed",
+  "pi": "Eran Meshorer",
+  "pi_affiliation": "Department of Genetics, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Edmond J. Safra Campus, Jerusalem, 91904, Israel. eran.meshorer@mail.huji.ac.il.; Edmond and Lily Center for Brain Sciences (ELSC), The Hebrew University of Jerusalem, Edmond J. Safra Campus, Jerusalem, 91904, Israel. eran.meshorer@mail.huji.ac.il.",
+  "pi_full_name": "Eran Meshorer",
+  "pi_email": "eran.meshorer@mail.huji.ac.il.",
+  "score": 16,
+  "summary": "Hebrew University researchers have identified NAP1L1 as a key protein responsible for stabilizing gene expression patterns in mouse embryonic stem cells. This discovery provides a new mechanism for controlling transcriptional noise, which is critical for maintaining cell identity and developmental stability.",
+  "opportunity": "The identification of NAP1L1 as a transcriptional stabilizer offers a target for novel therapeutics aimed at controlling cell fate, enhancing stem cell therapy safety, or treating diseases driven by epigenetic instability.",
+  "fields": [
+   "Genomics",
+   "Synthetic Biology",
+   "Drug Discovery"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 5,
+    "reason": "While the identification of NAP1L1 as a transcriptional stabilizer provides useful mechanistic insight into stem cell state maintenance, it represents a incremental functional characterization rather than a foundational platform-enabling breakthrough. The study offers a methodical contribution to molecular biology, but lacks the high-impact innovation or disruptive potential typically associated with top-tier venture-backed life science research."
+   },
+   "commercial_potential": {
+    "score": 3,
+    "reason": "This study focuses on fundamental transcriptional biology and mechanistic discovery in mouse ESCs, which currently lacks a clear therapeutic, diagnostic, or industrial application. The identified protein (NAP1L1) remains a basic biological target without a defined translational pathway or platform-enabling utility."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "This is a fundamental biology study identifying a specific protein's role in transcriptional stability, which lacks direct commercial application or a defined market pathway. While the discovery of transcriptional regulators is scientifically valuable, it does not represent an addressable market or a platform-ready technology."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This is fundamental discovery biology focused on mechanistic characterization of transcriptional variability in mouse embryonic stem cells, which is several steps removed from clinical or industrial application. The research establishes a biological function for NAP1L1 rather than developing a tool, diagnostic, or therapeutic asset."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "The paper identifies a biological mechanism and a specific protein function (NAP1L1 as a transcriptional stabilizer), which constitutes a scientific discovery rather than a proprietary, composition-of-matter invention. Without a novel engineered molecule, delivery system, or therapeutic application, the IP value is limited to potential method-of-use claims that lack current commercial differentiation."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 4,
+  "hts_reason": "The paper identifies a specific molecular target (NAP1L1) and implies a method to measure its effect on transcriptional variability, but it lacks a direct link to a specific human disease or clinical condition, focusing instead on basic mouse ESC biology.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43108092",
+  "title": "Changes in psychiatric diagnoses and psychotropic medication use among children and adolescents before, during, and after the COVID-19 pandemic: a population-based cross-sectional study.",
+  "abstract": "",
+  "authors": [
+   "Shlomit Tsafrir",
+   "Sigal Anuka",
+   "Joseph Levy",
+   "Ilan Matok",
+   "Victoria Rotshild"
+  ],
+  "journal": "Child and adolescent psychiatry and mental health",
+  "date": "2026-08-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108092/",
+  "source": "PubMed",
+  "pi": "Victoria Rotshild",
+  "pi_affiliation": "Division of Clinical Pharmacy, Pharmacoepidemiology Research Lab, Institute for Drug Research, School of Pharmacy, Faculty of Medicine, The Hebrew University of Jerusalem, P.O.B. 12272, 9112102, Jerusalem, Israel.; Clalit Health Services Community Division, Jerusalem District, Jerusalem, Israel.",
+  "pi_full_name": "Ilan Matok",
+  "pi_email": "ilan.matok@mail.huji.ac.il.",
+  "score": 24,
+  "summary": "This study analyzes population-level shifts in pediatric psychiatric diagnoses and prescription patterns across the pre-pandemic, pandemic, and post-pandemic periods. The research highlights significant trends in mental health service utilization and pharmacological intervention rates in youth following COVID-19-related social disruptions.",
+  "opportunity": "The data provides critical market intelligence for pharmaceutical companies and digital health startups to better target pediatric mental health therapeutic development and remote behavioral health delivery platforms.",
+  "fields": [
+   "Clinical",
+   "Neuroscience",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "This study is a descriptive observational analysis of existing public health data, which adds incremental context to well-documented pandemic-era trends rather than introducing novel methodologies, platforms, or groundbreaking clinical insights. It serves as a retrospective validation of known shifts in mental health utilization rather than a transformative scientific advancement."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This study is descriptive, population-level epidemiology that identifies trends rather than developing a proprietary, scalable, or actionable therapeutic or diagnostic intervention. It offers no IP-protectable technology or clear commercial pathway for product development."
+   },
+   "market_size": {
+    "score": 9,
+    "reason": "The study addresses a massive, rapidly expanding global market in pediatric mental healthcare and psychotropic intervention, which is currently seeing unprecedented clinical demand and high levels of investment interest."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This study utilizes existing population-level health data to provide actionable insights for healthcare systems and policy, representing a direct application of clinical evidence to current psychiatric management. Because the research leverages established real-world evidence frameworks, its findings are immediately ready for translation into clinical guidelines and public health practice."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This is an epidemiological observational study analyzing existing health data and contains no novel compositions, devices, or proprietary methodologies that would be eligible for patent protection."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The study is a population-based observational analysis of psychiatric diagnosis trends and medication use, lacking a specific molecular target, biological mechanism, or HTS-compatible screening assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43108216",
+  "title": "High-level prediction of continuous speech during mind-wandering.",
+  "abstract": "",
+  "authors": [
+   "Gal R Chen",
+   "Rachel Finkelstein",
+   "Ariel Goldstein",
+   "Ran R Hassin",
+   "Leon Y Deouell"
+  ],
+  "journal": "Communications psychology",
+  "date": "2026-08-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108216/",
+  "source": "PubMed",
+  "pi": "Leon Y Deouell",
+  "pi_affiliation": "Department of Psychology, The Hebrew University of Jerusalem, Jerusalem, Israel.; Edmond and Lily Safra Center for Brain Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Gal R Chen",
+  "pi_email": "galrefa.chen@mail.huji.ac.il.",
+  "score": 31,
+  "summary": "Hebrew University researchers have developed a method to decode and predict continuous speech patterns directly from brain activity even while subjects are experiencing spontaneous mind-wandering. This achievement demonstrates a significant advancement in Brain-Computer Interface (BCI) capabilities by accurately mapping neural signals to complex internal linguistic processes.",
+  "opportunity": "This technology provides the foundational architecture for high-bandwidth, non-invasive BCI devices capable of restoring communication for patients with severe speech impairments or locked-in syndrome.",
+  "fields": [
+   "Software/AI",
+   "Neuroscience",
+   "Medical Device"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 9,
+    "reason": "This research represents a breakthrough in neural decoding by enabling the reconstruction of continuous, internal speech during unconstrained cognitive states, a significant leap over previous methods that relied on overt speech or controlled stimulus tasks. The ability to extract covert, spontaneous mental content serves as a high-value, platform-enabling foundation for next-generation Brain-Computer Interfaces (BCIs)."
+   },
+   "commercial_potential": {
+    "score": 6,
+    "reason": "While the technology addresses a high-value niche in Brain-Computer Interfaces (BCI), it currently lacks a clearly defined clinical or commercial application beyond basic research. Its translation potential is constrained by the significant technical hurdles of signal-to-noise ratio in non-invasive mind-wandering decoding compared to active, intent-based BCI."
+   },
+   "market_size": {
+    "score": 9,
+    "reason": "Decoding continuous speech from neural signals is a foundational breakthrough for the multi-billion dollar Brain-Computer Interface (BCI) market, offering high-value utility for patients with ALS, locked-in syndrome, and stroke. Its platform potential extends beyond assistive technology into neuro-marketing and next-generation human-computer interaction, representing a massive addressable market."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This research represents early-stage neuroscientific exploration focused on decoding neural signals during spontaneous thought rather than a clinical or commercially viable BCI application. Significant hurdles remain regarding signal acquisition hardware, invasive surgical requirements, and the generalization of decoding continuous, unstructured speech."
+   },
+   "ip_strength": {
+    "score": 4,
+    "reason": "While the underlying neural signal processing algorithms may be proprietary, the core concept of decoding internal speech relies on published foundational research in brain-computer interfaces that is difficult to claim as novel or non-obvious. The lack of a clear, unique hardware or biochemical bottleneck makes it challenging to establish a robust, defensible moat against well-funded incumbents in the neurotech space."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper focuses on neuroimaging and cognitive processes rather than a specific molecular target, disease linkage, or a high-throughput assay platform.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43099853",
+  "title": "Enhanced Rock Weathering and Organic Inputs: Coupled Controls on Soil Carbon Storage.",
+  "abstract": "",
+  "authors": [
+   "Zenawi Tadesse",
+   "Maya Engel"
+  ],
+  "journal": "Global change biology",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099853/",
+  "source": "PubMed",
+  "pi": "Maya Engel",
+  "pi_affiliation": "Department of Soil and Water Sciences, The Robert H. Smith Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, Rehovot, Israel.",
+  "pi_full_name": "Maya Engel",
+  "score": 25,
+  "summary": "This research investigates how the combination of pulverized silicate rock application and organic matter integration accelerates chemical weathering and optimizes carbon sequestration in soil. By understanding these synergistic mechanisms, the study provides a pathway for enhancing natural carbon sinks while improving soil health and agricultural output.",
+  "opportunity": "This methodology enables the development of high-integrity, MRV-compliant (Measurement, Reporting, and Verification) carbon credit protocols for the agricultural sector that simultaneously boost crop yields.",
+  "fields": [
+   "AgriTech",
+   "Clean Energy"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 4,
+    "reason": "Enhanced rock weathering and organic matter integration are established concepts in soil science, and this research primarily represents an incremental investigation of known interactions rather than a novel, platform-enabling technological breakthrough."
+   },
+   "commercial_potential": {
+    "score": 7,
+    "reason": "Enhanced rock weathering is a high-growth sector within the carbon removal market with clear pathways for agricultural product development and carbon credit monetization. The integration of organic inputs offers a viable platform for soil health improvement and industrial-scale carbon sequestration, though the lack of standardized, scalable verification protocols limits its immediate 'off-the-shelf' commercial readiness."
+   },
+   "market_size": {
+    "score": 9,
+    "reason": "The technology addresses the multi-billion dollar carbon removal (CDR) and soil health markets, which are essential for global net-zero targets and provide massive scalability potential through agricultural adoption. It sits at the intersection of high-growth climate tech and traditional industrial agriculture, representing a highly addressable market of significant economic and regulatory value."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This study focuses on fundamental biogeochemical processes and mechanistic soil science, which remains in the early stages of experimental validation rather than industrial deployment. It addresses complex environmental variables that require significant field scaling and long-term verification before becoming a commercial carbon sequestration technology."
+   },
+   "ip_strength": {
+    "score": 2,
+    "reason": "The core mechanism of enhanced rock weathering is a well-understood geochemical process in the public domain, making it extremely difficult to secure broad, enforceable composition-of-matter or method patents. Defensibility is further limited by the inherent variability of biological and geological systems, which presents significant hurdles for establishing unique proprietary technical moats."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This paper focuses on environmental geochemistry and soil science rather than biomedical targets, failing to identify a molecular drug target, a clinical disease, or a high-throughput drug screening assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43094165",
+  "title": "Empowering Communities for Prevention: The HAMA Model of Positive Psychology, Resilience, Substance Use, and Problematic Screen Use Prevention Among Adolescents.",
+  "abstract": "",
+  "authors": [
+   "Anat Shoshani",
+   "Ariel Kor"
+  ],
+  "journal": "Journal of community psychology",
+  "date": "2026-11-26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43094165/",
+  "source": "PubMed",
+  "pi": "Ariel Kor",
+  "pi_affiliation": "Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.; School of Medicine, Yale University, New Haven, CT, USA.",
+  "pi_full_name": "Ariel Kor",
+  "score": 17,
+  "summary": "The HAMA model is a community-based intervention framework designed to improve adolescent resilience and reduce risks associated with substance abuse and problematic screen usage. By leveraging principles of positive psychology, the model provides a structured approach for local organizations to foster healthy development in youth populations.",
+  "opportunity": "This framework offers a scalable, evidence-based digital health intervention that could be integrated into school-based software platforms or tele-health monitoring systems to track and improve adolescent behavioral outcomes.",
+  "fields": [
+   "Software/AI",
+   "Clinical",
+   "Other"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "The HAMA model follows established paradigms in community-based positive psychology and behavioral prevention, offering incremental application rather than a fundamental scientific breakthrough. It lacks the technical or platform-enabling innovation typically required for a high novelty score in a deep-tech or high-impact life science context."
+   },
+   "commercial_potential": {
+    "score": 3,
+    "reason": "The HAMA model describes a community-based psychological framework rather than a proprietary, scalable, or easily defensible technology asset. Its diffuse, soft-science nature makes it difficult to package as a high-margin product or licensable IP in a deep-tech context."
+   },
+   "market_size": {
+    "score": 7,
+    "reason": "The intervention addresses the massive, high-priority global market of adolescent mental health and substance abuse prevention, which has significant public and private funding potential. However, its status as a psychosocial 'model' rather than a proprietary digital therapeutic or pharmaceutical limits its immediate commercial scalability and defensibility compared to deep-tech assets."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This paper proposes a conceptual or psychosocial behavioral model rather than a validated, scalable technology or clinical intervention. It remains in the formative framework stage, lacking the empirical data, regulatory pathway, or technical infrastructure required for real-world application."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "The HAMA model is a psychological framework and community-based intervention strategy, which generally constitutes non-patentable subject matter under existing IP law. There is little to no technical defensibility, as the model relies on pedagogical and social methodologies rather than a proprietary technological or molecular platform."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper focuses on psychological and social models of community intervention rather than molecular targets or biochemical assays. It lacks all three required elements for high-throughput screening potential.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43080589",
+  "title": "Association between iatrogenic atrial septal shunt VTI and clinical outcomes after mitral transcatheter edge-to-edge repair.",
+  "abstract": "",
+  "authors": [
+   "Itshak Amsalem",
+   "Efrat Shemesh",
+   "Hodaya Denekamp",
+   "Michael Glikson",
+   "Shemy Carasso",
+   "Mony Shuvy"
+  ],
+  "journal": "Frontiers in cardiovascular medicine",
+  "date": "2026-11-25",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43080589/",
+  "source": "PubMed",
+  "pi": "Mony Shuvy",
+  "pi_affiliation": "Jesselson Integrated Heart Center, Shaare Zedek Medical Center and Faculty of Medicine, Hebrew University, Jerusalem, Israel.",
+  "pi_full_name": "Mony Shuvy",
+  "score": 21,
+  "summary": "This study investigates the clinical impact of an iatrogenic atrial septal shunt, which is a common complication involving blood flow between heart chambers after a mitral valve repair procedure. The findings help clinicians understand whether these specific shunts pose long-term health risks or require secondary interventions for patients undergoing transcatheter edge-to-edge repair.",
+  "opportunity": "The research informs the development of improved transcatheter delivery systems and real-time monitoring software designed to minimize iatrogenic septal defects during structural heart interventions.",
+  "fields": [
+   "Medical Device",
+   "Clinical",
+   "Imaging"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "This study represents an incremental clinical observation regarding a procedural byproduct rather than a foundational innovation or technological breakthrough. It contributes to existing literature on interventional cardiology outcomes without introducing a novel device, platform, or paradigm-shifting diagnostic methodology."
+   },
+   "commercial_potential": {
+    "score": 3,
+    "reason": "This study focuses on retrospective clinical observation of hemodynamics rather than the development of a novel device, diagnostic tool, or proprietary therapeutic intervention. While it adds incremental knowledge to procedural management, it lacks the IP-driven commercial scalability or technological innovation required for a high investment score."
+   },
+   "market_size": {
+    "score": 4,
+    "reason": "While mitral transcatheter edge-to-edge repair is a growing market, this paper addresses a highly specific clinical metric (shunt VTI) for a niche subset of post-procedural complications rather than a broad platform or market-defining innovation. The addressable demand is limited to improving monitoring protocols for a small segment of existing cardiac interventions."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This study involves the clinical evaluation of an established, FDA-cleared surgical procedure (mitral transcatheter edge-to-edge repair), meaning the underlying technology is already in widespread clinical use. The research focuses on post-procedural hemodynamic monitoring, representing a near-market optimization of existing medical device protocols."
+   },
+   "ip_strength": {
+    "score": 2,
+    "reason": "This paper represents a clinical observational study evaluating physiological parameters post-procedure rather than a novel, patentable therapeutic device or method. The findings describe clinical outcomes associated with existing procedural techniques, offering no specific technical innovation or proprietary intellectual property for potential investors."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This paper is a clinical observational study focused on hemodynamics and surgical outcomes rather than a drug discovery or molecular target study. It does not identify a druggable molecular target or provide an assay suitable for high-throughput screening.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43079002",
+  "title": "Cell-Type-Specific Cell-Free DNA methylation profiling of central nervous system injury and inflammatory cell turnover in schizophrenia.",
+  "abstract": "",
+  "authors": [
+   "Shmuel Hart",
+   "Mohannad Owiwi",
+   "Atta Shahwan",
+   "Tovia Wengrower",
+   "Sheina Piyanzin",
+   "Alexander Teitelbaum",
+   "Ruth Shemer",
+   "Yuval Dor",
+   "Yoav Kohn"
+  ],
+  "journal": "Molecular psychiatry",
+  "date": "2026-11-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43079002/",
+  "source": "PubMed",
+  "pi": "Yoav Kohn",
+  "pi_affiliation": "Jerusalem Mental Health Center, Jerusalem, Israel. yoavk@ekmd.huji.ac.il.; Hebrew University-Hadassah Medical School, Jerusalem, Israel. yoavk@ekmd.huji.ac.il.",
+  "pi_full_name": "Yoav Kohn",
+  "pi_email": "yoavk@ekmd.huji.ac.il.",
+  "score": 29,
+  "summary": "This research utilizes cell-free DNA methylation patterns as a liquid biopsy technique to track real-time tissue damage and inflammatory cell dynamics within the central nervous system. By identifying specific epigenetic signatures, the study provides a non-invasive method to monitor disease progression and biological activity in conditions like schizophrenia.",
+  "opportunity": "This methodology offers a high-value commercial opportunity to develop precise, blood-based diagnostic tests for monitoring neurodegeneration and treatment response in neuropsychiatric disorders.",
+  "fields": [
+   "Diagnostics",
+   "Genomics",
+   "Neuroscience",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 7,
+    "reason": "While cell-type-specific cfDNA methylation profiling is an established technique, applying it to decouple CNS injury from inflammatory cell turnover in schizophrenia offers a high-resolution, mechanistic breakthrough in psychiatric biomarker discovery. It is a sophisticated, platform-ready approach that significantly advances diagnostic specificity in a notoriously difficult-to-measure clinical domain."
+   },
+   "commercial_potential": {
+    "score": 7,
+    "reason": "This approach offers a high-value, non-invasive biomarker platform for CNS diagnostics and treatment monitoring, which holds significant licensing potential for pharmaceutical and clinical diagnostic companies. However, the score is capped at 7 as the complexity of standardizing cell-free DNA methylation assays for routine clinical use in psychiatry remains a significant technical and regulatory hurdle."
+   },
+   "market_size": {
+    "score": 8,
+    "reason": "The market for cell-free DNA diagnostics in psychiatry and CNS monitoring is massive, as it addresses the high unmet need for objective biomarkers in conditions like schizophrenia that currently lack diagnostic or monitoring tools. By enabling cell-type-specific profiling, this technology serves as a platform-enabling asset for both longitudinal disease management and large-scale pharmaceutical clinical trials."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This study is an early-stage discovery effort focusing on biomarker validation and characterization of cell-free DNA methylation patterns in psychiatric conditions. It lacks the longitudinal clinical trial data, standardized diagnostic protocols, or commercial-grade assay optimization required for clinical translation."
+   },
+   "ip_strength": {
+    "score": 4,
+    "reason": "The paper describes a biomarker discovery study based on standard cell-free DNA methylation analysis, which typically lacks strong composition-of-matter patentability for the core methodology. While specific diagnostic signatures might be patentable as methods of use, the underlying approach is likely to face high barriers for broad freedom-to-operate given the crowded landscape of liquid biopsy intellectual property."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The paper focuses on epigenetic biomarker discovery (cfDNA methylation) rather than identifying a specific druggable molecular target or protein. It lacks both a targetable molecule for high-throughput screening and a corresponding functional screening assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43076217",
+  "title": "Synthetic Azobenzene-Modified DNA Circuits for Photoswitchable Control of DNAzymes, Fibrinogenesis and Transcription Machineries.",
+  "abstract": "",
+  "authors": [
+   "Yichen Han",
+   "Diva Froim",
+   "Chen Wang",
+   "Junji Zhang",
+   "He Tian",
+   "Jiantong Dong",
+   "Itamar Willner"
+  ],
+  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+  "date": "2026-11-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43076217/",
+  "source": "PubMed",
+  "pi": "Itamar Willner",
+  "pi_affiliation": "The Institute of Chemistry, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Itamar Willner",
+  "score": 26,
+  "summary": "Researchers have developed DNA-based circuits incorporating light-sensitive azobenzene molecules that act as molecular switches for precise, remote control of biological processes. This technology enables the external, non-invasive regulation of complex systems like blood clotting mechanisms and gene expression machinery using light.",
+  "opportunity": "This platform offers a robust toolkit for developing precision therapeutics, such as light-activated drugs or smart materials, that provide high spatial and temporal control over physiological activity.",
+  "fields": [
+   "Synthetic Biology",
+   "Genomics",
+   "Materials",
+   "Drug Discovery"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 8,
+    "reason": "This work introduces a versatile, light-responsive regulatory platform that enables remote, spatiotemporal control over complex biochemical processes, representing a significant advancement in synthetic biology and potential therapeutic molecular switches."
+   },
+   "commercial_potential": {
+    "score": 6,
+    "reason": "While this technology offers a sophisticated platform for optogenetic control, the complexity of integrating synthetic photoswitchable DNA into biological systems presents significant regulatory and delivery hurdles for near-term clinical or industrial adoption. Its current value lies primarily as a high-precision research tool rather than a near-market therapeutic or diagnostic product."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "While the underlying technology is scientifically elegant, it currently functions as a highly specialized molecular-scale research tool with no defined clinical or industrial application pathway. The potential addressable market is currently limited to low-volume academic or high-end R&D reagent demand rather than a scalable, high-value commercial sector."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This is foundational proof-of-concept research in synthetic chemical biology focused on molecular-level control mechanisms rather than a validated therapeutic or industrial prototype. The work remains at an early bench-top stage, requiring extensive optimization, delivery vehicle development, and safety validation before reaching clinical or industrial relevance."
+   },
+   "ip_strength": {
+    "score": 7,
+    "reason": "The platform utilizes highly modular and tunable synthetic DNA nanotechnology, which offers strong patent potential through specific sequence-based claims and molecular architectures. While the fundamental concepts are highly protectable, the commercial defensibility remains contingent on demonstrating superior performance or manufacturing advantages over existing peptide- or small-molecule-based control mechanisms."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 4,
+  "hts_reason": "The paper identifies a specific molecular tool (azobenzene-modified DNA circuits) and describes a testable assay/methodology, but fails to link these to a specific disease or clinical condition.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43075985",
+  "title": "Hearing Loss in Morbid Obesity: Audiometric Findings and Risk Predictors.",
+  "abstract": "",
+  "authors": [
+   "Narmeen Abd El Qadir",
+   "Cahtia Adelman",
+   "Ram Elazary",
+   "Mahmoud Abu-Gazala",
+   "Sagit Stern Shavit"
+  ],
+  "journal": "Journal of otolaryngology - head & neck surgery = Le Journal d'oto-rhino-laryngologie et de chirurgie cervico-faciale",
+  "date": "2026-11-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43075985/",
+  "source": "PubMed",
+  "pi": "Sagit Stern Shavit",
+  "pi_affiliation": "Department of Otolaryngology-Head & Neck Surgery, Faculty of Medicine, Hadassah Medical Center, Hebrew University, Jerusalem, Israel.",
+  "pi_full_name": "Sagit Stern Shavit",
+  "score": 11,
+  "summary": "This study investigates the correlation between morbid obesity and sensorineural hearing loss to identify physiological risk factors. It suggests that chronic metabolic inflammation or vascular changes associated with obesity may negatively impact auditory function.",
+  "opportunity": "The findings could drive the development of specialized audiometric diagnostic software or screening protocols for use in bariatric clinics to provide early intervention for obesity-related sensory decline.",
+  "fields": [
+   "Diagnostics",
+   "Clinical",
+   "Other"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This study focuses on descriptive clinical observation of a known comorbidity rather than introducing a novel mechanism, therapeutic intervention, or proprietary diagnostic platform. It contributes to medical literature by characterizing existing risks rather than providing a groundbreaking innovation or protectable intellectual property."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This study is descriptive and epidemiological in nature, identifying correlations rather than proposing a novel therapeutic, diagnostic device, or scalable clinical intervention. It lacks a clear path to productization, intellectual property generation, or platform technology development."
+   },
+   "market_size": {
+    "score": 4,
+    "reason": "While obesity and hearing loss are both high-prevalence conditions, the clinical correlation identified here is narrow and lacks a clear, high-value therapeutic or diagnostic intervention that would unlock significant market spend. The addressable demand remains speculative without a corresponding proprietary solution or platform technology to capture the intersection of these two markets."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This is an observational clinical study characterizing a physiological correlation, which does not constitute a technology, intervention, or product ready for commercial application."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper is a clinical observational study reporting correlations between obesity and hearing loss, which describes a biological phenomenon rather than a novel, patentable technology or proprietary method. There is no underlying IP to defend, as clinical diagnostic findings of this nature are generally ineligible for patent protection."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The title indicates a descriptive clinical study on hearing loss and obesity rather than the identification of a molecular target or the development of an HTS-compatible assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43074318",
+  "title": "Plasma density manipulation in staged discharge capillaries for plasma-based accelerators.",
+  "abstract": "",
+  "authors": [
+   "Angelo Biagioni",
+   "Lucio Crincoli",
+   "Romain Demitra",
+   "Mario Galletti",
+   "Valerio Lollo",
+   "Donato Pellegrini",
+   "Riccardo Pompili",
+   "Massimo Ferrario",
+   "Arie Zigler"
+  ],
+  "journal": "Physical review. E",
+  "date": "2026-11-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43074318/",
+  "source": "PubMed",
+  "pi": "Arie Zigler",
+  "pi_affiliation": "Hebrew University, Racah Institute of Physics, Jerusalem 91904, Israel.",
+  "pi_full_name": "Arie Zigler",
+  "score": 21,
+  "summary": "This research explores precise control of plasma density within staged capillaries to optimize the performance of plasma-based particle accelerators. By managing the plasma medium more effectively, the team aims to improve the stability and energy efficiency of next-generation high-energy physics platforms.",
+  "opportunity": "The technology offers a pathway to miniaturizing high-energy particle accelerators, potentially enabling compact radiation therapy systems for precision oncology or advanced industrial materials-characterization tools.",
+  "fields": [
+   "Medical Device",
+   "Imaging",
+   "Clean Energy",
+   "Other"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 6,
+    "reason": "While staged capillary discharge represents a critical incremental advancement in solving the beam quality and energy stability challenges of laser-plasma accelerators, it functions as an optimization of existing architectural paradigms rather than a paradigm-shifting discovery. It is an important engineering enablement for the field, but it remains a refinement of well-established plasma wakefield acceleration concepts."
+   },
+   "commercial_potential": {
+    "score": 3,
+    "reason": "This research focuses on fundamental physics in plasma-based acceleration, which remains a long-term, high-risk infrastructure challenge rather than a near-term industrial or clinical product. While it contributes to the development of compact accelerators, the translation to a commercial service or licensable technology is currently distant and lacks a clear market path."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "While plasma-based accelerators hold long-term disruptive potential for compact radiation sources and high-energy physics, this work focuses on a highly specific niche of experimental physics rather than a commercially scalable application. The addressable market is currently limited to specialized research facilities and government laboratories rather than broad industrial or clinical adoption."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This work focuses on fundamental plasma physics and the architectural control of discharge capillaries, which remains at a low TRL (experimental proof-of-concept) level. It addresses critical bottlenecks in plasma-based acceleration, but is several years away from integration into a deployable industrial or medical accelerator system."
+   },
+   "ip_strength": {
+    "score": 6,
+    "reason": "The paper describes a technical optimization of plasma-based accelerator hardware, which represents a clear engineering innovation capable of being protected via utility patents. However, the contribution is an incremental refinement of existing capillary discharge techniques rather than a novel, foundational platform paradigm, limiting its breadth of defensibility."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This paper focuses on plasma physics and particle acceleration technology, containing no biological molecules, disease links, or biochemical screening assays.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43091439",
+  "title": "From Drug Toxicity to System Failure: A FAIR-Swiss Cheese Framework for Model-Based Allocation of Excess Risk in Immune Checkpoint Inhibitor-Related Adverse Events.",
+  "abstract": "",
+  "authors": [
+   "Eytan Ellenberg",
+   "Adar Yaacov",
+   "Eldad Katorza",
+   "Noam Asna"
+  ],
+  "journal": "Medical sciences (Basel, Switzerland)",
+  "date": "2026-11-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43091439/",
+  "source": "PubMed",
+  "pi": "Noam Asna",
+  "pi_affiliation": "Helmsley Cancer Center-Shaare Zedek Medical Center, The Hebrew University of Jerusalem, Shmuel Bait 12, Jerusalem 9103102, Israel.; Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem 9112102, Israel.",
+  "pi_full_name": "Noam Asna",
+  "score": 23,
+  "summary": "This research introduces a 'FAIR-Swiss Cheese' framework that models how individual vulnerabilities and immune checkpoint inhibitor treatments combine to cause systemic health failures. It provides a structured mathematical approach to predict and mitigate complex adverse events in cancer immunotherapy.",
+  "opportunity": "This framework offers a high-value software tool for pharmaceutical companies and clinical researchers to enhance patient stratification and reduce trial failure rates caused by immune-related adverse events.",
+  "fields": [
+   "Software/AI",
+   "Clinical",
+   "Immunology",
+   "Drug Discovery"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 6,
+    "reason": "The paper introduces a structured, multi-factorial framework for systemic risk assessment in ICI-related adverse events, which offers a practical improvement over existing linear toxicity models. While it is a valuable analytical contribution for clinical safety, it remains an integrative conceptual model rather than a foundational platform technology or a transformative discovery in biological mechanism."
+   },
+   "commercial_potential": {
+    "score": 4,
+    "reason": "The paper describes a conceptual framework for risk modeling rather than a validated diagnostic tool or a proprietary therapeutic asset, making the path to commercialization indirect and speculative. Without tangible software, algorithms, or validated clinical decision support tools, the commercial utility remains abstract and lacks a clear intellectual property moat."
+   },
+   "market_size": {
+    "score": 7,
+    "reason": "Immune checkpoint inhibitors (ICIs) represent a high-growth, multi-billion dollar oncology market, and the management of immune-related adverse events (irAEs) is a critical, unmet clinical need for drug developers and oncologists. The framework addresses a significant bottleneck in clinical trial safety and therapeutic utility, though its immediate commercial scalability depends on adoption by regulatory bodies and major pharmaceutical pipeline management."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "The paper describes a conceptual, risk-allocation framework rather than a validated diagnostic or predictive tool, placing it in the realm of theoretical clinical methodology. It lacks the empirical validation or clinical integration required to move beyond early-stage academic research."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "This paper presents a theoretical framework for risk assessment rather than a novel, patentable technological composition or technical process. It primarily utilizes existing data-modeling logic, which is generally difficult to defend as intellectual property under current patent eligibility standards for abstract mathematical methods."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The paper focuses on a theoretical 'FAIR-Swiss Cheese' framework for risk modeling rather than identifying a specific molecular target or describing a high-throughput assay for drug screening. It lacks the experimental components necessary for an HTS collaboration.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43085292",
+  "title": "Prehospital whole blood warming and trauma-induced coagulopathy in combat casualties: A retrospective cohort study.",
+  "abstract": "",
+  "authors": [
+   "Omer Talmon",
+   "Saar Sharon",
+   "Teva Amir",
+   "Pavel Eidelman",
+   "Inbal Dym",
+   "Irina Radomislensky",
+   "Danielle Akler",
+   "Cole D Bendor",
+   "Harel Gershgoren",
+   "Gal Khanchin",
+   "Aeyal Raz",
+   "Arthur Shapiro",
+   "Danny Epstein"
+  ],
+  "journal": "The American journal of emergency medicine",
+  "date": "2026-11-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43085292/",
+  "source": "PubMed",
+  "pi": "Arthur Shapiro",
+  "pi_affiliation": "Israel Defense Forces Medical Corps, Tel-Hashomer, Ramat Gan, Israel; Department of Military Medicine, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Arthur Shapiro",
+  "score": 21,
+  "summary": "This retrospective study examines the impact of prehospital whole blood warming protocols on mitigating trauma-induced coagulopathy in combat-injured patients. The research highlights the critical importance of maintaining thermal homeostasis in the field to improve survival outcomes for severe hemorrhage.",
+  "opportunity": "There is a significant commercial opportunity to develop ruggedized, portable, and high-efficiency blood warming devices optimized for prehospital, tactical, and remote trauma settings.",
+  "fields": [
+   "Medical Device",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "This study is an observational retrospective analysis of existing clinical practices rather than the development of a novel technology, therapeutic, or fundamental scientific breakthrough. While it provides useful clinical validation for field applications, it does not represent an innovation in methodology or a novel scientific discovery."
+   },
+   "commercial_potential": {
+    "score": 4,
+    "reason": "This is a retrospective clinical study evaluating a therapeutic procedure rather than a novel, proprietary technology or platform. While clinically relevant, the findings inform medical protocol rather than representing a distinct, protectable commercial product or licensable IP."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "While trauma care is a large segment, the specific application of prehospital whole blood warming is a highly niche procedural optimization within military and specialized EMS settings, limiting the total addressable market size compared to broader diagnostic or therapeutic platforms."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This study analyzes clinical data from combat casualties, representing an evaluation of an established therapeutic intervention already being utilized in high-stakes, real-world trauma environments. The research focuses on optimizing a mature clinical protocol rather than developing a nascent laboratory technology."
+   },
+   "ip_strength": {
+    "score": 2,
+    "reason": "This is a retrospective clinical observation study evaluating existing medical practices rather than a novel, patentable technological invention. As it describes the application of established blood-warming methods in a specific clinical context, it lacks the technical novelty or proprietary intellectual property required for significant defensibility."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The study is a retrospective clinical observation of a transfusion protocol rather than the identification of a molecular target or the development of a druggable assay. It lacks a specific molecular target for screening and does not describe a method for high-throughput chemical or biological testing.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43085294",
+  "title": "Decomposing time to hip fracture surgery into emergency department and post-emergency department delay.",
+  "abstract": "",
+  "authors": [
+   "Barry Hahn",
+   "Evan Avraham Alpert",
+   "Or Omer",
+   "Romi Kazoom",
+   "Shaden Salameh",
+   "Ahmad Nama"
+  ],
+  "journal": "The American journal of emergency medicine",
+  "date": "2026-11-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43085294/",
+  "source": "PubMed",
+  "pi": "Ahmad Nama",
+  "pi_affiliation": "Department of Emergency Medicine, Hadassah University Medical Center, Jerusalem, Israel; Hebrew University School of Medicine, Jerusalem, Israel.",
+  "pi_full_name": "Barry Hahn",
+  "pi_email": "barry@hadassah.org.il.",
+  "score": 18,
+  "summary": "This study analyzes the components of wait times for hip fracture surgeries by differentiating between emergency department delays and subsequent hospital delays. By isolating these timeframes, the research identifies specific bottlenecks in orthopedic patient flow to improve surgical outcomes and hospital efficiency.",
+  "opportunity": "The findings provide a data-driven framework for developing AI-based hospital operational software that optimizes triage and surgical scheduling to reduce clinical complications in geriatric orthopedics.",
+  "fields": [
+   "Clinical",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "The study appears to be a descriptive epidemiological or process-improvement analysis of existing clinical workflows rather than the introduction of a new technology or scientific paradigm. It provides incremental refinement of known metrics rather than a groundbreaking methodological or mechanistic innovation."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This appears to be a clinical observational study or a process improvement analysis rather than a technology development. It identifies inefficiencies in hospital workflows but does not describe a proprietary product, device, or software platform with direct commercial scalability."
+   },
+   "market_size": {
+    "score": 4,
+    "reason": "The paper describes a retrospective clinical analysis of procedural delays rather than a commercial product or platform, suggesting a limited market of academic or hospital-based process improvement tools. The addressable demand is restricted to specific healthcare quality management niches rather than a scalable deep-tech or life-science market."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This study addresses operational healthcare workflow efficiency in a clinical setting, making it immediately applicable for integration into hospital quality-improvement protocols without requiring additional R&D or regulatory approval."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper presents a retrospective observational analysis of clinical workflows and does not describe a novel technology, device, or proprietary method eligible for patent protection. It is a descriptive study of healthcare delivery rather than an invention with IP defensibility."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper is a clinical observational study focused on surgical logistics and patient transit times, lacking any molecular target, biological disease mechanism, or assay suitable for high-throughput screening.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43091748",
+  "title": "Comprehensive Search for Channels in African Swine Fever Virus.",
+  "abstract": "",
+  "authors": [
+   "Mohit Yadav",
+   "Isaiah T Arkin"
+  ],
+  "journal": "International journal of molecular sciences",
+  "date": "2026-11-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43091748/",
+  "source": "PubMed",
+  "pi": "Isaiah T Arkin",
+  "pi_affiliation": "Department of Biomedical Engineering, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong SAR, China.; Department of Biological Chemistry, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Edmond J. Safra Campus, Jerusalem 9190400, Israel.",
+  "pi_full_name": "Isaiah T Arkin",
+  "score": 19,
+  "summary": "Hebrew University researchers have conducted a structural and functional analysis to identify ion channels within the African Swine Fever Virus (ASFV), which are essential for viral survival and replication. By mapping these specialized proteins, the study provides a roadmap for targeting the virus's physiological vulnerabilities using small-molecule inhibitors.",
+  "opportunity": "This research provides a foundational platform for developing novel, high-specificity antiviral therapeutics and prophylactic treatments to combat the multi-billion dollar economic impact of ASFV on the global livestock industry.",
+  "fields": [
+   "Drug Discovery",
+   "AgriTech",
+   "Vaccines"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "The identification of channels in a virus is a foundational structural biology exercise that typically provides incremental mechanistic insight rather than breakthrough innovation. Without evidence of novel therapeutic targeting or a transformative platform methodology, this work represents standard academic characterization rather than a disruptive deep-tech advancement."
+   },
+   "commercial_potential": {
+    "score": 3,
+    "reason": "Identifying ion channels in a pathogen is a fundamental biological study that lacks immediate translational application or a clear product roadmap. Without evidence of a druggable target or an assay-ready platform, the path to commercialization is highly speculative and long-term."
+   },
+   "market_size": {
+    "score": 8,
+    "reason": "African Swine Fever is a devastating global agricultural crisis that causes billions in economic losses annually, creating a massive, urgent, and non-discretionary market demand for diagnostic or therapeutic interventions. The commercial potential is significant as pork producers and governments are highly motivated to invest in any viable strategy to mitigate widespread livestock mortality."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This study is a foundational, discovery-based investigation into the structural biology and channel properties of the African Swine Fever Virus, representing early-stage academic research. It lacks the therapeutic validation or industrial scalability required to move beyond the laboratory bench toward commercial application."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "The paper describes a basic research characterization of viral proteins rather than a novel therapeutic or diagnostic invention, offering little in the way of immediate proprietary, defensible claims. Without a specific application or engineered composition, the underlying work is largely descriptive and lacks the strategic IP framing required for high commercial defensibility."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 3,
+  "hts_reason": "The title suggests a search for targets, but lacks a specific molecule/target identification, a disease-link mechanism, and a validated high-throughput assay description.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43090849",
+  "title": "Feasibility and Preliminary Outcomes of a 16-Week Hostel-Based Resistance Training Programme for Adults with Prader-Willi Syndrome.",
+  "abstract": "",
+  "authors": [
+   "Michael M Melamed Yekel",
+   "Naama Constantini",
+   "Harry J Hirsch",
+   "Varda Gross-Tsur"
+  ],
+  "journal": "Journal of clinical medicine",
+  "date": "2026-11-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43090849/",
+  "source": "PubMed",
+  "pi": "Varda Gross-Tsur",
+  "pi_affiliation": "Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem 9112102, Israel.; Israel Multidisciplinary Prader-Willi Syndrome Clinic, Neuropediatric Unit, Department of Pediatrics, Shaare Zedek Medical Center, Jerusalem 9103102, Israel.",
+  "pi_full_name": "Varda Gross-Tsur",
+  "score": 11,
+  "summary": "This study evaluates the effectiveness and safety of a structured 16-week resistance training regimen designed for adults living with Prader-Willi Syndrome. The research highlights the potential for non-pharmacological, lifestyle-based interventions to improve physical health and functional outcomes in this specific patient population.",
+  "opportunity": "The findings support the commercial development of specialized digital health platforms or wearable-assisted monitoring tools that standardize and incentivize physical rehabilitation protocols for rare genetic syndromes.",
+  "fields": [
+   "Clinical",
+   "Other"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "The study describes a clinical exercise intervention protocol rather than a scientific breakthrough, offering incremental validation of existing physiological principles in a specific patient population. It lacks the IP-protectable, platform-enabling, or disruptive technology characteristics required for a higher novelty rating."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This study focuses on a clinical behavioral intervention (hostel-based exercise) which lacks the scalability, proprietary intellectual property, or clear monetization pathway required for a high-impact commercial venture. It represents a public health or social care service model rather than a scalable deep-tech or life-science product."
+   },
+   "market_size": {
+    "score": 2,
+    "reason": "Prader-Willi syndrome is an ultra-rare orphan disease, and a hostel-based resistance training program targets a highly niche, non-scalable intervention model with extremely limited commercial addressability."
+   },
+   "trl": {
+    "score": 4,
+    "reason": "This is a feasibility study focused on a lifestyle intervention rather than a scalable drug or device, representing a proof-of-concept for a clinical service model rather than a commercializable technology."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "The paper describes a clinical intervention (a resistance training programme) which is a methodology rather than a novel, protectable composition of matter, device, or proprietary platform technology."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The paper does not identify a specific new molecule or target, nor does it describe a testable assay; it only discusses a training program for Prader‑Willi syndrome, lacking the required elements for HTS collaboration.",
+  "hts_eval_model": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "id": "pubmed_43081878",
+  "title": "Drug-associated sacroiliac bone marrow oedema on imaging.",
+  "abstract": "",
+  "authors": [
+   "Suhail Aamar"
+  ],
+  "journal": "Clinical and experimental rheumatology",
+  "date": "2026-11-10",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43081878/",
+  "source": "PubMed",
+  "pi": "Suhail Aamar",
+  "pi_affiliation": "Rheumatology Unit, Assuta-Ashdod University Hospital, Faculty of Health Sciences, Ben-Gurion University of the Negev, Beer-Sheva; and Rheumatology Clinic, Hadassah-Hebrew University Medical Center, Mount Scopus Hospital, Jerusalem, Israel. suhail_aamar@hotmail.com.",
+  "pi_full_name": "Suhail Aamar",
+  "pi_email": "suhail_aamar@hotmail.com.",
+  "score": 9,
+  "summary": "This research explores the phenomenon of drug-induced bone marrow edema in the sacroiliac joint, a condition that can complicate the diagnosis of inflammatory spondyloarthritis. By identifying specific pharmacologic triggers for these imaging findings, the study aims to improve diagnostic accuracy and prevent the misdiagnosis of patients undergoing treatment for unrelated conditions.",
+  "opportunity": "There is a commercial opportunity to develop an AI-powered clinical decision support tool that integrates patient medication history with radiological image analysis to automatically flag drug-associated edema and reduce diagnostic errors.",
+  "fields": [
+   "Diagnostics",
+   "Imaging",
+   "Clinical",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This paper represents a descriptive clinical observation or literature review of known phenomena rather than a novel diagnostic, therapeutic, or platform innovation. It provides incremental clinical awareness rather than ground-breaking scientific or industrial advancement."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This appears to be a clinical observational study or review paper rather than a novel technology, therapeutic, or diagnostic device. It lacks the intellectual property potential or unique platform utility required for high commercial viability."
+   },
+   "market_size": {
+    "score": 2,
+    "reason": "This paper addresses a very narrow, niche clinical observation regarding imaging findings, which lacks the breadth or commercial scale to support a substantial investment market. It functions as a specialized diagnostic note rather than a broad platform or high-growth clinical solution."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This paper is a descriptive clinical imaging study or case report rather than a technological development, meaning it has no inherent TRL for commercialization or industrial application. It documents a clinical observation but does not introduce a tool, diagnostic platform, or therapeutic intervention."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper appears to be a clinical observation or radiological review of existing drug-associated side effects, which constitutes descriptive medical knowledge rather than a novel, patentable invention or proprietary technology."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The paper is a clinical/radiological observation of drug-associated side effects rather than an experimental study; it fails to identify a specific molecular target for screening or describe a druggable assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43093736",
+  "title": "Prevention of Experimental Severe Malaria.",
+  "abstract": "",
+  "authors": [
+   "Ahmed Rishiq",
+   "Ida Birman",
+   "Myriam Grunewald",
+   "Ofer Mandelboim",
+   "Rinat Abramovitch",
+   "Jacob Golenser"
+  ],
+  "journal": "Pharmaceutics",
+  "date": "2026-11-09",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43093736/",
+  "source": "PubMed",
+  "pi": "Jacob Golenser",
+  "pi_affiliation": "Department of Microbiology and Molecular Genetics, Kuvin Center for the Study of Infectious and Tropical Diseases, The Hebrew University of Jerusalem, Jerusalem 9112102, Israel.",
+  "pi_full_name": "Jacob Golenser",
+  "score": 23,
+  "summary": "This research explores novel therapeutic interventions to block the progression of severe malaria by targeting the underlying mechanisms of host-pathogen interactions. The findings provide a potential pharmacological framework for mitigating life-threatening complications associated with Plasmodium falciparum infections.",
+  "opportunity": "The development of a prophylactic or adjunctive therapy for severe malaria represents a high-impact market opportunity for treating drug-resistant strains in emerging economies and among traveling populations.",
+  "fields": [
+   "Drug Discovery",
+   "Immunology",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "The title suggests a study on malaria prevention that lacks distinct indications of a disruptive therapeutic modality or novel mechanism beyond established pharmacological interventions. Without evidence of a transformative platform or unique technological breakthrough, this represents incremental clinical research rather than high-novelty deep tech."
+   },
+   "commercial_potential": {
+    "score": 6,
+    "reason": "While preventing severe malaria addresses a massive global health need with clear clinical utility, the lack of specific mechanistic detail makes it difficult to assess the novelty of the IP or the technical viability of the intervention as a platform. Without information on the therapeutic modality, it remains unclear if this represents a highly scalable product or a incremental improvement on existing prophylactic strategies."
+   },
+   "market_size": {
+    "score": 9,
+    "reason": "Severe malaria represents a massive global health burden with high mortality in endemic regions, creating a multi-billion dollar addressable market driven by government, NGO, and institutional procurement. The demand for effective preventative measures is critically urgent, underscoring significant commercial and socioeconomic value."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "As an experimental study demonstrating prevention of severe malaria in a laboratory model, the work is at the foundational proof-of-concept stage. Significant hurdles regarding clinical safety, human efficacy trials, and manufacturing scalability remain before it can be considered near-market."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "The paper describes a fundamental biological mechanism for malaria prevention without specifying a novel proprietary therapeutic entity, molecular structure, or unique delivery platform. Without a defined chemical or biological composition of matter to protect, the IP defensibility is low and lacks the necessary specificity for a strong patent filing."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The title is too broad to identify a specific molecular target or a defined, testable assay for high-throughput screening. It lacks the necessary technical detail to assess collaboration potential without the supporting abstract or text.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43079405",
+  "title": "Preparing future physicians for drug-related clinical decisions: a pedagogical approach to clinical decision support systems training.",
+  "abstract": "",
+  "authors": [
+   "Hila Meiri",
+   "Hadar Arien-Zakay"
+  ],
+  "journal": "BMC medical education",
+  "date": "2026-09-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43079405/",
+  "source": "PubMed",
+  "pi": "Hadar Arien-Zakay",
+  "pi_affiliation": "Institute for Drug Research, School of Pharmacy, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, 9112001, Israel. hadar.az@mail.huji.ac.il.",
+  "pi_full_name": "Hadar Arien-Zakay",
+  "pi_email": "hadar.az@mail.huji.ac.il.",
+  "score": 10,
+  "summary": "This research focuses on developing educational methodologies to train medical students in the effective use of clinical decision support systems (CDSS) for drug-related choices. It aims to bridge the gap between complex software capabilities and the practical, safe application of these tools in real-world clinical workflows.",
+  "opportunity": "There is a significant commercial opportunity in developing specialized educational platforms and certification software that integrate clinical decision support tools into medical school curricula to reduce malpractice and improve prescribing efficacy.",
+  "fields": [
+   "Software/AI",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "The paper focuses on pedagogical methodology within existing clinical training frameworks rather than introducing a novel technological platform or a breakthrough scientific discovery. It represents incremental academic research in medical education rather than a protectable, deep-tech innovation."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This paper focuses on medical pedagogy and curriculum design rather than a novel technology, drug, or diagnostic tool. It lacks the intellectual property potential or scalable technical innovation required for a commercial venture."
+   },
+   "market_size": {
+    "score": 2,
+    "reason": "The paper focuses on pedagogical methodology for medical education rather than the development of a scalable, proprietary technology or a high-growth market asset. The addressable demand is restricted to a niche segment of academic medical training programs with negligible potential for broad commercial monetization."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "The work focuses on pedagogical training rather than developing or deploying a new clinical decision support system; it is still in the conceptual/educational stage with no evidence of a working prototype or market deployment."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper describes a pedagogical approach for medical training rather than a novel, proprietary technological invention. It lacks the technical novelty or patentable subject matter required for IP defensibility in a deep-tech context."
+   }
+  },
+  "eval_model": "groq:openai/gpt-oss-20b",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper focuses on educational methods for physicians and does not identify a specific molecule or target, link it to a disease, or describe a testable assay—none of the three required elements are present.",
+  "hts_eval_model": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "id": "pubmed_43074062",
+  "title": "Response to: \"To guide or not to guide percutaneous dilational tracheostomy? Bronchoscope, ultrasound or nothing?\".",
+  "abstract": "",
+  "authors": [
+   "Akiva Nachshon",
+   "Avishai Shapiro",
+   "Smadar Goldfarb",
+   "Natalia Kuzmina",
+   "Marc Romain",
+   "Asaf Schwartz",
+   "Avraham Abutbul",
+   "Ido Vilchik",
+   "Michael Beil",
+   "Peter V van Heerden"
+  ],
+  "journal": "Critical care (London, England)",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43074062/",
+  "source": "PubMed",
+  "pi": "Peter V van Heerden",
+  "pi_affiliation": "Department of Anesthesiology, Critical Care & Pain Medicine, Hadassah Hebrew University Medical Center - Ein Kerem, Jerusalem, 91120, Israel.",
+  "pi_full_name": "Akiva Nachshon",
+  "pi_email": "akivan@hadassah.org.il.",
+  "score": 14,
+  "summary": "This paper discusses the clinical debate surrounding the necessity of bronchoscopic or ultrasound guidance during percutaneous dilational tracheostomy procedures. It addresses whether routine imaging is essential for safety or if the procedure can be effectively performed without advanced visualization tools.",
+  "opportunity": "There is an opportunity to develop low-cost, portable, and AI-integrated ultrasound guidance systems specifically optimized to streamline bedside airway management procedures.",
+  "fields": [
+   "Medical Device",
+   "Imaging",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 1,
+    "reason": "This paper is a letter to the editor providing commentary on existing literature rather than presenting original experimental data or a new technological advancement. It offers no new scientific discoveries, inventions, or innovative methodologies."
+   },
+   "commercial_potential": {
+    "score": 1,
+    "reason": "This paper is a letter to the editor regarding clinical guidance preferences rather than original technology development, offering no intellectual property, novel product, or scalable platform. It addresses procedural consensus rather than commercial innovation."
+   },
+   "market_size": {
+    "score": 2,
+    "reason": "This paper is a narrow clinical correspondence regarding procedural technique rather than a proprietary technology, platform, or innovation. It addresses a debate on standard-of-care best practices rather than a scalable market opportunity."
+   },
+   "trl": {
+    "score": 9,
+    "reason": "This paper addresses clinical best practices for an established, standard-of-care medical procedure using widely adopted, high-TRL technologies like bronchoscopy and ultrasound. The techniques are already integrated into routine intensive care medicine and do not require further technological development for implementation."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This paper is a clinical editorial or letter to the editor debating procedural standards of care rather than describing a novel, patentable technological invention. It offers no proprietary technical innovation or IP-eligible subject matter."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a target to a disease, and it does not describe a testable assay; it appears to be a commentary on procedural guidance techniques.",
+  "hts_eval_model": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "id": "pubmed_43073533",
+  "title": "Gene therapy for developmental and epileptic encephalopathies: a mechanism-driven framework for therapeutic design.",
+  "abstract": "",
+  "authors": [
+   "Mustafa Obeid",
+   "Bruria Ben-Zeev",
+   "Yael Weiss",
+   "Rami I Aqeilan"
+  ],
+  "journal": "EMBO molecular medicine",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43073533/",
+  "source": "PubMed",
+  "pi": "Rami I Aqeilan",
+  "pi_affiliation": "The Concern Foundation Laboratories, The Lautenberg Center for Immunology and Cancer Research, Department of Immunology and Cancer Research-IMRIC, Hebrew University-Hadassah Medical School, Jerusalem, Israel. ramiaq@mail.huji.ac.il.",
+  "pi_full_name": "Rami I Aqeilan",
+  "pi_email": "ramiaq@mail.huji.ac.il.",
+  "score": 27,
+  "summary": "This paper establishes a structured, mechanism-based framework for designing gene therapies to treat complex developmental and epileptic encephalopathies. By mapping specific genetic mutations to precise therapeutic interventions, the authors aim to improve the efficacy and safety of interventions for these severe neurological disorders.",
+  "opportunity": "The framework provides a standardized development pipeline that can be commercialized as a platform for de-risking and accelerating the R&D of gene therapies targeting rare, intractable epilepsy syndromes.",
+  "fields": [
+   "Genomics",
+   "Neuroscience",
+   "Drug Discovery",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 4,
+    "reason": "This paper represents a conceptual review and framework proposal rather than a primary research breakthrough or a new therapeutic modality. While it provides a valuable synthesis for the field, it functions as a strategic roadmap for existing technologies rather than introducing a novel discovery or core intellectual property."
+   },
+   "commercial_potential": {
+    "score": 9,
+    "reason": "The framework provides a clear, actionable roadmap for developing precision gene therapies for a high-unmet-need patient population, which is highly attractive for both platform licensing and rapid clinical translation. By establishing a mechanism-driven design approach, it effectively de-risks the drug discovery process for therapeutic developers."
+   },
+   "market_size": {
+    "score": 7,
+    "reason": "Developmental and epileptic encephalopathies (DEEs) represent a severe, high-unmet-need market with significant potential for premium pricing and orphan drug designation benefits. However, the market is segmented across rare genetic variants, which creates challenges for broad scalability compared to large-population chronic disease platforms."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This paper presents a theoretical framework and strategic roadmap for therapeutic design rather than reporting on a validated clinical asset or a demonstrated prototype. As a conceptual review, it sits at the early research/feasibility stage and lacks the empirical proof-of-concept data required for higher TRL categorization."
+   },
+   "ip_strength": {
+    "score": 4,
+    "reason": "This paper presents a conceptual framework and literature review rather than a novel, proprietary therapeutic composition or technology, making its specific IP footprint low. While it identifies potential targets for intervention, the underlying science resides largely within the public domain, offering limited opportunity for broad, defensible patent protection."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "This is a review-style framework paper that discusses broad therapeutic strategies rather than identifying a specific novel target or a discrete high-throughput assay for drug discovery.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43073011",
+  "title": "Diagnostic yield of aetiological workup in suspected acute myocarditis: a single-centre retrospective cohort study.",
+  "abstract": "",
+  "authors": [
+   "Ofir Rabi",
+   "Yonit Wiener-Well",
+   "Ziv Dadon",
+   "Mohammad Karmi",
+   "Louay Taha",
+   "Adi Chick",
+   "Maayan Shrem",
+   "Akiva Brin",
+   "Rafael Hitter",
+   "Itshak Amsalem",
+   "Asher Schnur",
+   "Eyal Ben Zvi",
+   "Michael Glikson",
+   "Elad Asher"
+  ],
+  "journal": "Open heart",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43073011/",
+  "source": "PubMed",
+  "pi": "Elad Asher",
+  "pi_affiliation": "Jesselson Integrated Heart Center, Shaare Zedek Medical Center, The Eisenberg R&D Authority and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Ofir Rabi",
+  "pi_email": "ofirrab@szmc.org.il.",
+  "score": 11,
+  "summary": "This retrospective study examines the diagnostic effectiveness of current clinical procedures used to identify the causes of suspected acute myocarditis. It highlights the challenges in achieving a definitive diagnosis and underscores the potential for more comprehensive testing protocols in clinical practice.",
+  "opportunity": "There is a commercial opening for advanced multi-omics or AI-driven diagnostic decision support tools that can increase the diagnostic yield for ambiguous cardiac inflammatory conditions.",
+  "fields": [
+   "Diagnostics",
+   "Clinical"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This study is a retrospective cohort analysis of clinical diagnostic practices, which offers incremental observational data rather than a novel diagnostic modality or breakthrough scientific discovery. It provides utility for standardizing existing clinical pathways but lacks the innovative or platform-enabling character required for a higher novelty score."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "The study is a retrospective analysis of diagnostic yield; it does not present a new technology, product, or clear pathway to a licensable solution, offering limited commercial opportunity."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "The paper focuses on a retrospective clinical diagnostic yield study rather than a novel platform or technology, addressing a niche clinical workflow that lacks the scalability or high-growth potential of a broad market solution."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This is a retrospective observational study evaluating clinical practice rather than developing a new technology, platform, or diagnostic tool. It offers clinical insights into diagnostic outcomes but lacks the technological innovation or product development cycle required for higher TRL ratings."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This is an observational retrospective clinical study evaluating diagnostic outcomes rather than a novel technology, method, or composition of matter; it offers no protectable intellectual property."
+   }
+  },
+  "eval_model": "groq:openai/gpt-oss-20b",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This is a retrospective clinical cohort study focused on diagnostic protocols rather than molecular targets, drug discovery, or HTS-compatible assays.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43071546",
+  "title": "Exploring bacteria-phage interplay: A protocol for identifying and analyzing RNA-RNA interactions.",
+  "abstract": "",
+  "authors": [
+   "Aviezer Silverman",
+   "Reut Wasserman",
+   "Jerusha Stephen",
+   "Shahd Sharabati",
+   "Sahar Melamed"
+  ],
+  "journal": "STAR protocols",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43071546/",
+  "source": "PubMed",
+  "pi": "Sahar Melamed",
+  "pi_affiliation": "Department of Microbiology and Molecular Genetics, Institute for Medical Research Israel-Canada, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: sahar.melamed@mail.huji.ac.il.",
+  "pi_full_name": "Sahar Melamed",
+  "pi_email": "sahar.melamed@mail.huji.ac.il.",
+  "score": 15,
+  "summary": "This paper establishes a standardized methodology to map and characterize the complex RNA-RNA interactions occurring between bacteria and their infecting phages. By providing a clear protocol for these molecular dialogues, the research enables a deeper understanding of how phages manipulate bacterial host machinery.",
+  "opportunity": "This protocol provides a foundational tool for the precision engineering of CRISPR-based antimicrobials and the development of phage-based therapeutics to overcome antibiotic resistance.",
+  "fields": [
+   "Synthetic Biology",
+   "Drug Discovery",
+   "Genomics"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "The paper focuses on a technical protocol for analyzing known interaction types rather than introducing a novel biological discovery or a transformative diagnostic/therapeutic platform. While useful for researchers, it functions as an incremental methodological refinement rather than a groundbreaking innovation."
+   },
+   "commercial_potential": {
+    "score": 3,
+    "reason": "This paper describes a laboratory protocol for characterizing molecular interactions, which is a foundational research tool rather than a protectable therapeutic or industrial product. While it may support future drug discovery, it lacks the proprietary edge or clear path to market required for higher commercial potential."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "While phage therapy and RNA-based diagnostics are high-potential fields, this paper focuses on a foundational laboratory protocol for identifying RNA-RNA interactions, which represents a narrow, research-tool utility rather than a direct addressable market. The commercial value is limited to the niche bioinformatics and molecular biology research-reagent sector rather than a clinical or industrial application."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This paper describes a laboratory protocol for identifying RNA-RNA interactions, which represents foundational methodological research rather than a validated commercial tool or clinical application. It is a bench-scale analytical technique that requires further development and validation before it can function as an integrated industrial or diagnostic platform."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "This paper describes a methodological protocol for laboratory analysis, which generally lacks the novelty and non-obviousness required for strong patent protection. As a workflow for identifying biological interactions rather than a proprietary composition of matter or a specific therapeutic agent, it offers minimal defensibility as an intellectual property asset."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The paper is a methodological protocol for studying general RNA-RNA interactions rather than identifying a specific disease-linked target or therapeutic molecule. It lacks a defined disease context and a quantifiable assay suitable for high-throughput drug screening.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43071348",
+  "title": "Association of cigarette smoking with senile entropion, ectropion, and dermatochalasis: a large multicenter cohort study.",
+  "abstract": "",
+  "authors": [
+   "Yossi Eshel",
+   "Natan Lishinsky-Fischer",
+   "Nir Erdinest",
+   "Ofira Zloto",
+   "Denise Wajnsztajn",
+   "Shira Amsalem",
+   "Shoham Kubovsky",
+   "Shehzad A Naroo",
+   "Zvi Gur"
+  ],
+  "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43071348/",
+  "source": "PubMed",
+  "pi": "Zvi Gur",
+  "pi_affiliation": "Department of Ophthalmology, Hadassah Medical Center, Ein Kerem Campus, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel. zvigur90@gmail.com.",
+  "pi_full_name": "Zvi Gur",
+  "pi_email": "zvigur90@gmail.com.",
+  "score": 8,
+  "summary": "This large-scale cohort study identifies a significant statistical correlation between long-term cigarette smoking and the development of age-related eyelid conditions, including entropion, ectropion, and dermatochalasis. The findings suggest that smoking-induced tissue degeneration plays a measurable role in periocular structural decline.",
+  "opportunity": "These findings provide a validated clinical biomarker set that could be integrated into AI-driven diagnostic software for ophthalmology clinics to improve preventative care and surgical risk stratification for smokers.",
+  "fields": [
+   "Clinical",
+   "Software/AI",
+   "Imaging"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 2,
+    "reason": "This study is an incremental observational analysis identifying a correlative health risk rather than a novel scientific discovery, platform technology, or innovative therapeutic intervention. It lacks the groundbreaking mechanism or original insight required to qualify as high-novelty deep tech."
+   },
+   "commercial_potential": {
+    "score": 1,
+    "reason": "This study identifies a lifestyle risk factor for common cosmetic or age-related eyelid conditions, which does not translate into a proprietary therapeutic or diagnostic product. The findings serve public health awareness rather than creating a protectable or commercially viable technology asset."
+   },
+   "market_size": {
+    "score": 3,
+    "reason": "While age-related eyelid conditions are common, they are typically managed via low-cost, mature surgical or aesthetic procedures with limited potential for high-margin, innovative therapeutic disruption. The focus on smoking as an epidemiological risk factor offers little opportunity for scalable commercialization or significant market expansion beyond basic preventative health messaging."
+   },
+   "trl": {
+    "score": 1,
+    "reason": "This is an observational clinical study establishing an epidemiological correlation between smoking and eyelid conditions, providing no new technology, intervention, or commercializable product."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This study is an observational epidemiological analysis of established clinical conditions and provides no novel, patentable technological invention, method of treatment, or proprietary composition of matter."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 1,
+  "hts_reason": "This study is a clinical epidemiological observation linking a lifestyle factor (smoking) to ocular conditions and does not identify a specific molecular target or provide a biochemical assay for HTS development.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43072118",
+  "title": "Beyond steric blocking: Evidence for interfacial reorganization in signal-on impedimetric detection of Listeria monocytogenes.",
+  "abstract": "",
+  "authors": [
+   "Yawen Song",
+   "Revital Krispin Weinstein",
+   "Young Hwan Choe",
+   "Hen Okshtein",
+   "Zvi Hayouka",
+   "Mattan Hurevich",
+   "Assaf Friedler",
+   "Nam Joon Cho",
+   "Shlomo Yitzchaik"
+  ],
+  "journal": "Biosensors & bioelectronics",
+  "date": "2026-11-12",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43072118/",
+  "source": "PubMed",
+  "pi": "Shlomo Yitzchaik",
+  "pi_affiliation": "Institute of Chemistry and Center for Nanoscience and Nanotechnology, The Hebrew University of Jerusalem, Jerusalem, 91904, Israel; Singapore-HUJ Alliance for Research and Enterprise (SHARE), 1 CREATE Way, #03-09 Innovation Wing, 138602, Singapore. Electronic address: shlomo.yitzchaik@mail.huji.ac.il.",
+  "pi_full_name": "Shlomo Yitzchaik",
+  "pi_email": "shlomo.yitzchaik@mail.huji.ac.il.",
+  "score": 19,
+  "summary": "This research reveals that impedimetric biosensors detect bacteria not just by physically blocking current, but through complex changes in the electrical structure of the sensor's surface interface. By identifying these underlying mechanisms, the researchers provide a blueprint for developing significantly more sensitive and reliable real-time pathogen detection systems.",
+  "opportunity": "This discovery enables the development of next-generation, high-sensitivity point-of-care diagnostic devices for rapid food safety screening and clinical pathogen identification.",
+  "fields": [
+   "Diagnostics",
+   "FoodTech",
+   "Materials"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 4,
+    "reason": "The paper provides a mechanistic investigation into signal transduction in electrochemical biosensors, which is scientifically valuable but represents an incremental refinement of established impedimetric sensing principles rather than a groundbreaking, platform-shifting innovation."
+   },
+   "commercial_potential": {
+    "score": 4,
+    "reason": "While impedimetric biosensors for pathogen detection address a clear industrial need, the focus on interfacial reorganization mechanisms is highly academic and lacks a demonstrated performance advantage over existing, established detection platforms. The research addresses a fundamental scientific hurdle rather than providing a clear, competitive path to a scalable commercial diagnostic product."
+   },
+   "market_size": {
+    "score": 4,
+    "reason": "While food safety testing for pathogens like Listeria is a multibillion-dollar global market, this research focuses on a narrow technical optimization of impedimetric sensor interfaces rather than a scalable diagnostic platform. The impact is limited to a niche segment of biosensor development rather than addressing large-scale commercial diagnostic needs."
+   },
+   "trl": {
+    "score": 3,
+    "reason": "This study focuses on the fundamental biophysical mechanism of an impedimetric biosensor rather than prototype development, placing it firmly in the early-stage academic research phase. It lacks the validation in complex food matrices or industrial integration required to move toward commercial readiness."
+   },
+   "ip_strength": {
+    "score": 4,
+    "reason": "The paper describes a fundamental biophysical mechanism for impedimetric sensing rather than a novel, composition-of-matter protected platform or proprietary device architecture. The underlying scientific insight into interfacial reorganization is difficult to fence off via patents, as it primarily characterizes existing sensor phenomena rather than establishing a clear, actionable claim for an industrial product."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 4,
+  "hts_reason": "The paper identifies a specific diagnostic target (Listeria monocytogenes) and describes a testable impedimetric assay method, but it does not represent an HTS drug discovery collaboration as it focuses on clinical diagnostics/sensing rather than molecular target validation for therapeutics.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43060092",
+  "title": "Inter-domain flexibility in F-Box proteins revealed by integrative modeling.",
+  "abstract": "",
+  "authors": [
+   "Ben Shor",
+   "Fenglong Jiao",
+   "Huigang Shi",
+   "Haibin Mao",
+   "Clinton Yu",
+   "Merav Braitbard",
+   "Lan Huang",
+   "Ning Zheng",
+   "Dina Schneidman-Duhovny"
+  ],
+  "journal": "bioRxiv : the preprint server for biology",
+  "date": "2026-11-09",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43060092/",
+  "source": "PubMed",
+  "pi": "Dina Schneidman-Duhovny",
+  "pi_affiliation": "The Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Dina Schneidman-Duhovny",
+  "score": 11,
+  "summary": "This research utilizes integrative modeling to map the structural flexibility of F-box proteins, which are critical components of the cellular machinery responsible for tagging proteins for degradation. By revealing how these proteins change shape, the study provides a deeper understanding of the ubiquitination process that regulates key biological functions.",
+  "opportunity": "This structural insight enables the rational design of PROTACs (Proteolysis Targeting Chimeras) and other small-molecule degraders, offering a high-value platform for drug discovery against previously 'undruggable' disease targets.",
+  "fields": [
+   "Drug Discovery",
+   "Proteomics",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 3,
+    "reason": "This research utilizes existing integrative modeling techniques to map structural biology characteristics of well-characterized proteins, representing an incremental advancement in descriptive structural biology rather than a fundamental breakthrough. It lacks the platform-level innovation or novel methodology required to disrupt current drug discovery pipelines or provide significant new proprietary intellectual property."
+   },
+   "commercial_potential": {
+    "score": 2,
+    "reason": "This paper focuses on fundamental structural biology and computational modeling of protein flexibility, which lacks a direct application or clear path to a commercial product. Without a specific therapeutic target or technological platform described, the utility remains confined to basic research rather than commercial development."
+   },
+   "market_size": {
+    "score": 2,
+    "reason": "This is a fundamental structural biology study regarding the conformational dynamics of F-box proteins; it lacks a clear path to commercial application or a defined addressable market."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This is foundational structural biology research focused on protein domain dynamics rather than a functional therapeutic or industrial technology. It provides descriptive scientific insight without addressing a specific clinical or commercial application."
+   },
+   "ip_strength": {
+    "score": 2,
+    "reason": "The study focuses on basic structural biology of F‑Box proteins, which is unlikely to yield novel, patent‑eligible inventions; the findings are descriptive and not platform‑enabling or clinically relevant."
+   }
+  },
+  "eval_model": "groq:openai/gpt-oss-20b",
+  "added_date": "2026-11-30",
+  "hts_score": 2,
+  "hts_reason": "The paper focuses on structural modeling of a broad protein family (F-box proteins) rather than identifying a specific therapeutic target, disease link, or actionable HTS assay.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
+  "id": "pubmed_43060475",
+  "title": "The binding landscape of Ras/effector interactions provides insights on Ras switching and oncogenesis.",
+  "abstract": "",
+  "authors": [
+   "Atilio Tomazini",
+   "Sagara Gurusinghe",
+   "Sergei Bogomolov",
+   "Julia M Shifman"
+  ],
+  "journal": "bioRxiv : the preprint server for biology",
+  "date": "2026-11-05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43060475/",
+  "source": "PubMed",
+  "pi": "Julia M Shifman",
+  "pi_affiliation": "Department of Biological Chemistry, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+  "pi_full_name": "Julia M Shifman",
+  "score": 24,
+  "summary": "This research maps the complex biophysical interactions between Ras proteins and their downstream effectors, which are critical drivers in many human cancers. By characterizing how Ras switches states at the molecular level, the study identifies specific structural vulnerabilities that could be targeted to inhibit oncogenic signaling.",
+  "opportunity": "This mechanistic map provides a high-resolution blueprint for designing precision small-molecule inhibitors or protein-degradation therapeutics that selectively target mutant Ras isoforms without affecting healthy cellular functions.",
+  "fields": [
+   "Drug Discovery",
+   "Proteomics",
+   "Software/AI"
+  ],
+  "score_breakdown": {
+   "novelty": {
+    "score": 4,
+    "reason": "While this research provides a detailed biophysical characterization of Ras signaling, it represents a mechanistic advancement rather than a paradigm-shifting discovery or a platform-enabling technology. The findings are primarily descriptive and incremental to the well-established understanding of Ras-effector interactions, offering limited potential for immediate industrial or clinical disruption."
+   },
+   "commercial_potential": {
+    "score": 6,
+    "reason": "While Ras is a high-value, 'undruggable' target in oncology, this work focuses on fundamental biophysical mapping rather than a specific therapeutic candidate or validated scaffold. Its value lies in providing a foundational 'roadmap' that could enable future drug discovery programs, but it remains several steps removed from a direct clinical or commercial product."
+   },
+   "market_size": {
+    "score": 9,
+    "reason": "Ras proteins are among the most validated and high-value oncology targets, representing a massive addressable market given their involvement in approximately 30% of all human cancers. Mapping their binding landscape provides foundational, platform-enabling data essential for developing therapeutic inhibitors against historically 'undruggable' oncogenic drivers."
+   },
+   "trl": {
+    "score": 2,
+    "reason": "This paper focuses on fundamental structural biology and the biophysical mapping of Ras-effector protein interactions, which represents foundational research rather than a developed therapeutic candidate or platform technology. While important for target validation, it is at a discovery stage that remains several years and multiple R&D stages away from clinical application."
+   },
+   "ip_strength": {
+    "score": 3,
+    "reason": "This is a fundamental academic study focused on characterizing protein-protein interaction landscapes, which constitutes non-patentable scientific discovery rather than a proprietary therapeutic modality or platform. It lacks the specific composition-of-matter or utility-driven claims required to establish a defensible commercial moat."
+   }
+  },
+  "eval_model": "gemini-3.1-flash-lite",
+  "added_date": "2026-11-30",
+  "hts_score": 5,
+  "hts_reason": "The paper identifies specific targets (Ras isoforms and their effectors) and links them to oncogenesis, but it lacks a defined HTS-ready assay or screening protocol for small molecule modulation.",
+  "hts_eval_model": "gemini-3.1-flash-lite"
+ },
+ {
   "id": "pubmed_43070880",
   "title": "Prediction Accuracy of the Buonsanti Artificial Intelligence Formula.",
   "authors": [
@@ -291,7 +2400,7 @@
   "pi_email": "brezis@mail.huji.ac.il.",
   "pi_affiliation": "Braun School of Public Health and Faculty of Medicine Hadassah-Hebrew University Medical Center Jerusalem, Israel. Electronic address: brezis@mail.huji.ac.il.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 8,
+  "prev_score": "8",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The article discusses finasteride, a known drug, but does not identify a new molecule or target, nor does it link it to a specific disease beyond general use, and it provides no assay or method for testing.",
@@ -885,7 +2994,7 @@
   "pi_email": "",
   "pi_affiliation": "Orthopedic Trauma Unit, Hadassah Hebrew University Hospital, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 14,
+  "prev_score": "14",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The article does not identify a specific new molecule or target, nor link it to a disease, and it only describes normative measurements rather than a testable assay.",
