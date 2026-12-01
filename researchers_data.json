@@ -15401,7 +15401,7 @@
     "pi_full_name": "Gili Greenbaum",
     "pi_email": "gil.g@mail.huji.ac.il.",
     "pi_affiliation": "Department of Ecology, Evolution, and Behavior, Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "avg_score": 13.5,
+    "avg_score": 11.7,
     "max_hts_score": 2,
     "paper_count": 6,
     "description": "The researcher focuses on applying advanced computational and genetic tools to address ecological and evolutionary challenges. Their work spans integrating gene drives with conventional pest control to enhance biosafety, developing network‑based genetic monitoring for landscape fragmentation, and creating predictive models for phenotypic differences using genomic data. Additionally, they build interactive platforms—modelRxiv for model dissemination and DORA for ancient DNA visualization—to democratize access to complex biological models and datasets.",
@@ -15576,39 +15576,31 @@
         "date": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38742634/",
         "journal": "Nucleic acids research",
-        "score": 24,
-        "summary": "DORA is an interactive web platform that aggregates ancient human DNA data with spatial, temporal, and environmental metadata, enabling researchers to visualize and analyze complex, multidimensional datasets. It provides tools for browsing samples, exploring population structure, and integrating climatic layers, while allowing export of subsets for downstream analysis.",
-        "opportunity": "The platform opens a market for advanced genomic data analytics services and educational tools targeting academic, museum, and heritage institutions, with potential for licensing to research consortia and data‑driven storytelling startups.",
+        "score": 13,
+        "summary": "DORA is a web-based interactive mapping tool designed to visualize and analyze the complex spatial and temporal data associated with ancient human DNA. It allows researchers to integrate genomic data with environmental and climatic variables to better understand human evolution and migration.",
+        "opportunity": "The tool's framework for integrating multidimensional spatiotemporal genomic data could be adapted into a commercial SaaS platform for large-scale population genetics, epidemiological tracking, or personalized medicine cohorts.",
         "abstract": "The ability to sequence ancient genomes has revolutionized the way we study evolutionary history by providing access to the most important aspect of evolution-time. Until recently, studying human demography, ecology, biology, and history using population genomic inference relied on contemporary genomic datasets. Over the past decade, the availability of human ancient DNA (aDNA) has increased rapidly, almost doubling every year, opening the way for spatiotemporal studies of ancient human populations. However, the multidimensionality of aDNA, with genotypes having temporal, spatial and genomic coordinates, and integrating multiple sources of data, poses a challenge for developing meta-analyses pipelines. To address this challenge, we developed a publicly-available interactive tool, DORA, which integrates multiple data types, genomic and non-genomic, in a unified interface. This web-based tool enables browsing sample metadata alongside additional layers of information, such as population structure, climatic data, and unpublished samples. Users can perform analyses on genotypes of these samples, or export sample subsets for external analyses. DORA integrates analyses and visualizations in a single intuitive interface, resolving the technical issues of combining datasets from different sources and formats, and allowing researchers to focus on the scientific questions that can be addressed through analysis of aDNA datasets.",
         "fields": [
-          "Genomics",
-          "Software/AI"
+          "Software/AI",
+          "Genomics"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 6,
-            "reason": "DORA offers a useful, integrated web interface for visualizing ancient DNA with spatial, temporal, and genomic layers, but similar tools already exist; its novelty lies mainly in combining existing data types rather than introducing fundamentally new methods."
-          },
-          "commercial_potential": {
-            "score": 5,
-            "reason": "DORA is a publicly‑available research tool that facilitates data exploration and analysis, but it lacks a clear commercial product line, monetization strategy, or immediate industrial application, yielding moderate commercial potential."
+            "score": 4,
+            "reason": "The paper presents a software tool for data integration and visualization rather than a novel biological discovery or a breakthrough algorithmic method. While it addresses a practical workflow challenge, it is an incremental improvement in bioinformatics utility rather than a groundbreaking scientific paradigm shift."
           },
           "market_size": {
-            "score": 3,
-            "reason": "The target market is primarily academic and research institutions interested in ancient DNA, a niche segment with limited commercial demand, yielding a modest market size."
+            "score": 2,
+            "reason": "The target market is restricted to a niche academic community of paleogeneticists and anthropologists, with no evident industrial or clinical application that would drive significant commercial value."
           },
           "trl": {
             "score": 7,
-            "reason": "DORA is a functional web-based platform that integrates multiple data types and provides analysis tools, indicating it has moved beyond basic proof-of-concept (TRL 5) and is ready for real-world research use, but it is not yet a commercial product or fully market-validated (TRL 8)."
-          },
-          "ip_strength": {
-            "score": 3,
-            "reason": "The paper describes a publicly‑available interactive web tool for visualizing ancient DNA data, which is primarily a software application with standard features; while it may involve some novel data integration methods, the IP defensibility is limited and unlikely to be strongly patentable."
+            "reason": "The tool is a functional, publicly-available web-based platform that integrates existing datasets for end-user analysis, moving beyond pure theory into a usable software application. However, it remains an academic research tool rather than a commercialized enterprise solution or a clinical diagnostic platform."
           }
         },
-        "eval_model": "groq:openai/gpt-oss-20b",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-31b-it",
+        "prev_score": 24,
+        "prev_eval_model": "groq:openai/gpt-oss-20b",
         "pi_affiliation": "Department of Ecology, Evolution and Behavior, The Hebrew University of Jerusalem, Givat Ram, 9190401 Jerusalem, Israel.",
         "pi_email": "",
         "hts_score": 1,
