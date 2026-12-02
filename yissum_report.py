@@ -60,6 +60,7 @@ HUJI_LOGO_URI   = _data_uri(HUJI_LOGO_PNG, "image/png")
 
 DASHBOARD_URL = "https://elyashivzangen.github.io/yissum/papers_reader.html"
 HIGH_POTENTIAL_THRESHOLD = 28   # score is out of 50; "high potential" = at or above this
+MIN_REPORT_SCORE = 15           # floor when the bar is relaxed to reach a minimum paper count
 
 # Five commercialisation dimensions (mirrors papers_pipeline.SCORE_PARAMS).
 # HTS is intentionally NOT here — it is never shown in the digest.
@@ -157,18 +158,28 @@ def _score(p):
         return 0
 
 
-def select_report_papers(candidates):
-    """Apply requests #2 and #4 to a score-sorted candidate list.
+def select_report_papers(candidates, min_papers=0):
+    """Apply requests #2 and #4 to a list of candidate papers.
 
     Returns (papers, is_fallback):
-      * HUJI-primary papers scoring at or above HIGH_POTENTIAL_THRESHOLD, when
+      * HUJI-primary papers scoring at or above the high-potential bar, when
         any exist  -> (those papers, False)
       * otherwise the 2 best HUJI-primary papers -> (up to 2 papers, True),
         so the report can say "no high-potential applicable research now".
+
+    The bar is HIGH_POTENTIAL_THRESHOLD. With ``min_papers`` (used by the
+    monthly report) it relaxes to the score of the min_papers-th best
+    HUJI-primary paper, but never below MIN_REPORT_SCORE — the same idea as the
+    cleanup's per-branch cutoff: a fixed 28/50 sits above almost every score
+    (only ~3% of papers reach it), which left monthly reports with 2-3 papers.
     """
     huji = [p for p in candidates if is_huji_primary(p)]
     huji.sort(key=_score, reverse=True)
-    high = [p for p in huji if _score(p) >= HIGH_POTENTIAL_THRESHOLD]
+    bar = HIGH_POTENTIAL_THRESHOLD
+    if min_papers and huji:
+        nth = huji[min(min_papers, len(huji)) - 1]
+        bar = min(bar, max(_score(nth), MIN_REPORT_SCORE))
+    high = [p for p in huji if _score(p) >= bar]
     if high:
         return high, False
     return huji[:2], True

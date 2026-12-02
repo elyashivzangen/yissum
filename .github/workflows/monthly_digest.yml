@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: '0 10 1 * *'   # 1st of every month at 10:00 UTC
   workflow_dispatch:        # manual trigger
+    inputs:
+      send_email:
+        description: 'Email the digest to the recipients list. Set to false to only regenerate and commit the reports (e.g. to test a change).'
+        required: false
+        default: 'true'
+        type: choice
+        options: ['true', 'false']
 
 jobs:
   digest:
@@ -30,7 +37,10 @@ jobs:
           SMTP_USER:     elyashiv.zangen.ai@gmail.com
           SMTP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_FROM:     elyashiv.zangen.ai@gmail.com
-        run: python -u weekly_digest.py --monthly > digest_run.log 2>&1 || echo "Script failed (exit $?)" >> digest_run.log
+        run: |
+          ARGS="--monthly"
+          if [ "${{ github.event.inputs.send_email }}" = "false" ]; then ARGS="$ARGS --no-email"; fi
+          python -u weekly_digest.py $ARGS > digest_run.log 2>&1 || echo "Script failed (exit $?)" >> digest_run.log
 
       - name: Commit PDF and log
         if: always()
