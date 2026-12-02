@@ -33,6 +33,17 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Complete missing score dimensions (main papers sheet)
+        # Older runs saved partial scores (a failed dimension counted as 0).
+        # This scores only the missing dimensions, on Gemma. Safe to repeat.
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
+          APPS_SCRIPT_URL: ${{ secrets.APPS_SCRIPT_URL }}
+        run: |
+          set -o pipefail
+          python -u papers_pipeline.py --complete-dimensions 2>&1 | tee complete_dimensions_run.log
+
       - name: Reeval main papers sheet
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -53,6 +64,15 @@ jobs:
         # latest main now, right before reading researchers_data.json, so this
         # run's changes are layered on top of anything committed since start.
         run: git pull --ff-only origin main
+
+      - name: Complete missing score dimensions (researcher profiles)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
+          APPS_SCRIPT_URL: ${{ secrets.APPS_SCRIPT_URL }}
+        run: |
+          set -o pipefail
+          python -u researcher_pipeline.py --complete-dimensions 2>&1 | tee -a complete_dimensions_run.log
 
       - name: Reeval researcher profiles
         env:
@@ -78,11 +98,11 @@ jobs:
           # checkout's content. See the "chore" incident of 2026-07-05.
           mkdir -p /tmp/gen
           cp -f papers_reader.html papers_data.json papers_archive.json researchers_data.json \
-                reeval_papers_run.log reeval_researchers_run.log /tmp/gen/ 2>/dev/null || true
+                reeval_papers_run.log reeval_researchers_run.log complete_dimensions_run.log /tmp/gen/ 2>/dev/null || true
           git fetch origin main
           git reset --hard origin/main
           cp -f /tmp/gen/* . 2>/dev/null || true
           git add papers_reader.html papers_data.json papers_archive.json researchers_data.json \
-                   reeval_papers_run.log reeval_researchers_run.log || true
+                   reeval_papers_run.log reeval_researchers_run.log complete_dimensions_run.log || true
           git diff --cached --quiet || git commit -m "chore: daily reeval to Gemma [$(date -u +%Y-%m-%d)]"
           git push origin HEAD:main

@@ -56,6 +56,10 @@ def _parse_args():
                         "fetch/candidate selection entirely — works off the committed "
                         "file). Safe to run repeatedly; papers that still fail on "
                         "Gemma are left untouched.")
+    p.add_argument("--complete-dimensions", action="store_true",
+                   help="One-off: score only the missing score dimensions of papers in the "
+                        "existing researchers_data.json (skips PubMed fetch/candidate "
+                        "selection) and recompute avg_score. Safe to repeat.")
     p.add_argument("--papers-snapshot", type=str, default=None,
                    help="One-off: select this run's top-N candidates (and known-paper "
                         "reuse lookups) from a local papers_data.json snapshot instead "
@@ -730,6 +734,35 @@ def filter_researchers_authorship():
     return total_removed
 
 
+def complete_researchers_dimensions():
+    """Fill missing score dimensions on researcher-profile papers (Gemma only),
+    in place, and recompute each changed profile's avg_score. Safe to repeat."""
+    if not OUTPUT_JSON.exists():
+        print("  No researchers_data.json found — nothing to complete.")
+        return 0
+    profiles = json.loads(OUTPUT_JSON.read_text(encoding="utf-8"))
+    total = 0
+    for profile in profiles:
+        papers = profile.get("papers", [])
+        if not any(pp.missing_dimensions(p) and pp._is_gemma_model(p.get("eval_model", ""))
+                   for p in papers):
+            continue
+        print(f"\n{profile.get('pi_full_name') or profile.get('pi')}:")
+        changed = pp.complete_missing_dimensions_papers(papers)
+        if changed:
+            total += changed
+            scores = [p.get("score", 0) for p in papers]
+            profile["avg_score"] = round(sum(scores) / len(scores), 1) if scores else 0
+            OUTPUT_JSON.write_text(json.dumps(profiles, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"\nCompleted dimensions on {total} researcher paper(s).")
+    if total:
+        try:
+            pp.generate_html(pp.load_from_sheet(), researchers=profiles)
+        except Exception as e:
+            print(f"  Could not regenerate HTML: {e}")
+    return total
+
+
 def reeval_researchers_to_gemma():
     """Re-score papers inside the already-committed researchers_data.json
     that aren't scored by Gemma yet — no PubMed re-fetch, no researcher
@@ -756,7 +789,8 @@ def reeval_researchers_to_gemma():
         for p in targets:
             print(f"  re-eval: {p.get('title', '')[:70]}")
             p["abstract"] = pp._fetch_abstract_for_paper(p)
-            result = pp.evaluate_paper(p, candidates=pp.GEMMA_ONLY_CANDIDATES, allow_groq=False)
+            result = pp.evaluate_paper(p, candidates=pp.GEMMA_ONLY_CANDIDATES, allow_groq=False,
+                                       allow_partial=False)
             if not result or not pp._is_gemma_model(result.get("eval_model", "")):
                 print("    still no Gemma result — leaving as-is")
                 continue
@@ -888,6 +922,10 @@ def backfill_hts_researchers():
 
 
 def main():
+    if ARGS.complete_dimensions:
+        complete_researchers_dimensions()
+        return
+
     if ARGS.reeval_to_gemma:
         reeval_researchers_to_gemma()
         return

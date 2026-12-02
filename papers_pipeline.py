@@ -65,6 +65,11 @@ def _parse_args():
                         "whose Gemma re-score still fails (e.g. it's still down) are "
                         "left untouched, so it is safe to run repeatedly. "
                         "--reeval-groq is a deprecated alias for the same flag.")
+    p.add_argument("--complete-dimensions", action="store_true",
+                   help="Score only the missing score dimensions (novelty, commercial "
+                        "potential, ...) of existing Gemma-scored papers and recompute "
+                        "their total. Older runs saved partial scores (a failed "
+                        "dimension counted as 0). Skips new-paper fetch. Safe to repeat.")
     p.add_argument("--backfill-authors", action="store_true",
                    help="One-off: re-fetch the full author list for every existing "
                         "paper from its source (PubMed/EuropePMC/Semantic Scholar), "
@@ -1180,13 +1185,103 @@ def _summarize_eval_model(models):
     return max(set(models), key=models.count)
 
 
-def evaluate_paper(paper, allow_groq=True, force_model=None, candidates=None):
+MAX_DIM_ATTEMPTS = 3
+SCORE_DIM_NAMES = [n for n, _ in SCORE_PARAMS]
+
+
+def _score_dimension(param_name, param_desc, title, abstract, allow_groq, candidates):
+    """Score ONE dimension, retrying on failure. Returns ({score, reason}, model)
+    or (None, None) if every attempt failed."""
+    for attempt in range(1, MAX_DIM_ATTEMPTS + 1):
+        try:
+            data, model = _call_gemini(PARAM_PROMPT.format(
+                param_name=param_name, param_desc=param_desc,
+                title=title, abstract=abstract,
+            ), allow_groq=allow_groq, candidates=candidates, chain="strong")
+            s = max(1, min(10, int(data.get("score", 5))))
+            return {"score": s, "reason": data.get("reason", "")}, model
+        except Exception as e:
+            print(f"  Gemini error ({param_name}, attempt {attempt}/{MAX_DIM_ATTEMPTS}): {e}")
+            if attempt < MAX_DIM_ATTEMPTS:
+                time.sleep(5 * attempt)
+    return None, None
+
+
+def missing_dimensions(paper):
+    bd = paper.get("score_breakdown") or {}
+    return [n for n in SCORE_DIM_NAMES if n not in bd]
+
+
+def complete_missing_dimensions(paper):
+    """Score ONLY the dimensions a paper is missing, on Gemma, and merge them
+    into its existing breakdown; the composite becomes the sum of all scored
+    dimensions. Dimensions that fail again are left missing (progress kept), so
+    it is safe to run repeatedly. Needs paper["abstract"] to be set by the
+    caller. Returns the number of dimensions filled.
+    """
+    abstract = (paper.get("abstract") or "").strip() or "(no abstract available)"
+    abstract = abstract[:1200]
+    bd = dict(paper.get("score_breakdown") or {})
+    filled = 0
+    for param_name, param_desc in SCORE_PARAMS:
+        if param_name in bd:
+            continue
+        entry, _model = _score_dimension(param_name, param_desc, paper["title"], abstract,
+                                         False, GEMMA_ONLY_CANDIDATES)
+        if entry is None:
+            continue
+        bd[param_name] = entry
+        filled += 1
+        time.sleep(0.4)
+    if filled:
+        paper["score_breakdown"] = bd
+        paper["score"] = sum(v["score"] for v in bd.values())
+    return filled
+
+
+def complete_missing_dimensions_papers(papers, on_checkpoint=None, checkpoint_every=20):
+    """Fill missing score dimensions on every paper that has some. Only
+    Gemma-scored papers are touched, so the filled dimensions come from the same
+    model family as the rest (non-Gemma ones are re-scored whole by reeval).
+    Returns the number of papers changed."""
+    targets = [p for p in papers
+               if missing_dimensions(p) and _is_gemma_model(p.get("eval_model", ""))]
+    print(f"  {len(targets)} Gemma-scored paper(s) with missing score dimensions "
+          f"({sum(len(missing_dimensions(p)) for p in targets)} dimension(s) to fill).")
+    changed = 0
+    for i, p in enumerate(targets):
+        print(f"  [{i+1}/{len(targets)}] complete: {p.get('title','')[:70]} "
+              f"(missing {', '.join(missing_dimensions(p))})")
+        before = p.get("score", 0)
+        p["abstract"] = _fetch_abstract_for_paper(p)
+        filled = complete_missing_dimensions(p)
+        p.pop("abstract", None)
+        if filled:
+            changed += 1
+            print(f"      filled {filled} → score {before} → {p['score']}"
+                  + ("" if not missing_dimensions(p) else f" (still missing {len(missing_dimensions(p))})"))
+        else:
+            print("      nothing filled — leaving as-is")
+        if on_checkpoint and changed and (i + 1) % checkpoint_every == 0:
+            print(f"  [checkpoint: {i+1}/{len(targets)}]")
+            on_checkpoint()
+    print(f"  Completed {changed}/{len(targets)} papers.")
+    return changed
+
+
+def evaluate_paper(paper, allow_groq=True, force_model=None, candidates=None,
+                   allow_partial=True):
     """Score a paper. Every call prefers the strongest model (Gemma) first,
     falling through the candidate list only on failure.
 
     candidates overrides the default STRONG_MODEL_CANDIDATES chain — e.g.
     GEMMA_ONLY_CANDIDATES for reeval_to_gemma(), where falling through to
     gemini-3.1-flash-lite would defeat the point of the re-eval.
+
+    allow_partial: when a dimension still fails after retries, a NEW paper may
+    be saved with the dimensions it has (complete_missing_dimensions() fills the
+    rest on the next daily run). Re-scores that would REPLACE an existing score
+    must pass False, so a complete score is never swapped for a partial one.
 
     force_model pins every call in this evaluation to exactly one model with
     no fallback at all — used only by model_comparison_pilot.py to see what
@@ -1216,28 +1311,30 @@ def evaluate_paper(paper, allow_groq=True, force_model=None, candidates=None):
         return None
     time.sleep(0.4)
 
-    # 2. Per-parameter scoring (separate call each)
+    # 2. Per-parameter scoring (separate call each). A failed dimension is
+    # retried; a composite built from fewer than all five dimensions counts the
+    # missing ones as 0, which silently lowered scores (see
+    # complete_missing_dimensions()), so partial results are only kept for NEW
+    # papers (allow_partial) and are completed later.
     breakdown = {}
-    scores = []
     for param_name, param_desc in SCORE_PARAMS:
-        try:
-            data, param_model = _call_gemini(PARAM_PROMPT.format(
-                param_name=param_name, param_desc=param_desc,
-                title=paper["title"], abstract=truncated,
-            ), allow_groq=eval_allow_groq, candidates=eval_candidates, chain="strong")
-            s = max(1, min(10, int(data.get("score", 5))))
-            breakdown[param_name] = {"score": s, "reason": data.get("reason", "")}
-            scores.append(s)
-            models_used.append(param_model)
-        except Exception as e:
-            print(f"  Gemini error ({param_name}): {e}")
+        entry, param_model = _score_dimension(
+            param_name, param_desc, paper["title"], truncated,
+            eval_allow_groq, eval_candidates)
+        if entry is None:
+            print(f"  Dimension {param_name} failed after {MAX_DIM_ATTEMPTS} attempts.")
+            if not allow_partial:
+                print("  Incomplete evaluation — not replacing the existing score.")
+                return None
             continue
+        breakdown[param_name] = entry
+        models_used.append(param_model)
         time.sleep(0.4)
 
-    if not scores:
+    if not breakdown:
         return None
 
-    composite = sum(scores)  # total out of 50
+    composite = sum(v["score"] for v in breakdown.values())  # total out of 50
     return {
         "score":           composite,
         "summary":         fix_encoding(meta.get("summary", "")),
@@ -2378,7 +2475,8 @@ def reeval_to_gemma_papers(papers):
     for i, p in enumerate(targets):
         print(f"  [{i+1}/{len(targets)}] re-eval: {p.get('title','')[:70]}")
         p["abstract"] = _fetch_abstract_for_paper(p)
-        result = evaluate_paper(p, candidates=GEMMA_ONLY_CANDIDATES, allow_groq=False)
+        result = evaluate_paper(p, candidates=GEMMA_ONLY_CANDIDATES, allow_groq=False,
+                                allow_partial=False)
         p.pop("abstract", None)
         if not result or not _is_gemma_model(result.get("eval_model", "")):
             print("      still no Gemma result — leaving as-is")
@@ -2480,6 +2578,16 @@ def main():
         else:
             print("  Nothing re-scored (no non-Gemma papers, or Gemma still unavailable).")
         print("Re-evaluation complete.")
+        return True
+
+    if ARGS.complete_dimensions:
+        def _save():
+            save_to_sheet(existing)
+            generate_html(existing)
+        changed = complete_missing_dimensions_papers(existing, on_checkpoint=_save)
+        if changed:
+            _save()
+        print("Dimension completion done.")
         return True
 
     if ARGS.backfill_hts:
