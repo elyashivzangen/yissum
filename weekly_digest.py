@@ -6,6 +6,7 @@ Weekly Digest Generator
 - Generates weekly_digest.pdf committed to the repo
 """
 
+import calendar
 import csv
 import io
 import json
@@ -78,6 +79,9 @@ def _parse_date(d):
     m = re.match(r'^(\d{4})-(\d{2})-(\d{2})', d)
     if m:
         return datetime.date(int(m[1]), int(m[2]), int(m[3]))
+    m = re.match(r'^(\d{4})-(\d{2})$', d)   # year-month only → last day of that month
+    if m and 1 <= int(m[2]) <= 12:
+        return datetime.date(int(m[1]), int(m[2]), calendar.monthrange(int(m[1]), int(m[2]))[1])
     m = re.match(r'^(\d{4})\s+([A-Za-z]{3})(?:\s+(\d{1,2}))?', d)
     if m:
         return datetime.date(int(m[1]), _MONTHS.get(m[2], 1), int(m[3]) if m[3] else 1)
@@ -135,7 +139,7 @@ def load_top_papers(branch_name=None, top_n=TOP_N):
     if papers:
         print(f"  Sample pub date values: {[p.get('date','') for p in papers[:3]]}")
     papers.sort(key=lambda x: x["score"], reverse=True)
-    return papers[:top_n]
+    return papers if top_n is None else papers[:top_n]
 
 # ── Gemini curation ──────────────────────────────────────────────────────────
 
@@ -153,7 +157,8 @@ Return a JSON object (no markdown) with exactly these keys:
     - headline: one punchy sentence on the commercial angle (max 20 words)
     - why_now: 1-2 sentences on timing, market gap, or near-term opportunity
 
-Select up to {max_select} papers (or all if fewer are available).
+Select up to {max_select} papers (or all if fewer are available). When there are
+10 papers or fewer, keep all of them unless one is clearly not commercially relevant.
 Pick for commercial impact, not just high score. Aim for diversity of fields.
 """
 
@@ -573,12 +578,17 @@ def main(monthly=False, send_email=True):
         print(f"Branch: {label}")
 
         print("Loading top papers from Google Sheet...")
-        papers = load_top_papers(branch_name=branch, top_n=top_n)
-        print(f"  {len(papers)} candidates (top {top_n} by score).")
+        # Load every in-window paper; the HUJI-primary filter must run BEFORE any
+        # top-N cut, otherwise non-HUJI papers use up the candidate slots.
+        papers = load_top_papers(branch_name=branch, top_n=None)
+        print(f"  {len(papers)} candidates in window.")
 
         # Requests #2 + #4: HUJI-primary researchers only, and only
         # high-potential papers (score >= 28) — else the 2 best as a fallback.
-        papers, is_fallback = yr.select_report_papers(papers)
+        # The monthly report relaxes the bar to reach at least 10 papers.
+        papers, is_fallback = yr.select_report_papers(
+            papers, min_papers=10 if monthly else 0)
+        papers = papers[:top_n]
         if not papers:
             print(f"  No HUJI-primary papers for {label} — skipping.")
             continue
