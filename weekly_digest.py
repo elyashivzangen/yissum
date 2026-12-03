@@ -158,8 +158,8 @@ Return a JSON object (no markdown) with exactly these keys:
     - why_now: 1-2 sentences on timing, market gap, or near-term opportunity
 
 Select up to {max_select} papers (or all if fewer are available). When there are
-10 papers or fewer, keep all of them unless one is clearly not commercially relevant.
-Pick for commercial impact, not just high score. Aim for diversity of fields.
+10 papers or fewer, select ALL of them — only write their headline and why_now.
+Otherwise pick for commercial impact, not just high score. Aim for diversity of fields.
 """
 
 def curate_with_gemini(papers, monthly=False):
@@ -190,6 +190,40 @@ def curate_with_gemini(papers, monthly=False):
     text = re.sub(r"^```(?:json)?\s*", "", resp.text.strip())
     text = re.sub(r"\s*```$", "", text)
     return json.loads(text)
+
+KEEP_ALL_MAX = 10   # with this many candidates or fewer, every one goes into the report
+
+
+def _first_sentence(text, max_words=20):
+    text = " ".join((text or "").split())
+    first = re.split(r"(?<=[.!?])\s", text, maxsplit=1)[0]
+    words = first.split()
+    return " ".join(words[:max_words]) + ("…" if len(words) > max_words else "")
+
+
+def ensure_all_selected(papers, curation):
+    """With KEEP_ALL_MAX candidates or fewer, Gemini only writes the text — it must
+    not filter. Any candidate it left out is appended (in score order) with a
+    headline taken from the paper's own opportunity/summary."""
+    if len(papers) > KEEP_ALL_MAX:
+        return curation
+    selected = curation.setdefault("selected", [])
+    have = {item.get("index") for item in selected}
+    added = 0
+    for i, p in enumerate(papers, start=1):
+        if i in have:
+            continue
+        selected.append({
+            "index": i,
+            "headline": _first_sentence(p.get("opportunity") or p.get("summary")),
+            "why_now": _first_sentence(p.get("summary"), 30),
+        })
+        added += 1
+    if added:
+        print(f"  Gemini left out {added} of {len(papers)} candidates — added them back "
+              f"(≤{KEEP_ALL_MAX} candidates: all are included).")
+    return curation
+
 
 # ── PDF generation ───────────────────────────────────────────────────────────
 
@@ -604,6 +638,7 @@ def main(monthly=False, send_email=True):
 
         print("Asking Gemini to curate the digest...")
         curation = curate_with_gemini(papers, monthly=monthly)
+        curation = ensure_all_selected(papers, curation)
         selected = curation.get("selected", [])
         print(f"  Gemini selected {len(selected)} papers.")
         print(f"  Executive summary: {curation.get('executive_summary','')[:120]}...")
