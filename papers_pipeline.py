@@ -1862,15 +1862,16 @@ function hujiFirst(aff){{
   return hujiIdx<otherIdx;
 }}
 function branchMatches(p){{
-  // Returns an object {{branch: bool}} — true if this branch has the highest field-tag match.
-  // Ties: the paper appears in ALL tied branches.
+  // Returns an object {{branch: bool}} — true if the paper has AT LEAST ONE field tag of that
+  // branch, so a paper shows under every branch it is relevant to. (The digests and the cleanup
+  // cutoff still assign it to its primary branch(es) — the one(s) with the most matching tags.)
   const fields=p.fields||[];
   const counts={{}};
   for(const [b,bf] of Object.entries(BRANCHES)) counts[b]=fields.filter(f=>bf.includes(f)).length;
   const best=Math.max(...Object.values(counts));
   if(best===0)return null; // unclassified — only shows under "All"
   const result={{}};
-  for(const b of Object.keys(BRANCHES)) result[b]=counts[b]===best;
+  for(const b of Object.keys(BRANCHES)) result[b]=counts[b]>0;
   return result;
 }}
 function applyFilters(list,{{skipPeriod,skipField}}){{
@@ -1889,7 +1890,7 @@ function omittedNote(){{
   // same HUJI / branch / period / field filters as the visible list.
   let om=OMITTED;
   if(hujiOnly)om=om.filter(p=>hujiFirst(p.pi_affiliation));
-  if(activeBranch!=='all')om=om.filter(p=>{{const m=branchMatches(p);return m&&m[activeBranch];}});
+  if(activeBranch!=='all')om=om.filter(p=>{{const m=branchMatches(p);return m&&m[activeBranch]&&p.score<CUTOFFS[activeBranch];}});
   if(activePeriod!=='all')om=om.filter(p=>daysAgo(p.date)<=parseInt(activePeriod));
   if(activeField!=='all')om=om.filter(p=>(p.fields||[]).includes(activeField));
   if(!om.length)return '';
@@ -2183,10 +2184,10 @@ CUTOFF_KEEP_FRACTION = 0.25  # a branch must keep at least its top 25% of papers
 
 
 def paper_branches(p):
-    """Branches a paper belongs to — mirrors branchMatches() in the monitor JS.
-
-    The branch(es) with the most matching field tags win (ties → all tied
-    branches). No matching tag → [] (unclassified).
+    """PRIMARY branch(es) of a paper: the one(s) with the most matching field
+    tags (ties → all tied branches); no matching tag → [] (unclassified). Used by
+    the cleanup cutoff and the omitted-papers count. The monitor itself shows a
+    paper under every branch it has at least one tag of (see branchMatches()).
     """
     fields = p.get("fields") or []
     counts = {b: sum(1 for f in fields if f in bf) for b, bf in BRANCHES.items()}
