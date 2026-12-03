@@ -7470,7 +7470,7 @@
     "pi_full_name": "Itay Lavy",
     "pi_email": "moranya@mail.huji.ac.il.",
     "pi_affiliation": "Department of Ophthalmology, Hadassah Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Israel.",
-    "avg_score": 18.3,
+    "avg_score": 18.4,
     "paper_count": 12,
     "description": "This researcher specializes in ophthalmology with a primary focus on corneal diseases, surgical innovation, and complex vision rehabilitation. Their work combines clinical case studies, large-scale database analysis, and the development of specialized contact lens protocols and surgical techniques to restore sight in high-trauma or degenerative conditions.",
     "applicability": "The work has immediate translational value in medical device design, specifically for customized scleral lenses and novel suture kits for intraocular lens fixation. Potential commercial pathways include licensing surgical techniques to ophthalmic tool manufacturers and partnering with pharmaceutical firms to validate off-label drug repurposing for corneal infections.",
@@ -7539,7 +7539,7 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41763456/",
         "journal": "The ocular surface",
-        "score": 21,
+        "score": 22,
         "summary": "This study uses a massive global health database to determine if the Shingrix vaccine prevents zoster keratitis, a sight-threatening complication of shingles. The research aims to fill a critical gap in clinical knowledge regarding the vaccine's ability to protect the cornea.",
         "opportunity": "The findings could expand the clinical indication for Shingrix, driving increased adoption among high-risk ophthalmology patients and supporting value-based reimbursement models.",
         "fields": [
@@ -7563,6 +7563,10 @@
           "market_size": {
             "score": 4,
             "reason": "The research focuses on a specific, niche clinical complication (zoster keratitis) of an existing condition rather than the broader shingles market. While clinically important, the addressable market is limited to a subset of the existing Shingrix user base, providing incremental rather than transformative market expansion."
+          },
+          "ip_strength": {
+            "score": 1,
+            "reason": "This is a retrospective observational database study evaluating the clinical effectiveness of an existing, already-patented vaccine (Shingrix). It generates clinical evidence rather than new intellectual property or a novel therapeutic invention."
           }
         },
         "eval_model": "gemma-4-31b-it",
@@ -8969,7 +8973,7 @@
     "pi_full_name": "Itamar Willner",
     "pi_email": "jtdong2025@nankai.edu.cn",
     "pi_affiliation": "Institute of Chemistry, The Hebrew University of Jerusalem, Jerusalem 91904, Israel.",
-    "avg_score": 24.4,
+    "avg_score": 24.6,
     "paper_count": 29,
     "description": "This researcher specializes in the field of dynamic chemical and biological systems, focusing on the engineering of 'smart' responsive materials at the intersection of DNA nanotechnology and supramolecular chemistry. Their work involves creating switchable nanostructures, synthetic protocells, and functional nanozymes that can be precisely controlled via external stimuli such as light, redox potentials, or specific molecular triggers. By mimicking complex cellular processes like gene regulation and enzymatic catalysis, they are developing programmable systems capable of executing sophisticated tasks in biological environments.",
     "applicability": "The work has strong translational potential in precision medicine, particularly through the development of stimuli-responsive drug delivery vehicles, diagnostic biosensors, and synthetic biology platforms for controlled gene therapy. While many of these programmable nanostructures and protocells are currently in the laboratory research phase, the modular nature of the DNA-based circuits and metallic catalysts offers a clear pathway for licensing to biopharmaceutical firms or diagnostic device companies, likely reaching clinical validation in the medium-to-long term.",
@@ -8996,7 +9000,7 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42300680/",
         "journal": "ACS applied materials & interfaces",
-        "score": 6,
+        "score": 10,
         "summary": "Researchers have developed an iron-based compound that can be toggled between different states using electrical charges or light. This allows for precise, external control over the molecule's chemical activity.",
         "opportunity": "Development of smart, responsive materials for targeted drug delivery or high-efficiency catalysts in green chemistry.",
         "fields": [
@@ -9020,6 +9024,10 @@
           "trl": {
             "score": 2,
             "reason": "The provided text describes the fundamental synthesis of a redox-active iron complex, indicating early-stage basic laboratory research with no evidence of a prototype, application, or path to commercialization."
+          },
+          "commercial_potential": {
+            "score": 4,
+            "reason": "The abstract describes fundamental material synthesis without specifying a target application, making it difficult to determine if the redox-responsiveness translates to a high-value industrial or clinical product. Without a clear use case in drug delivery, sensing, or catalysis, the commercial path remains speculative."
           }
         },
         "eval_model": "gemma-4-31b-it",
@@ -13246,7 +13254,7 @@
     "pi_full_name": "Netanel Tzarum",
     "pi_email": "",
     "pi_affiliation": "Department of Biological Chemistry, Alexander Silberman Institute of Life Sciences, Faculty of Mathematics & Science, The Hebrew University of Jerusalem, Jerusalem, Israel.; The Center for Nanoscience and Nanotechnology, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "avg_score": 25.5,
+    "avg_score": 29.5,
     "max_hts_score": 5,
     "paper_count": 2,
     "description": "This researcher focuses on advanced protein engineering and structural biology to solve complex challenges in biomanufacturing and vaccinology. Their work involves developing modular platforms for the safe expression of high-risk proteins and utilizing high-resolution molecular mapping to design next-generation vaccines. They bridge the gap between fundamental biochemical insights and scalable biotechnological applications.",
@@ -13313,7 +13321,7 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42862868/",
         "journal": "PLoS pathogens",
-        "score": 21,
+        "score": 29,
         "summary": "Researchers identified how early-stage B cells recognize the Hepatitis C virus to help design vaccines that trigger powerful, broad-spectrum immune responses. While they successfully engineered protein variants with higher binding affinity, the study also revealed significant challenges in activating naive B cells for vaccine development.",
         "opportunity": "The structural data and protein engineering techniques provide a blueprint for developing next-generation germline-targeting vaccines for difficult-to-treat viral pathogens.",
         "fields": [
@@ -13338,6 +13346,10 @@
           "ip_strength": {
             "score": 6,
             "reason": "The study provides high-value structural blueprints and rational design principles for immunogen engineering, which are highly patentable; however, the failure to improve naïve B cell engagement suggests the current iteration is a discovery-stage insight rather than a validated, defensible vaccine candidate."
+          },
+          "market_size": {
+            "score": 8,
+            "reason": "Hepatitis C is a major global health burden with a massive addressable market, and a preventative vaccine would represent a high-value clinical milestone."
           }
         },
         "eval_model": "gemma-4-26b-a4b-it",
@@ -13725,7 +13737,7 @@
     "pi_full_name": "Lior Nissim",
     "pi_email": "liorni@ekmd.huji.ac.il",
     "pi_affiliation": "Department of Biochemistry and Molecular Biology, Institute for Medical Research Israel-Canada, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem 91120, Israel.",
-    "avg_score": 25.0,
+    "avg_score": 26.0,
     "max_hts_score": 10,
     "paper_count": 3,
     "description": "This researcher specializes in synthetic biology and genetic engineering, focusing on the development of modular tools for precise control over gene expression and cellular behavior. Their work involves creating high-throughput screening platforms for drug discovery and standardizing protocols for the genetic modification of human T cells. By bridging fundamental synthetic biology with practical therapeutic applications, they aim to enhance the safety and efficacy of next-generation cell and gene therapies.",
@@ -13836,7 +13848,7 @@
         "date": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38070115/",
         "journal": "Methods in molecular biology (Clifton, N.J.)",
-        "score": 18,
+        "score": 21,
         "summary": "The paper provides a detailed technical protocol for extracting, expanding, and genetically engineering T cells and tumor-infiltrating lymphocytes (TILs). It specifically details methods for introducing therapeutic genes like CARs, TCRs, and interleukins using retroviral and mRNA technologies.",
         "opportunity": "The standardized protocol offers a foundational workflow for cell therapy companies to scale the production of customized, genetically modified immunotherapy products.",
         "fields": [
@@ -13861,6 +13873,10 @@
           "trl": {
             "score": 3,
             "reason": "This paper is a methodological protocol focused on laboratory-scale cell culture and genetic manipulation techniques rather than a clinical application or a proprietary therapeutic product. While it describes fundamental processes used in industry, the work itself remains at the basic research/proof-of-concept stage."
+          },
+          "novelty": {
+            "score": 3,
+            "reason": "The paper describes a standard, comprehensive procedural protocol for existing technologies like retroviral transduction and mRNA transfection rather than introducing a novel biological mechanism or a transformative engineering platform. It serves more as a technical manual for established methodologies in cell therapy than as a groundbreaking scientific innovation."
           }
         },
         "eval_model": "gemma-4-26b-a4b-it",
@@ -20555,7 +20571,7 @@
     "pi_full_name": "Mor Nahum",
     "pi_email": "mor.nahum@mail.huji.ac.il.",
     "pi_affiliation": "School of Occupational Therapy, Faculty of Medicine, The Hebrew University, Jerusalem, Israel. Electronic address: mor.nahum@mail.huji.ac.il.",
-    "avg_score": 16.8,
+    "avg_score": 17.2,
     "max_hts_score": 2,
     "paper_count": 11,
     "description": "This researcher focuses on the intersection of cognitive neuroscience and digital health, specifically investigating how brain stimulation and gamified behavioral interventions can treat mental health conditions like depression and ADHD. Their work utilizes advanced neuroimaging and real-time monitoring to map the relationship between executive function, emotional regulation, and neural excitation-inhibition balance. By studying these dynamics, they aim to develop objective, data-driven markers and remote-based therapeutic tools for neurodevelopmental and mood disorders.",
@@ -20579,7 +20595,7 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42895746/",
         "journal": "JAMA network open",
-        "score": 30,
+        "score": 34,
         "summary": "Researchers tested a home-based treatment for depression that combines mild electrical brain stimulation with gamified cognitive exercises. The study aims to determine if combining hardware stimulation with behavioral software improves efficacy over standard home-based tDCS.",
         "opportunity": "Development of an integrated 'Digital Therapeutic' platform combining medical-grade wearable neuromodulation hardware with prescription software for remote mental health care.",
         "fields": [
@@ -20604,6 +20620,10 @@
           "trl": {
             "score": 8,
             "reason": "The technology has moved beyond lab validation into a multicenter, randomized clinical trial (RCT) setting using home-based hardware, which is a critical penultimate step to regulatory approval and market entry."
+          },
+          "ip_strength": {
+            "score": 4,
+            "reason": "The innovation relies on the combination of established tDCS protocols and gamified cognitive training, which lacks a novel hardware or algorithmic 'moat' that is easily patentable. Defensibility is limited as both components are increasingly commoditized, making the synergistic effect difficult to protect from generic competitors."
           }
         },
         "eval_model": "gemma-4-26b-a4b-it",
