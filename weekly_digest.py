@@ -479,9 +479,15 @@ def generate_pdf(papers_by_idx, curation, monthly=False, branch=None):
 
 # ── Email delivery ───────────────────────────────────────────────────────────
 
+RECIPIENTS_OVERRIDE = []   # set by --to: send ONLY to these addresses (test sends)
+
+
 def load_recipients():
     """One email address per line in digest_recipients.txt; '#' comments and
-    blank lines are ignored. Missing file or no entries = no recipients."""
+    blank lines are ignored. Missing file or no entries = no recipients.
+    --to overrides the file entirely (used to send a test copy to one person)."""
+    if RECIPIENTS_OVERRIDE:
+        return list(RECIPIENTS_OVERRIDE)
     if not RECIPIENTS_FILE.exists():
         return []
     lines = RECIPIENTS_FILE.read_text(encoding="utf-8").splitlines()
@@ -515,7 +521,8 @@ def send_digest_email(reports, monthly=False):
     body = next((r for r in reports if r.get("branch") is None), reports[0])
 
     msg = EmailMessage()
-    msg["Subject"] = f"HUJI Applicative Research Report — {period} — {today}"
+    msg["Subject"] = (("[TEST] " if RECIPIENTS_OVERRIDE else "")
+                      + f"HUJI Applicative Research Report — {period} — {today}")
     msg["From"] = MAIL_FROM
     msg["To"] = ", ".join(recipients)
     msg.set_content(
@@ -629,7 +636,11 @@ if __name__ == "__main__":
     parser.add_argument("--no-email", action="store_true",
                         help="Generate and commit the reports but skip the digest email "
                              "(used by the weekly run — the monthly one still emails)")
+    parser.add_argument("--to", default="",
+                        help="Send the digest email ONLY to these comma-separated addresses "
+                             "instead of digest_recipients.txt (test send).")
     args = parser.parse_args()
+    RECIPIENTS_OVERRIDE[:] = [a.strip() for a in args.to.split(",") if a.strip()]
     if args.monthly:
         DIGEST_WINDOW = 31
     try:

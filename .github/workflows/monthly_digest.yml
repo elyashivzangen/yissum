@@ -11,6 +11,11 @@ on:
         default: 'true'
         type: choice
         options: ['true', 'false']
+      to:
+        description: 'Optional test send: email ONLY this address (comma-separated) instead of the recipients list. Leave empty for the normal list.'
+        required: false
+        default: ''
+        type: string
 
 jobs:
   digest:
@@ -40,6 +45,7 @@ jobs:
         run: |
           ARGS="--monthly"
           if [ "${{ github.event.inputs.send_email }}" = "false" ]; then ARGS="$ARGS --no-email"; fi
+          if [ -n "${{ github.event.inputs.to }}" ]; then ARGS="$ARGS --to ${{ github.event.inputs.to }}"; fi
           python -u weekly_digest.py $ARGS > digest_run.log 2>&1 || echo "Script failed (exit $?)" >> digest_run.log
 
       - name: Commit PDF and log
