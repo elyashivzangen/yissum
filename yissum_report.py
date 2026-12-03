@@ -306,6 +306,15 @@ def report_meta(monthly, branch, variant=""):
     }
 
 
+EMPTY_NOTICE = ("No HUJI-primary applicable research was found for this branch in this "
+                "period — there is nothing to report.")
+
+
+def fallback_notice(papers):
+    """Banner text for a fallback report; a different one when there are no papers at all."""
+    return FALLBACK_NOTICE if papers else EMPTY_NOTICE
+
+
 FALLBACK_NOTICE = (
     "There is no high-potential applicable research this period — only "
     "lower-scoring papers were found. Presenting the two best below."
@@ -535,7 +544,7 @@ def render_html(papers, curation, meta, is_fallback, pi_trends=None, enrichments
         trend = (pi_trends or {}).get((paper.get("pi") or "").strip())
         cards.append(_card_html(rank, paper, item, enrichment=enr, pi_trend=trend))
 
-    notice = f'<div class="notice">⚠️ {_e(FALLBACK_NOTICE)}</div>' if is_fallback else ""
+    notice = f'<div class="notice">⚠️ {_e(fallback_notice(papers))}</div>' if is_fallback else ""
     section_title = _e(meta["branch"]).upper() + " — RESEARCH HIGHLIGHTS"
 
     return f"""<!doctype html>
@@ -771,7 +780,7 @@ def render_pdf(path, papers, curation, meta, is_fallback, pi_trends=None, enrich
     story.append(Spacer(1, 4 * mm))
 
     if is_fallback:
-        notice = Table([[Paragraph("⚠️ " + _e(FALLBACK_NOTICE), st["notice"])]], colWidths=[page_w])
+        notice = Table([[Paragraph("⚠️ " + _e(fallback_notice(papers)), st["notice"])]], colWidths=[page_w])
         notice.setStyle(TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), _hex("#fff7ed")),
             ("BOX", (0, 0), (-1, -1), 0.6, _hex("#fed7aa")),
@@ -1001,7 +1010,7 @@ def render_email_html(papers, curation, meta, is_fallback, branch_names=None):
     if is_fallback:
         notice = (f'<div style="background:#fff7ed;border:1px solid #fed7aa;'
                   f'border-left:4px solid #f59e0b;color:#9a3412;padding:12px 16px;'
-                  f'font:bold 13px {_EM_FONT};margin:0 0 18px">&#9888; {_e(FALLBACK_NOTICE)}</div>')
+                  f'font:bold 13px {_EM_FONT};margin:0 0 18px">&#9888; {_e(fallback_notice(papers))}</div>')
 
     hi = ''
     if highlights:
