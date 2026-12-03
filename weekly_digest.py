@@ -653,19 +653,22 @@ def main(monthly=False, send_email=True):
 
         # Requests #2 + #4: HUJI-primary researchers only, and only
         # high-potential papers (score >= 28) — else the 2 best as a fallback.
-        # The monthly report relaxes the bar to reach at least 10 papers.
+        # Both reports relax the bar to reach a minimum paper count (monthly 10,
+        # weekly 5): a fixed 28/50 is above almost every score.
         papers, is_fallback = yr.select_report_papers(
-            papers, min_papers=10 if monthly else 0)
+            papers, min_papers=10 if monthly else 5)
         papers = papers[:top_n]
         if not papers:
-            print(f"  No HUJI-primary papers for {label} — skipping.")
-            continue
-        print(f"  {len(papers)} HUJI-primary paper(s) selected "
-              f"({'FALLBACK — no high-potential' if is_fallback else 'high-potential'}).")
-
-        print("Asking Gemini to curate the digest...")
-        curation = curate_with_gemini(papers, monthly=monthly)
-        curation = ensure_all_selected(papers, curation)
+            # Still write the report, saying there is nothing — otherwise the site's link
+            # for this branch keeps pointing at a stale report from an earlier run.
+            print(f"  No HUJI-primary papers for {label} — writing an empty report.")
+            curation = {"executive_summary": "", "selected": []}
+        else:
+            print(f"  {len(papers)} HUJI-primary paper(s) selected "
+                  f"({'FALLBACK — no high-potential' if is_fallback else 'high-potential'}).")
+            print("Asking Gemini to curate the digest...")
+            curation = curate_with_gemini(papers, monthly=monthly)
+            curation = ensure_all_selected(papers, curation)
         selected = curation.get("selected", [])
         print(f"  Gemini selected {len(selected)} papers.")
         print(f"  Executive summary: {curation.get('executive_summary','')[:120]}...")
