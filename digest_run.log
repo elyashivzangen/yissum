@@ -9,17 +9,59 @@ Loading top papers from Google Sheet...
   13 candidates in window.
   2 HUJI-primary paper(s) selected (FALLBACK — no high-potential).
 Asking Gemini to curate the digest...
-  Trying model: gemini-2.5-flash
-  gemini-2.5-flash failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-  Trying model: gemini-2.0-flash
-  gemini-2.0-flash failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
-Traceback (most recent call last):
-  File "/home/runner/work/yissum/yissum/weekly_digest.py", line 682, in <module>
-    main(monthly=args.monthly, send_email=not args.no_email)
-  File "/home/runner/work/yissum/yissum/weekly_digest.py", line 640, in main
-    curation = curate_with_gemini(papers, monthly=monthly)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/yissum/yissum/weekly_digest.py", line 189, in curate_with_gemini
-    raise RuntimeError(f"All models failed. Last error: {last_err}")
-RuntimeError: All models failed. Last error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
-Script failed (exit 1)
+  Trying model: gemini-2.5-flash (attempt 1/2)
+  Success with: gemini-2.5-flash
+  Gemini selected 2 papers.
+  Executive summary: This week's technology-transfer digest highlights commercially promising innovations from Hebrew University spanning Agr...
+Generating HTML + PDF reports...
+  HTML written: digests/HUJI_digest_2026_W49.html  (50 KB)
+  PDF written:  digests/HUJI_digest_2026_W49.pdf  (49 KB)
+
+=======================================================
+Branch: Healthcare
+Loading top papers from Google Sheet...
+  Sheet response: 200, 1072185 bytes
+  Cutoff date: 2026-11-26  (DIGEST_WINDOW=7 days)
+  Rows: 339 total, 330 excluded, 9 kept.
+  Sample pub date values: ['2026-11-30', '2026-11-30', '2026 Nov 29']
+  9 candidates in window.
+  2 HUJI-primary paper(s) selected (FALLBACK — no high-potential).
+Asking Gemini to curate the digest...
+  Trying model: gemini-2.5-flash (attempt 1/2)
+  Success with: gemini-2.5-flash
+  Gemini selected 2 papers.
+  Executive summary: This week's review highlights clinical research spanning statistical methodology in gastroenterology and behavioral pred...
+Generating HTML + PDF reports...
+  HTML written: digests/HUJI_digest_2026_W49_Healthcare.html  (49 KB)
+  PDF written:  digests/HUJI_digest_2026_W49_Healthcare.pdf  (49 KB)
+
+=======================================================
+Branch: Agriculture & Food
+Loading top papers from Google Sheet...
+  Sheet response: 200, 1072185 bytes
+  Cutoff date: 2026-11-26  (DIGEST_WINDOW=7 days)
+  Rows: 339 total, 339 excluded, 0 kept.
+  0 candidates in window.
+  No HUJI-primary papers for Agriculture & Food — skipping.
+
+=======================================================
+Branch: Exact & Social Sciences
+Loading top papers from Google Sheet...
+  Sheet response: 200, 1072185 bytes
+  Cutoff date: 2026-11-26  (DIGEST_WINDOW=7 days)
+  Rows: 339 total, 335 excluded, 4 kept.
+  Sample pub date values: ['2026 Nov 27', '2026 Nov 27', '2026 Nov 27']
+  4 candidates in window.
+  2 HUJI-primary paper(s) selected (FALLBACK — no high-potential).
+Asking Gemini to curate the digest...
+  Trying model: gemini-2.5-flash (attempt 1/2)
+  Success with: gemini-2.5-flash
+  Gemini selected 2 papers.
+  Executive summary: This week's selection highlights diverse commercial opportunities spanning climate technology and digital health. Paper ...
+Generating HTML + PDF reports...
+  HTML written: digests/HUJI_digest_2026_W49_Exact_Social_Sciences.html  (50 KB)
+  PDF written:  digests/HUJI_digest_2026_W49_Exact_Social_Sciences.pdf  (49 KB)
+
+All digests done.
+
+--no-email set — reports were generated and committed, no digest email sent.
