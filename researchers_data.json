@@ -13737,7 +13737,7 @@
     "pi_full_name": "Lior Nissim",
     "pi_email": "liorni@ekmd.huji.ac.il",
     "pi_affiliation": "Department of Biochemistry and Molecular Biology, Institute for Medical Research Israel-Canada, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem 91120, Israel.",
-    "avg_score": 26.0,
+    "avg_score": 28.0,
     "max_hts_score": 10,
     "paper_count": 3,
     "description": "This researcher specializes in synthetic biology and genetic engineering, focusing on the development of modular tools for precise control over gene expression and cellular behavior. Their work involves creating high-throughput screening platforms for drug discovery and standardizing protocols for the genetic modification of human T cells. By bridging fundamental synthetic biology with practical therapeutic applications, they aim to enhance the safety and efficacy of next-generation cell and gene therapies.",
@@ -13759,7 +13759,7 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42979757/",
         "journal": "Nucleic acids research",
-        "score": 27,
+        "score": 33,
         "summary": "Researchers have developed a modular system to engineer synthetic minimal promoters that allow for precise, predictable control over how much protein a gene produces in mammalian cells. This approach replaces bulky, unpredictable natural promoters with shorter, synthetic versions that are easier to customize and fit better into viral delivery vectors.",
         "opportunity": "This technology enables the development of 'precision-dose' gene therapies and cell therapies by allowing developers to tune transgene expression to optimal therapeutic levels while maximizing vector cargo space.",
         "fields": [
@@ -13784,6 +13784,10 @@
           "ip_strength": {
             "score": 8,
             "reason": "The research describes a modular, systematic design platform for synthetic promoters, which provides a strong foundation for a library of proprietary, patentable genetic sequences. This platform-enabling approach offers high defensibility through a combination of sequence patents and the ability to optimize expression for specific therapeutic delivery vehicles."
+          },
+          "novelty": {
+            "score": 6,
+            "reason": "While the systematic optimization and modular approach to minimal promoters improve predictability and design efficiency, the concept of synthetic promoters and enhancer-minimal promoter architectures is well-established in the field."
           }
         },
         "eval_model": "gemma-4-31b-it",
