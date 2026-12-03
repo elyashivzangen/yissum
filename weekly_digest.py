@@ -13,6 +13,7 @@ import json
 import os
 import re
 import smtplib
+import time
 import ssl
 import datetime
 from email.message import EmailMessage
@@ -63,9 +64,12 @@ BRANCHES = {
 client = genai.Client(api_key=GEMINI_API_KEY)
 # Model ID candidates — tried in order until one works
 DIGEST_MODEL_CANDIDATES = [
-    "gemini-2.5-flash",          # confirmed working
-    "gemini-2.0-flash",          # reliable fallback
-]
+    "gemini-2.5-flash",          # preferred
+    "gemini-3.1-flash-lite",     # used by the scoring pipeline
+    "gemma-4-31b-it",            # used by the scoring pipeline
+    "gemma-4-26b-a4b-it",
+]   # (gemini-2.0-flash was retired — it returns 404)
+MODEL_ATTEMPTS = 2               # tries per model for transient errors (503/429/504)
 
 # ── Load sheet ───────────────────────────────────────────────────────────────
 
@@ -176,20 +180,43 @@ def curate_with_gemini(papers, monthly=False):
     prompt = CURATION_PROMPT.format(n=len(papers), paper_list=paper_list,
                                     period_label=period_label, max_select=max_select)
     last_err = None
+    resp = None
     for model_id in DIGEST_MODEL_CANDIDATES:
-        try:
-            print(f"  Trying model: {model_id}")
-            resp = client.models.generate_content(model=model_id, contents=prompt)
-            print(f"  Success with: {model_id}")
-            break
-        except Exception as e:
-            print(f"  {model_id} failed: {e}")
-            last_err = e
-    else:
-        raise RuntimeError(f"All models failed. Last error: {last_err}")
-    text = re.sub(r"^```(?:json)?\s*", "", resp.text.strip())
-    text = re.sub(r"\s*```$", "", text)
-    return json.loads(text)
+        for attempt in range(1, MODEL_ATTEMPTS + 1):
+            try:
+                print(f"  Trying model: {model_id} (attempt {attempt}/{MODEL_ATTEMPTS})")
+                resp = client.models.generate_content(model=model_id, contents=prompt)
+                text = re.sub(r"^```(?:json)?\s*", "", resp.text.strip())
+                text = re.sub(r"\s*```$", "", text)
+                curation = json.loads(text)
+                print(f"  Success with: {model_id}")
+                return curation
+            except Exception as e:
+                print(f"  {model_id} failed: {str(e)[:200]}")
+                last_err = e
+                retryable = any(c in str(e) for c in ("503", "429", "504", "500"))
+                if not retryable:
+                    break   # 404 / bad JSON: another attempt on the same model won't help
+                if attempt < MODEL_ATTEMPTS:
+                    time.sleep(10 * attempt)
+    print(f"  All models failed ({str(last_err)[:150]}) — using the papers' own text, no AI curation.")
+    return fallback_curation(papers, max_select)
+
+
+def fallback_curation(papers, max_select):
+    """No-AI curation used when every model fails, so a model outage never stops the
+    report: the papers are listed by score with headlines from their own text."""
+    return {
+        "executive_summary": ("Automated curation was unavailable for this edition; the papers "
+                              "below are listed by applicability score with the evaluation's own "
+                              "summary of each opportunity."),
+        "selected": [
+            {"index": i, "headline": _first_sentence(p.get("opportunity") or p.get("summary")),
+             "why_now": _first_sentence(p.get("summary"), 30)}
+            for i, p in enumerate(papers[:max_select], start=1)
+        ],
+    }
+
 
 KEEP_ALL_MAX = 10   # with this many candidates or fewer, every one goes into the report
 

@@ -47,3 +47,12 @@ jobs:
             git pull --rebase --autostash origin main && git push && break
             echo "push attempt $i failed, retrying..."; sleep $((i*3))
           done
+
+      - name: Fail the job if the digest script failed
+        # The generate step swallows the script's exit code so the log still gets
+        # committed; without this the run showed "success" even when it crashed.
+        if: always()
+        run: |
+          if grep -q "^Script failed" digest_run.log; then
+            echo "weekly/monthly digest script failed — see digest_run.log"; exit 1
+          fi
