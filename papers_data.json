@@ -13206,62 +13206,6 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
-    "id": "pubmed_43085294",
-    "title": "Decomposing time to hip fracture surgery into emergency department and post-emergency department delay.",
-    "authors": [
-      "Barry Hahn",
-      "Evan Avraham Alpert",
-      "Or Omer",
-      "Romi Kazoom",
-      "Shaden Salameh",
-      "Ahmad Nama"
-    ],
-    "journal": "The American journal of emergency medicine",
-    "date": "2026 Nov 16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43085294/",
-    "source": "PubMed",
-    "score": 18,
-    "summary": "This study analyzes the components of wait times for hip fracture surgeries by differentiating between emergency department delays and subsequent hospital delays. By isolating these timeframes, the research identifies specific bottlenecks in orthopedic patient flow to improve surgical outcomes and hospital efficiency.",
-    "opportunity": "The findings provide a data-driven framework for developing AI-based hospital operational software that optimizes triage and surgical scheduling to reduce clinical complications in geriatric orthopedics.",
-    "fields": [
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "The study appears to be a descriptive epidemiological or process-improvement analysis of existing clinical workflows rather than the introduction of a new technology or scientific paradigm. It provides incremental refinement of known metrics rather than a groundbreaking methodological or mechanistic innovation."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "This appears to be a clinical observational study or a process improvement analysis rather than a technology development. It identifies inefficiencies in hospital workflows but does not describe a proprietary product, device, or software platform with direct commercial scalability."
-      },
-      "market_size": {
-        "score": 4,
-        "reason": "The paper describes a retrospective clinical analysis of procedural delays rather than a commercial product or platform, suggesting a limited market of academic or hospital-based process improvement tools. The addressable demand is restricted to specific healthcare quality management niches rather than a scalable deep-tech or life-science market."
-      },
-      "trl": {
-        "score": 9,
-        "reason": "This study addresses operational healthcare workflow efficiency in a clinical setting, making it immediately applicable for integration into hospital quality-improvement protocols without requiring additional R&D or regulatory approval."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper presents a retrospective observational analysis of clinical workflows and does not describe a novel technology, device, or proprietary method eligible for patent protection. It is a descriptive study of healthcare delivery rather than an invention with IP defensibility."
-      }
-    },
-    "pi": "Ahmad Nama",
-    "pi_full_name": "Barry Hahn",
-    "pi_email": "barry@hadassah.org.il.",
-    "pi_affiliation": "Department of Emergency Medicine, Hadassah University Medical Center, Jerusalem, Israel; Hebrew University School of Medicine, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-11-30",
-    "hts_score": 1,
-    "hts_reason": "The paper is a clinical observational study focused on surgical logistics and patient transit times, lacking any molecular target, biological disease mechanism, or assay suitable for high-throughput screening.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_42721409",
     "title": "Preliminary Evidence for the Effects of Bilingual ECoLoGiC Treatment for People With Aphasia.",
     "authors": [
@@ -15985,6 +15929,63 @@
     "added_date": "2026-11-30",
     "hts_score": 1,
     "hts_reason": "The title indicates a descriptive clinical study on hearing loss and obesity rather than the identification of a molecular target or the development of an HTS-compatible assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43085294",
+    "title": "Decomposing time to hip fracture surgery into emergency department and post-emergency department delay.",
+    "authors": [
+      "Barry Hahn",
+      "Evan Avraham Alpert",
+      "Or Omer",
+      "Romi Kazoom",
+      "Shaden Salameh",
+      "Ahmad Nama"
+    ],
+    "journal": "The American journal of emergency medicine",
+    "date": "2026 Nov 16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43085294/",
+    "source": "PubMed",
+    "score": 12,
+    "summary": "This study breaks down the delay in hip fracture surgery into two distinct phases: the time spent in the emergency department and the time spent waiting after leaving the emergency department. The findings show that longer stays in the emergency department are significantly linked to longer overall delays before surgery can occur.",
+    "opportunity": "There is a market for hospital operations management software and real-time workflow optimization tools designed to reduce emergency department bottlenecks to improve surgical throughput.",
+    "fields": [
+      "Software/AI",
+      "Clinical",
+      "Other"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The research presents a methodological refinement of existing clinical metrics rather than a groundbreaking scientific discovery or a novel technological intervention. While it provides useful epidemiological insights into hospital workflow, it lacks the transformative innovation or proprietary platform potential characteristic of high-scoring deep-tech research."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a retrospective clinical cohort study providing observational data on hospital workflows rather than a new technology, drug, or device. While the insights could inform hospital management protocols, the paper itself describes a diagnostic observation of a process rather than a proprietary, scalable, or licensable product."
+      },
+      "market_size": {
+        "score": 4,
+        "reason": "The study identifies specific inefficiencies in a high-volume clinical pathway, but the scope is limited to operational process improvement within a single health system rather than a scalable technology or product. While hip fracture care is a significant cost driver, the research addresses a workflow bottleneck rather than a broad, high-value market opportunity."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is a retrospective observational cohort study providing clinical insights rather than a technological development. It identifies inefficiencies in existing workflows but does not present a new tool, device, or platform ready for implementation."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a retrospective observational cohort study focused on clinical workflow analysis and process metrics, which lacks any novel hardware, molecular, or software-based invention capable of being patented. The findings describe clinical observations and correlations rather than a defensible technological platform or proprietary asset."
+      }
+    },
+    "pi": "Ahmad Nama",
+    "pi_full_name": "Barry Hahn",
+    "pi_email": "barry@hadassah.org.il.",
+    "pi_affiliation": "Department of Emergency Medicine, Hadassah University Medical Center, Jerusalem, Israel; Hebrew University School of Medicine, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 18,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-11-30",
+    "hts_score": 1,
+    "hts_reason": "The paper is a clinical observational study focused on surgical logistics and patient transit times, lacking any molecular target, biological disease mechanism, or assay suitable for high-throughput screening.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
