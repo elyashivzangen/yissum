@@ -1217,44 +1217,43 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43074318/",
   "source": "PubMed",
   "score": 21,
-  "summary": "This research explores precise control of plasma density within staged capillaries to optimize the performance of plasma-based particle accelerators. By managing the plasma medium more effectively, the team aims to improve the stability and energy efficiency of next-generation high-energy physics platforms.",
-  "opportunity": "The technology offers a pathway to miniaturizing high-energy particle accelerators, potentially enabling compact radiation therapy systems for precision oncology or advanced industrial materials-characterization tools.",
+  "summary": "Researchers have developed a way to precisely control plasma density within staged capillary tubes to better manage particle acceleration. This allows for more stable and tunable particle beams, which is a critical step toward building smaller, high-energy particle accelerators.",
+  "opportunity": "This technology enables the development of compact, next-generation particle accelerators that could revolutionize high-resolution imaging and specialized radiotherapy.",
   "fields": [
    "Medical Device",
    "Imaging",
-   "Clean Energy",
    "Other"
   ],
   "added_date": "2026-11-30",
   "score_breakdown": {
    "novelty": {
-    "score": 6,
-    "reason": "While staged capillary discharge represents a critical incremental advancement in solving the beam quality and energy stability challenges of laser-plasma accelerators, it functions as an optimization of existing architectural paradigms rather than a paradigm-shifting discovery. It is an important engineering enablement for the field, but it remains a refinement of well-established plasma wakefield acceleration concepts."
+    "score": 5,
+    "reason": "The work represents an incremental optimization of existing discharge capillary techniques by extending them to multistage modules. While practically useful for beam energy scaling, it applies known plasma density manipulation variables rather than introducing a fundamentally new physical mechanism or platform."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "This research focuses on fundamental physics in plasma-based acceleration, which remains a long-term, high-risk infrastructure challenge rather than a near-term industrial or clinical product. While it contributes to the development of compact accelerators, the translation to a commercial service or licensable technology is currently distant and lacks a clear market path."
+    "score": 4,
+    "reason": "While the work enables critical scaling for plasma-based accelerators, it remains in the fundamental R&D stage with a primary market limited to high-budget national laboratories and specialized research facilities."
    },
    "market_size": {
-    "score": 3,
-    "reason": "While plasma-based accelerators hold long-term disruptive potential for compact radiation sources and high-energy physics, this work focuses on a highly specific niche of experimental physics rather than a commercially scalable application. The addressable market is currently limited to specialized research facilities and government laboratories rather than broad industrial or clinical adoption."
+    "score": 4,
+    "reason": "The technology addresses a fundamental component of particle accelerator physics, which targets a highly specialized, niche scientific research and high-energy physics instrumentation market. While it is platform-enabling for next-generation accelerators, the total addressable market is limited to large-scale research facilities rather than broad industrial or clinical applications."
    },
    "trl": {
     "score": 3,
-    "reason": "This work focuses on fundamental plasma physics and the architectural control of discharge capillaries, which remains at a low TRL (experimental proof-of-concept) level. It addresses critical bottlenecks in plasma-based acceleration, but is several years away from integration into a deployable industrial or medical accelerator system."
+    "reason": "The research is currently at the fundamental physics and proof-of-concept stage, focusing on optimizing plasma density profiles within a specialized laboratory test facility (SPARC_LAB). While it demonstrates functional control of plasma parameters, it lacks the system integration and scalability required for near-market accelerator applications."
    },
    "ip_strength": {
-    "score": 6,
-    "reason": "The paper describes a technical optimization of plasma-based accelerator hardware, which represents a clear engineering innovation capable of being protected via utility patents. However, the contribution is an incremental refinement of existing capillary discharge techniques rather than a novel, foundational platform paradigm, limiting its breadth of defensibility."
+    "score": 5,
+    "reason": "The innovation focuses on the optimization of physical parameters (voltage, timing, recombination) within an existing discharge capillary framework, which is more characteristic of process refinement than a novel, patentable architecture. While providing critical performance improvements for accelerators, the defensibility is limited by the fact that these parameter tuning methods are often discoverable through standard empirical experimentation."
    }
   },
   "pi": "Arie Zigler",
   "pi_full_name": "Arie Zigler",
   "pi_email": "",
   "pi_affiliation": "Hebrew University, Racah Institute of Physics, Jerusalem 91904, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 21,
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "This paper focuses on plasma physics and particle acceleration technology, containing no biological molecules, disease links, or biochemical screening assays.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1429,7 +1428,7 @@
   "pi_email": "barry@hadassah.org.il.",
   "pi_affiliation": "Department of Emergency Medicine, Hadassah University Medical Center, Jerusalem, Israel; Hebrew University School of Medicine, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 18,
+  "prev_score": "18",
   "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The paper is a clinical observational study focused on surgical logistics and patient transit times, lacking any molecular target, biological disease mechanism, or assay suitable for high-throughput screening.",
@@ -1903,44 +1902,45 @@
   "date": "2026-11-23",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43071546/",
   "source": "PubMed",
-  "score": 15,
-  "summary": "This paper establishes a standardized methodology to map and characterize the complex RNA-RNA interactions occurring between bacteria and their infecting phages. By providing a clear protocol for these molecular dialogues, the research enables a deeper understanding of how phages manipulate bacterial host machinery.",
-  "opportunity": "This protocol provides a foundational tool for the precision engineering of CRISPR-based antimicrobials and the development of phage-based therapeutics to overcome antibiotic resistance.",
+  "score": 18,
+  "summary": "Researchers have developed a standardized protocol and computational pipeline to map how viral RNA interacts with bacterial RNA during infection. This method uses UV cross-linking and sequencing to identify the specific regulatory pathways used by phages to hijack their hosts.",
+  "opportunity": "This technology enables the high-throughput design of precision bacteriophage therapies and engineered microbes for industrial biotechnology by mapping exact viral-host regulatory circuits.",
   "fields": [
+   "Genomics",
    "Synthetic Biology",
-   "Drug Discovery",
-   "Genomics"
+   "Software/AI",
+   "Drug Discovery"
   ],
   "added_date": "2026-11-30",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "The paper focuses on a technical protocol for analyzing known interaction types rather than introducing a novel biological discovery or a transformative diagnostic/therapeutic platform. While useful for researchers, it functions as an incremental methodological refinement rather than a groundbreaking innovation."
+    "score": 4,
+    "reason": "The paper describes a methodological protocol applying an existing technique (RIL-seq) to a specific biological context rather than introducing a fundamentally new biochemical mechanism or platform technology. While useful for niche research, it represents incremental procedural optimization rather than a groundbreaking scientific shift."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "This paper describes a laboratory protocol for characterizing molecular interactions, which is a foundational research tool rather than a protectable therapeutic or industrial product. While it may support future drug discovery, it lacks the proprietary edge or clear path to market required for higher commercial potential."
+    "score": 4,
+    "reason": "While the protocol provides a valuable tool for mechanistic research, it is primarily a methodological academic contribution rather than a proprietary platform or product. Its commercial value is limited to specialized research services or niche laboratory reagents without a clear path to large-scale industrial or clinical application."
    },
    "market_size": {
-    "score": 3,
-    "reason": "While phage therapy and RNA-based diagnostics are high-potential fields, this paper focuses on a foundational laboratory protocol for identifying RNA-RNA interactions, which represents a narrow, research-tool utility rather than a direct addressable market. The commercial value is limited to the niche bioinformatics and molecular biology research-reagent sector rather than a clinical or industrial application."
+    "score": 4,
+    "reason": "The paper describes a specialized research protocol for fundamental biological discovery rather than a commercial product or platform targeting a broad industrial market. While useful for academic and specialized R&D, the addressable market is limited to niche laboratory settings and specific phage-based research workflows."
    },
    "trl": {
     "score": 3,
-    "reason": "This paper describes a laboratory protocol for identifying RNA-RNA interactions, which represents foundational methodological research rather than a validated commercial tool or clinical application. It is a bench-scale analytical technique that requires further development and validation before it can function as an integrated industrial or diagnostic platform."
+    "reason": "This is a fundamental methodological paper describing a laboratory protocol and computational pipeline rather than a commercial product or platform. It represents early-stage basic research tools used to facilitate discovery, which is several steps removed from industrial or clinical application."
    },
    "ip_strength": {
     "score": 3,
-    "reason": "This paper describes a methodological protocol for laboratory analysis, which generally lacks the novelty and non-obviousness required for strong patent protection. As a workflow for identifying biological interactions rather than a proprietary composition of matter or a specific therapeutic agent, it offers minimal defensibility as an intellectual property asset."
+    "reason": "The paper describes a methodological protocol based on existing RIL-seq techniques, which is generally considered academic/instructional rather than a novel, patentable platform or composition of matter. While useful for research, a workflow of standard molecular biology steps (UV cross-linking, Co-IP, ligation) lacks the high defensibility required for deep-tech IP strength."
    }
   },
   "pi": "Sahar Melamed",
   "pi_full_name": "Sahar Melamed",
   "pi_email": "sahar.melamed@mail.huji.ac.il.",
   "pi_affiliation": "Department of Microbiology and Molecular Genetics, Institute for Medical Research Israel-Canada, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: sahar.melamed@mail.huji.ac.il.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 15,
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 2,
   "hts_reason": "The paper is a methodological protocol for studying general RNA-RNA interactions rather than identifying a specific disease-linked target or therapeutic molecule. It lacks a defined disease context and a quantifiable assay suitable for high-throughput drug screening.",
   "hts_eval_model": "gemini-3.1-flash-lite"
