@@ -11131,7 +11131,7 @@
     "pi_email": "",
     "pi_affiliation": "Hebrew University, Racah Institute of Physics, Jerusalem 91904, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 21,
+    "prev_score": "21",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-11-30",
     "hts_score": 1,
@@ -12629,6 +12629,66 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43110887",
+    "title": "Burn-injured casualties in the Swords of Iron war: Patterns, surgical management, and outcomes.",
+    "authors": [
+      "Mor Rittblat",
+      "Stav Sarna Cahan",
+      "Alexander Margulis",
+      "Shiran Katabi",
+      "Amir Abu Rabia",
+      "Teva Amir",
+      "Irina Radomislensky",
+      "Nir Tsur",
+      "Dmitry Kotovich",
+      "Adam J Rose"
+    ],
+    "journal": "Burns : journal of the International Society for Burn Injuries",
+    "date": "2026 Nov 15",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110887/",
+    "source": "PubMed",
+    "score": 19,
+    "summary": "This study analyzes burn injury patterns and outcomes among military casualties during the Swords of Iron war, highlighting the high prevalence of explosion-related trauma. It demonstrates that burn injuries combined with severe multisystem trauma significantly increase mortality, shock, and the need for intensive care.",
+    "opportunity": "Development of advanced trauma care kits and rapid-stabilization medical devices specifically designed for combined burn and multisystem blast injuries in prehospital settings.",
+    "fields": [
+      "Medical Device",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "This is a retrospective descriptive cohort study that documents injury patterns and outcomes from a specific conflict; it provides valuable epidemiological data but offers no new scientific methodology, therapeutic innovation, or groundbreaking clinical insights."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a retrospective clinical registry study providing epidemiological and observational data rather than the development of a novel therapeutic, device, or platform technology. While the findings may inform clinical protocols, the paper itself does not describe a patentable or licensable commercial product."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "This is a clinical retrospective cohort study focusing on specific wartime casualty patterns rather than a technology or product development paper. While the clinical need is evident, the study does not define or address a scalable commercial market or a specific technological solution."
+      },
+      "trl": {
+        "score": 10,
+        "reason": "This is a retrospective clinical registry study based on real-world battlefield data, representing the highest level of clinical evidence for medical practice implementation. While not a new technology, the findings are immediately applicable to optimizing surgical protocols and triage in combat medicine."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a retrospective clinical registry study observing patterns and outcomes of combat injuries, which constitutes observational data rather than a novel technology, device, or molecular entity. As there is no underlying invention or proprietary methodology described, there is zero patentable IP or technical defensibility."
+      }
+    },
+    "pi": "Adam J Rose",
+    "pi_full_name": "Mor Rittblat",
+    "pi_email": "mor.rittblat@mail.huji.ac.il.",
+    "pi_affiliation": "Israel Defense Forces, Medical Corps, Tel Hashomer, Ramat Gan, Israel; Department of Plastic and Reconstructive Surgery, Burn and hand units, Hadassah Hebrew University Medical Center, Jerusalem, Israel; Department of Military Medicine and \"Tzameret,\" Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 11,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-11-30",
+    "hts_score": 1,
+    "hts_reason": "The article focuses on clinical patterns and surgical outcomes of burn injuries; it does not identify a specific new molecule or target, nor link it to a disease beyond burn injury, and it does not describe a testable assay for a molecular target.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
     "id": "pubmed_42466521",
     "title": "From Single Foods to Whole Diets: A Critical Framework for Protein Quality Assessment Accounting for Complementarity and Matrix Effects.",
     "authors": [
@@ -13254,7 +13314,7 @@
     "pi_email": "sahar.melamed@mail.huji.ac.il.",
     "pi_affiliation": "Department of Microbiology and Molecular Genetics, Institute for Medical Research Israel-Canada, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: sahar.melamed@mail.huji.ac.il.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 15,
+    "prev_score": "15",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-11-30",
     "hts_score": 2,
@@ -16680,67 +16740,6 @@
     "added_date": "2026-11-23",
     "hts_score": 1,
     "hts_reason": "The paper focuses on environmental stratification of organic contaminants in micro-estuaries; it does not identify a specific new molecule or target, nor link it to a disease, and no assay or method for testing a biological target is described.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43110887",
-    "title": "Burn-injured casualties in the Swords of Iron war: Patterns, surgical management, and outcomes.",
-    "authors": [
-      "Mor Rittblat",
-      "Stav Sarna Cahan",
-      "Alexander Margulis",
-      "Shiran Katabi",
-      "Amir Abu Rabia",
-      "Teva Amir",
-      "Irina Radomislensky",
-      "Nir Tsur",
-      "Dmitry Kotovich",
-      "Adam J Rose"
-    ],
-    "journal": "Burns : journal of the International Society for Burn Injuries",
-    "date": "2026 Nov 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43110887/",
-    "source": "PubMed",
-    "score": 11,
-    "summary": "The study examines burn injuries sustained by soldiers in the Swords of Iron conflict, detailing injury patterns, surgical interventions, and patient outcomes. It provides clinical insights into burn care management in a warzone setting.",
-    "opportunity": "The findings highlight unmet needs for rapid, field‑deployable burn treatment devices and AI‑assisted triage systems, offering a commercial opportunity in medical device and software solutions for battlefield medicine.",
-    "fields": [
-      "Clinical",
-      "Medical Device",
-      "Diagnostics"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This study is a descriptive clinical retrospective analysis of trauma care, which provides valuable medical data but does not introduce a novel technology, platform, or scientific discovery. It serves as a report on established surgical practices within a specific conflict rather than an innovative advancement in life sciences."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "This paper is a retrospective clinical observational study focused on surgical management and trauma epidemiology rather than the development of novel medical devices, therapeutics, or scalable technologies. It provides data for clinical practice improvement but lacks the intellectual property, proprietary technology, or market-disruptive potential required for a commercial investment profile."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "The paper is a retrospective clinical study on a specific conflict's casualties, offering narrow epidemiological insights rather than a scalable product or platform with a broad addressable market."
-      },
-      "trl": {
-        "score": 3,
-        "reason": "The paper presents clinical observations and management strategies for burn injuries, which are well-established medical practices; it does not introduce new technology or bring a product close to market, placing it at an early TRL level."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study focuses on clinical patterns and surgical outcomes, which are descriptive and unlikely to yield novel, patentable inventions; defensibility is minimal."
-      }
-    },
-    "pi": "Adam J Rose",
-    "pi_full_name": "Mor Rittblat",
-    "pi_email": "mor.rittblat@mail.huji.ac.il.",
-    "pi_affiliation": "Israel Defense Forces, Medical Corps, Tel Hashomer, Ramat Gan, Israel; Department of Plastic and Reconstructive Surgery, Burn and hand units, Hadassah Hebrew University Medical Center, Jerusalem, Israel; Department of Military Medicine and \"Tzameret,\" Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-11-30",
-    "hts_score": 1,
-    "hts_reason": "The article focuses on clinical patterns and surgical outcomes of burn injuries; it does not identify a specific new molecule or target, nor link it to a disease beyond burn injury, and it does not describe a testable assay for a molecular target.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
