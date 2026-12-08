@@ -13,44 +13,43 @@
   "date": "2026-12-07",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43146569/",
   "source": "PubMed",
-  "score": 19,
-  "summary": "The study investigates how chiral molecular structures enhance paired-electron (spin-polarized) conduction during electrochemical oxygen reactions, using frequency-dependent measurements to reveal spin-selective transport phenomena. It suggests that chiral materials can improve electron transfer efficiency in redox processes, potentially impacting energy conversion and storage technologies.",
-  "opportunity": "Developing chiral conductive coatings or catalysts for next-generation batteries and fuel cells that leverage spin-selective electron transport to boost efficiency and lifespan.",
+  "score": 23,
+  "summary": "Researchers discovered that chiral surfaces can facilitate the movement of electron pairs more efficiently than achiral ones, reducing energy loss during chemical reactions. This was proven using a specialized voltammetry technique to study oxygen-related reactions on modified electrodes.",
+  "opportunity": "Development of high-efficiency, low-overpotential catalysts for hydrogen production and carbon capture via chiral-enhanced electron transfer.",
   "fields": [
    "Materials",
-   "Clean Energy",
-   "Software/AI"
+   "Clean Energy"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 4,
-    "reason": "The research appears to be an incremental refinement of existing electrochemical theories regarding paired-electron conduction, focusing on specific chiral configurations rather than proposing a transformative new mechanism or platform."
+    "score": 7,
+    "reason": "The work introduces a novel methodological approach using FTacV to directly probe electron correlation in chiral systems, moving beyond indirect kinetic evidence. While it advances the understanding of the CISS effect and paired-electron conduction, it is an incremental mechanistic leap rather than a fundamental paradigm shift."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "The study appears to be fundamental research on electron conduction in chiral systems with no clear indication of a product, service, or licensable technology, limiting its immediate commercial potential."
+    "score": 4,
+    "reason": "The paper provides fundamental evidence for paired-electron conduction via the CISS effect, but it lacks a defined product application or specific industrial use case beyond basic electrochemistry. While it may eventually inform catalyst design for ORR/OER, the current translation path to a commercial product or licensable technology is indirect and early-stage."
    },
    "market_size": {
-    "score": 3,
-    "reason": "The research focuses on fundamental electrochemical mechanisms in chiral systems, which is highly specialized academic science with no clear link to a massive industrial or clinical market application. Without a defined end-use case like battery technology or sensor manufacturing, the addressable demand remains speculative and niche."
+    "score": 4,
+    "reason": "The research focuses on fundamental electron conduction mechanisms (CISS effect) in chiral systems; while ORR and OER are multi-billion dollar markets, this work is too early-stage and academic to define a specific, addressable commercial product or platform."
    },
    "trl": {
-    "score": 4,
-    "reason": "The study presents fundamental electrochemical insights into chiral systems, but lacks evidence of prototype development or real-world deployment, placing it in early laboratory research (TRL 3–4)."
+    "score": 3,
+    "reason": "This is fundamental laboratory research focused on characterizing a physical phenomenon (CISS and electron-pair conduction) using specialized electrochemical techniques. It lacks a specific device prototype or a demonstrated scalable application, placing it at the basic science/proof-of-concept stage."
    },
    "ip_strength": {
     "score": 5,
-    "reason": "The study presents novel observations on electron conduction in chiral systems, suggesting potential for new materials, but lacks detailed claims or clear technological application, giving it moderate but not high defensibility."
+    "reason": "The paper describes a fundamental physical phenomenon (CISS effect and electron pairing) rather than a specific, composition-of-matter invention, making it difficult to protect beyond broad and potentially unpatentable scientific principles. While the methodology (FTacV) for observing these effects is specialized, the IP strength lies in academic discovery rather than a clearly defined, defensible technological moat or product architecture."
    }
   },
   "pi": "Yossi Paltiel",
   "pi_full_name": "Yossi Paltiel",
   "pi_email": "paltiel@mail.huji.ac.il",
   "pi_affiliation": "Department of Applied Physics, Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-31b-it",
+  "prev_score": 19,
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The title and available information do not identify a specific new molecule or target, nor link it to a particular disease, and no assay or method is described to test the molecule/target's effect.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -1180,44 +1179,45 @@
   "date": "2026-12-02",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43122414/",
   "source": "PubMed",
-  "score": 14,
-  "summary": "The study analyzes population-level data to identify clinical conditions and eye-related complications that co-occur with isolated facial nerve palsy in adults. It highlights patterns that could inform better diagnostic and management strategies for patients presenting with this neurological disorder.",
-  "opportunity": "Develop an AI-driven clinical decision support tool that flags high-risk ophthalmic complications in patients with facial nerve palsy, improving early intervention and patient outcomes.",
+  "score": 11,
+  "summary": "This large-scale study uses a national health database to map the frequency and types of eye complications following facial nerve paralysis in over 77,000 adults. It identifies significant burdens of dry eye, lagophthalmos, and corneal issues, noting that most complications arise shortly after the onset of paralysis.",
+  "opportunity": "The high prevalence of ocular complications like dry eye and lagophthalmos suggests a market need for specialized ophthalmic devices, topical therapeutics, or monitoring software to prevent corneal damage in facial nerve palsy patients.",
   "fields": [
+   "Medical Device",
    "Clinical",
-   "Diagnostics",
-   "Neuroscience"
+   "Neuroscience",
+   "Software/AI"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "This study is an observational retrospective analysis of existing medical records, which provides useful clinical descriptive data but lacks the mechanistic innovation or transformative technological approach required for high novelty in deep-tech investment. It functions as an epidemiological confirmation study rather than a groundbreaking, platform-enabling, or proprietary discovery."
+    "reason": "The study provides valuable epidemiological insights using a large dataset, but it is an observational retrospective analysis rather than a novel discovery or a new technological platform. It characterizes known clinical complications rather than introducing a groundbreaking scientific concept or a new way to treat facial nerve palsy."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "The study is descriptive epidemiology of facial nerve palsy complications; it does not propose a new technology or product, so commercial translation is limited."
+    "score": 2,
+    "reason": "This is an observational epidemiological study that characterizes disease burden rather than presenting a novel therapeutic, device, or diagnostic technology. While the data provides clinical insights, it lacks a proprietary product or platform with direct commercialization potential."
    },
    "market_size": {
     "score": 3,
-    "reason": "The paper focuses on complications of isolated facial nerve palsy, which is a relatively niche clinical condition compared to broad therapeutic markets. It is a population-based observational study rather than a platform or product, offering limited direct commercial scalability."
+    "reason": "The study focuses on a niche subset of facial nerve palsy with relatively low prevalence and low utilization of surgical or therapeutic interventions, such as botulinum toxin or eyelid surgery. While the population-level data is significant, the addressable market for specialized ophthalmic treatments for these specific complications is limited in scale."
    },
    "trl": {
-    "score": 3,
-    "reason": "The study is an observational clinical analysis using big data, which is still at the research and validation stage; it does not present a prototype or pilot implementation, so it is far from real-world application or commercialization."
+    "score": 2,
+    "reason": "This is an observational epidemiological study using retrospective database analysis to characterize disease burden. It does not involve the development of a new technology, device, or therapeutic intervention, making it a clinical research paper rather than a technology development effort."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "The study is an observational clinical analysis with no novel therapeutic or technological invention, offering minimal patentable or defensible IP."
+    "score": 1,
+    "reason": "This is an observational epidemiological study utilizing existing clinical databases to describe disease prevalence and complications. It describes natural history and statistical trends rather than a novel therapeutic, diagnostic device, or proprietary technology capable of patent protection."
    }
   },
   "pi": "Niv Levy",
   "pi_full_name": "Niv Levy",
   "pi_email": "",
   "pi_affiliation": "Department of Ophthalmology, Kaplan Medical Center, Rehovot, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 14,
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it merely describes clinical entities and complications associated with facial nerve palsy, with no assay or method presented.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -1238,8 +1238,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43117054/",
   "source": "PubMed",
   "score": 12,
-  "summary": "The study investigates the obstacles and enablers that affect smoking cessation among hospitalized patients with high cardiovascular risk in Colombia, using qualitative interviews with multiple stakeholders. It highlights patient, provider, and system-level factors that influence quitting success in a hospital setting.",
-  "opportunity": "Develop a digital health platform that integrates behavioral nudges and real-time support for hospitalized smokers to improve cessation rates and reduce cardiovascular complications.",
+  "summary": "This study identifies the psychological and systemic hurdles to smoking cessation among high-risk cardiovascular patients in a Colombian hospital setting. It highlights gaps in provider knowledge, patient awareness of resources, and the impact of high nicotine dependence on successful intervention.",
+  "opportunity": "Development of digital health platforms or AI-driven clinical decision support tools designed to automate smoking cessation interventions and manage patient adherence within hospital workflows.",
   "fields": [
    "Clinical",
    "Software/AI"
@@ -1248,32 +1248,32 @@
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The study employs a standard qualitative multi-stakeholder approach to identify barriers and facilitators in a specific patient population, which is a common methodology in implementation science and does not introduce novel concepts or technologies."
+    "reason": "The study provides localized epidemiological insight but lacks scientific or technological novelty, as the identified barriers and facilitators are well-established in global smoking cessation literature. It is a descriptive qualitative analysis rather than a groundbreaking methodological or therapeutic innovation."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "The study provides descriptive insights into barriers and facilitators for smoking cessation among hospitalized patients, but it does not identify a specific product, service, or technology that can be directly commercialized. Its findings are more useful for informing public health policy rather than yielding a clear, protectable commercial opportunity."
+    "score": 2,
+    "reason": "This is a qualitative academic study focused on behavioral insights and health policy rather than the development of a proprietary product, device, or therapeutic intervention. While the findings may inform public health programs, they do not represent a direct commercializable technology or licensable asset."
    },
    "market_size": {
-    "score": 3,
-    "reason": "The study focuses on a niche, hospital-based population in Colombia, limiting the addressable market to a relatively small segment of patients with high cardiovascular risk, resulting in a modest market size."
+    "score": 4,
+    "reason": "While the global burden of cardiovascular disease and tobacco use is massive, the study focuses on qualitative qualitative qualitative qualitative process improvements within a single hospital context in Colombia, rather than a scalable product or platform. The research identifies operational barriers but does not define a specific, high-value commercial product or a quantifiable addressable market."
    },
    "trl": {
     "score": 2,
-    "reason": "This is a qualitative research study focused on behavioral barriers in a specific clinical context, which provides foundational insights rather than a scalable or protectable technological solution. As it does not involve the development or validation of a new tool, process, or platform, it remains at the level of basic clinical observational research."
+    "reason": "This is a qualitative social science study focused on identifying behavioral and systemic barriers, rather than the development of a technological product or intervention. It provides foundational insights for program design but does not represent a technology at a functional development stage."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "This is a qualitative research study focused on behavioral and social analysis, which inherently lacks patentable technical innovations or proprietary intellectual property."
+    "reason": "This is a qualitative observational study on healthcare delivery and behavioral barriers, which does not involve any novel technologies, molecular entities, or proprietary methodologies capable of being patented or defended as intellectual property."
    }
   },
   "pi": "Yael Bar-Zeev",
   "pi_full_name": "Yael Bar-Zeev",
   "pi_email": "",
   "pi_affiliation": "Braun School of Public Health and Community Medicine, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 12,
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "This is a qualitative social science study focused on behavioral barriers to smoking cessation, which does not identify a molecular target, link to a pharmacological disease model, or describe a screening assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1566,9 +1566,9 @@
   "date": "2026-11-21",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43125047/",
   "source": "PubMed",
-  "score": 19,
-  "summary": "Researchers at Hebrew University of Jerusalem have shown that the curvature of ligand molecules can precisely dictate the size of self‑assembled twisted metallacycles, enabling the design of nanostructures with predictable geometries. This discovery opens a route to tailor‑made supramolecular architectures for applications ranging from catalysis to targeted delivery.",
-  "opportunity": "The ability to engineer metallacycle size via ligand curvature could be leveraged to create customizable nanocatalysts or drug delivery vehicles, offering a new platform for high‑throughput screening and precision therapeutics.",
+  "score": 18,
+  "summary": "Researchers have developed a method to precisely control the size and shape of metal-organic rings by subtly adjusting the curvature of the organic ligands. This allow for the predictable creation of either four-sided or six-sided molecular structures based on a small change in the ligand's twist angle.",
+  "opportunity": "The ability to program precise molecular geometries enables the creation of customized nanopores or molecular cages for targeted drug delivery and advanced catalytic materials.",
   "fields": [
    "Materials",
    "Drug Discovery",
@@ -1577,33 +1577,33 @@
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 6,
-    "reason": "The concept of ligand curvature influencing the size of self‑assembled twisted metallacycles is a novel mechanistic insight within supramolecular chemistry, but it builds on established principles of metal‑ligand coordination and self‑assembly, making it moderately innovative rather than a breakthrough."
+    "score": 7,
+    "reason": "The introduction of a 'tether-to-twist' approach to tune curvature with high precision (6° difference) represents a significant methodological innovation over discrete angle changes. While scientifically groundbreaking for supramolecular chemistry, its immediate industrial or platform-enabling application is less evident than its fundamental chemical novelty."
    },
    "commercial_potential": {
     "score": 3,
-    "reason": "The research describes fundamental supramolecular chemistry regarding structural geometry, which lacks a clear pathway to a specific product, service, or industrial application. While potentially useful for advanced materials science, the abstract provides no evidence of direct commercial utility or platform scalability."
+    "reason": "The work is a fundamental study in supramolecular chemistry focusing on structural control and thermodynamic equilibrium, lacking a defined application or clear pathway to a commercial product or industrial scale-up."
    },
    "market_size": {
-    "score": 3,
-    "reason": "The research focuses on a highly specialized area of supramolecular chemistry with limited immediate industrial or clinical applications, suggesting a modest and niche market size."
+    "score": 2,
+    "reason": "The paper describes a fundamental discovery in coordination chemistry and supramolecular assembly with no clear path to a commercial product or a scalable industrial application. The focus is on basic ligand curvature and thermodynamic equilibria rather than solving a high-value market problem."
    },
    "trl": {
-    "score": 4,
-    "reason": "The study demonstrates a fundamental synthetic chemistry concept in a controlled laboratory setting, but it has not progressed beyond proof-of-concept or early development stages toward a commercial product or application."
+    "score": 2,
+    "reason": "This is fundamental coordination chemistry research focused on structural control and thermodynamic analysis in a lab setting, with no demonstrated application or path toward a commercial product."
    },
    "ip_strength": {
-    "score": 3,
-    "reason": "The paper describes fundamental supramolecular chemistry principles that are likely difficult to protect via patents due to the broad, natural-law-like nature of self-assembly. Without a specific therapeutic or industrial application, the innovation lacks the narrow, utility-driven claims required for strong IP defensibility."
+    "score": 4,
+    "reason": "The work describes a fundamental discovery in supramolecular chemistry with a focus on thermodynamic control rather than a specific application, making it difficult to claim broad industrial utility. While the 'tether-to-twist' approach is novel, it likely represents a narrow chemical modification that may be easily bypassed by alternative ligand geometries."
    }
   },
   "pi": "Ori Gidron",
   "pi_full_name": "Ori Gidron",
   "pi_email": "",
   "pi_affiliation": "Institute of Chemistry and Center for Nanoscience and Nanotechnology, The Hebrew University, Jerusalem9190401, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-31b-it",
+  "prev_score": 19,
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper focuses on the fundamental chemistry of self-assembled metallacycles rather than a specific biological target or disease application. While it describes a physical method for structural control, it lacks any clinical disease link or high-throughput biological screening context.",
   "hts_eval_model": "gemini-3.1-flash-lite"
