@@ -48,7 +48,7 @@
   "pi_email": "paltiel@mail.huji.ac.il",
   "pi_affiliation": "Department of Applied Physics, Hebrew University of Jerusalem, Jerusalem, Israel.",
   "eval_model": "gemma-4-31b-it",
-  "prev_score": 19,
+  "prev_score": "19",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The title and available information do not identify a specific new molecule or target, nor link it to a particular disease, and no assay or method is described to test the molecule/target's effect.",
@@ -127,44 +127,43 @@
   "date": "2026 Dec 5",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43142542/",
   "source": "PubMed",
-  "score": 15,
-  "summary": "The study investigates why patients postpone cataract surgery in a public pre‑cataract clinic, identifying factors such as fear, lack of information, and logistical barriers. It highlights gaps in patient education and health system coordination that affect timely eye care.",
-  "opportunity": "Develop a digital decision‑support platform that educates patients, streamlines referrals, and reduces deferral rates, creating a new service line for ophthalmic care providers.",
+  "score": 24,
+  "summary": "This study analyzes why patients in a public clinic are delayed from receiving cataract surgery, finding that premium lens considerations and immature cataracts are the primary drivers. It highlights a significant portion of the patient population being deferred due to specific clinical and financial factors.",
+  "opportunity": "Opportunity exists for developing more affordable premium intraocular lenses or improved dry eye disease treatments to reduce surgical deferral rates.",
   "fields": [
-   "Clinical",
-   "Diagnostics",
-   "Medical Device"
+   "Medical Device",
+   "Clinical"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "The study addresses a routine clinical issue—identifying factors that lead patients to postpone cataract surgery—using standard observational methods, offering limited new insights beyond existing literature on patient behavior and health system barriers."
+    "score": 2,
+    "reason": "The study is a descriptive, retrospective cohort analysis of routine clinical data without any novel methodology, therapeutic intervention, or groundbreaking theoretical contribution. It provides local observational data rather than advancing the scientific state-of-the-art in ophthalmology."
    },
    "commercial_potential": {
     "score": 2,
-    "reason": "This is a clinical observational study focusing on patient behavior and healthcare delivery rather than the development of a novel therapeutic, device, or diagnostic technology. It provides epidemiological insight but does not describe a product or licensable asset."
+    "reason": "This is a descriptive retrospective study focused on clinical workflow and patient demographics rather than a novel technology, drug, or device. It offers operational insights for clinic management but lacks a protectable or scalable product output."
    },
    "market_size": {
-    "score": 6,
-    "reason": "The study addresses cataract surgery deferral, a common issue in ophthalmology, but the target market—patients in public pre‑cataract clinics—is a subset of the overall cataract surgery market, suggesting a moderate but not enormous addressable demand."
+    "score": 9,
+    "reason": "Cataracts are one of the most common surgical indications globally, representing a massive, high-volume addressable market with consistent demand across all aging populations."
    },
    "trl": {
-    "score": 2,
-    "reason": "The study is a clinical observational analysis of patient factors influencing surgery deferral, which is basic research with no immediate technology or product development; it is far from commercialization."
+    "score": 10,
+    "reason": "This is a retrospective observational study of established clinical practice in a real-world hospital setting; there is no 'technology' to develop as the processes and surgeries are already in active commercial use."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "The study focuses on clinical observations of patient behavior and does not present a novel device, method, or technology that would be patentable or defensible; thus its IP strength is minimal."
+    "score": 1,
+    "reason": "This is a retrospective observational study describing clinical trends and patient demographics; it contains no novel technology, method, or composition that is patentable or defensible."
    }
   },
   "pi": "Malachy Nemet",
   "pi_full_name": "Malachy Nemet",
   "pi_email": "Nemet.malachy@gmail.com.",
   "pi_affiliation": "Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel. Nemet.malachy@gmail.com.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-31b-it",
+  "prev_score": "15",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to cataract disease, and it does not describe any assay or method for testing a target's effect. It is purely descriptive of reasons for surgery deferral.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -184,44 +183,45 @@
   "date": "2026 Dec 5",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43140687/",
   "source": "PubMed",
-  "score": 19,
-  "summary": "The study investigates the incidence, risk factors, and mortality impact of delirium in patients who are cognitively intact after hip surgery. It highlights that postoperative delirium remains a significant complication, affecting patient outcomes and healthcare costs.",
-  "opportunity": "Develop an AI-powered perioperative monitoring platform that predicts and mitigates delirium risk in orthopedic patients, improving outcomes and reducing readmissions.",
+  "score": 15,
+  "summary": "This study identifies specific risk factors for postoperative delirium in older patients who previously had no cognitive impairment. It demonstrates that this form of delirium significantly increases the risk of death within one year following hip surgery.",
+  "opportunity": "Development of predictive AI screening tools or specialized diagnostic biomarkers to identify high-risk patients for targeted perioperative preventative care.",
   "fields": [
    "Clinical",
-   "Diagnostics",
-   "Software/AI"
+   "Software/AI",
+   "Neuroscience",
+   "Diagnostics"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The study addresses a known complication (delirium) in a specific patient group (cognitively intact hip surgery patients) and identifies risk factors and mortality impact, which is an incremental clinical observation rather than a novel scientific breakthrough."
+    "reason": "The study is a retrospective clinical cohort analysis that aims to refine existing epidemiological understanding rather than introducing a new biological mechanism, technology, or therapeutic platform. While it provides incremental clinical value by isolating a specific sub-population, it lacks the groundbreaking innovation required for a high novelty score in deep-tech or life-science investment."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "The study identifies risk factors and mortality impact but offers limited direct translational or licensable technology; commercial opportunities are modest and primarily supportive clinical insights."
+    "score": 2,
+    "reason": "The paper is a retrospective clinical cohort study focused on observational epidemiology rather than the development of a novel therapeutic, diagnostic device, or digital health intervention. While the findings may inform clinical guidelines, they do not describe a protectable technology or a direct commercial product."
    },
    "market_size": {
-    "score": 8,
-    "reason": "The study targets a large, well-defined patient population—individuals undergoing hip surgery—where delirium is a common complication, indicating a sizable and valuable market for diagnostic, preventive, or therapeutic solutions."
+    "score": 7,
+    "reason": "The research targets a massive and growing geriatric demographic with high surgical volumes, representing a significant clinical unmet need. However, the focus on a specific complication (POD) in a sub-population limits the immediate total addressable market compared to broader cognitive or neurodegenerative platforms."
    },
    "trl": {
-    "score": 3,
-    "reason": "The study is a clinical observational analysis of delirium risk factors, which is early-stage research aimed at understanding disease mechanisms rather than developing a technology or product. It is far from commercialization, so its technology readiness level is low."
+    "score": 2,
+    "reason": "This is a retrospective observational cohort study focused on clinical epidemiological data analysis rather than the development of a new technology, diagnostic tool, or therapeutic intervention. It provides foundational clinical insight but does not advance a technical product toward commercialization."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "The study is observational and descriptive, providing risk factor analysis rather than novel therapeutic or technological innovation, offering limited patentable or defensible IP potential."
+    "score": 1,
+    "reason": "This is a retrospective observational clinical study focused on identifying statistical risk factors, which constitutes clinical knowledge rather than a patentable technology, molecule, or proprietary platform. There is no underlying invention or technical innovation presented that offers intellectual property defensibility."
    }
   },
   "pi": "Omer Or",
   "pi_full_name": "Omer Or",
   "pi_email": "",
   "pi_affiliation": "Department of Orthopedics, Hadassah Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "19",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The paper discusses delirium risk factors and mortality but does not identify a specific new molecule or target, nor link it to a disease in a mechanistic way, and it provides no assay or method for testing a target's effect.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -247,45 +247,44 @@
   "date": "2026 Dec 4",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43138923/",
   "source": "PubMed",
-  "score": 24,
-  "summary": "Researchers at Hebrew University of Jerusalem identified recurrent kinase gene fusions in non‑small cell lung cancer by analyzing large‑scale circulating tumor DNA (ctDNA) samples. The study demonstrates that liquid biopsy can uncover actionable genomic alterations that may guide targeted therapy decisions.",
-  "opportunity": "The findings support the development of a ctDNA‑based companion diagnostic platform to detect kinase fusions and enable precision treatment of lung cancer patients.",
+  "score": 25,
+  "summary": "This study identifies that a significant portion of lung cancer patients harbor 'reciprocal' gene fusions that are often overlooked by standard diagnostic tests. These non-canonical genetic structures are linked to specific resistance mutations and complex co-alterations, potentially impacting how patients respond to targeted therapies.",
+  "opportunity": "There is a commercial opportunity to develop next-generation liquid biopsy diagnostic assays that specifically detect reciprocal kinase fusions to improve precision medicine and predict drug resistance.",
   "fields": [
    "Diagnostics",
-   "Drug Discovery",
    "Genomics",
    "Clinical"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 4,
-    "reason": "The paper appears to be an observational genomic study characterizing known driver mechanisms (kinase fusions) in a specific cancer type rather than introducing a novel biological mechanism or a new technological platform. While providing large-scale clinical data, it functions more as an incremental expansion of the existing landscape of NSCLC molecular profiling."
+    "score": 6,
+    "reason": "The study provides valuable clinical insights into a neglected genomic architecture (reciprocal fusions) and its correlation with co-mutations, but it is more an observational characterization of existing sequencing data than a groundbreaking new technology or biological discovery."
    },
    "commercial_potential": {
     "score": 6,
-    "reason": "The study identifies novel kinase fusions detectable in circulating tumor DNA, suggesting a diagnostic or companion‑diagnostic application, but the work is still at the discovery stage with no immediate product or therapy in development, yielding moderate commercial potential."
+    "reason": "The study identifies a clinically significant gap in current diagnostic profiling, suggesting a need for updated sequencing assays to capture reciprocal fusions. However, the work is primarily observational/descriptive and lacks a proprietary platform or a direct therapeutic intervention, limiting its immediate commercial standalone value."
    },
    "market_size": {
-    "score": 9,
-    "reason": "The study targets non‑small cell lung cancer, a disease with a large global patient population and growing demand for liquid biopsy solutions, indicating a substantial and valuable addressable market."
+    "score": 6,
+    "reason": "The research identifies a significant subset of patients (25-39% of specific driver-positive NSCLC) who may be mischaracterized by current diagnostic standards, representing a niche but valuable diagnostic refinement. However, the market is constrained to specific subsets of non-small cell lung cancer rather than the broad oncology market."
    },
    "trl": {
-    "score": 3,
-    "reason": "The paper describes foundational discovery and characterization of genetic biomarkers via ctDNA profiling, which represents early-stage academic research rather than a validated clinical diagnostic or therapeutic product."
+    "score": 4,
+    "reason": "The study is a retrospective observational analysis of existing sequencing data (Guardant360) to identify clinical patterns rather than the development of a new diagnostic tool or therapy. It provides high-level biological insights that could inform future clinical guidelines or assay refinements, but it remains at the research/discovery stage."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "The paper appears to be a clinical/observational study characterizing genetic associations rather than a disclosure of a novel therapeutic, diagnostic tool, or platform technology. Such descriptive genomic findings are generally considered natural phenomena and are notoriously difficult to patent or defend as proprietary IP."
+    "score": 3,
+    "reason": "This is an observational clinical study using existing commercial Guardant360 sequencing data to identify correlations, rather than a disclosure of a novel diagnostic method, composition of matter, or proprietary algorithm. While the findings suggest new clinical biomarkers, the work itself lacks the novelty in methodology or technical invention required for strong IP defensibility."
    }
   },
   "pi": "Nir Peled",
   "pi_full_name": "Nir Peled",
   "pi_email": "nirp@szmc.org.il.",
   "pi_affiliation": "The Helmsley Cancer Center, The Hebrew University of Jerusalem, Shaare Zedek Medical Center, Shmu'el Bait St 12, Jerusalem, 9103102, Israel. Electronic address: nirp@szmc.org.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "24",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 3,
   "hts_reason": "The paper discusses a class of targets (kinase gene fusions) and a disease (NSCLC), but lacks a specific named molecule and does not describe a functional assay suitable for HTS.",
   "hts_eval_model": "gemma-4-26b-a4b-it"
@@ -668,45 +667,44 @@
   "date": "2026 Dec 3",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43138045/",
   "source": "PubMed",
-  "score": 16,
-  "summary": "The study shows that mutant huntingtin protein alters global DNA methylation patterns in human iPSC-derived cerebral organoids, suggesting epigenetic dysregulation in Huntington's disease. These findings highlight potential biomarkers and therapeutic targets linked to chromatin remodeling in neurodegeneration.",
-  "opportunity": "Develop epigenetic diagnostic tests or small‑molecule drugs that correct huntingtin‑induced methylation changes to treat or monitor Huntington's disease.",
+  "score": 26,
+  "summary": "Researchers discovered that mutant Huntingtin protein causes widespread DNA methylation defects during early brain development in human organoids. This process involves a direct interaction between the mutant protein and the DNA methyltransferase DNMT3B, revealing both gain-of-function and loss-of-function mechanisms.",
+  "opportunity": "The identification of the DNMT3B-mutant HTT interaction provides a novel, druggable target for epigenetic therapies aimed at preventing early neurodevelopmental decline in Huntington's disease.",
   "fields": [
+   "Drug Discovery",
    "Neuroscience",
-   "Genomics",
-   "Diagnostics",
-   "Drug Discovery"
+   "Genomics"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 4,
-    "reason": "The study applies existing technologies (iPSC-derived organoids and DNA methylation profiling) to a well-studied disease (Huntington's), providing incremental mechanistic insight rather than a groundbreaking platform or novel discovery."
+    "score": 7,
+    "reason": "The study provides significant novelty by identifying a specific gain-of-function mechanism where mutant HTT directly interacts with DNMT3B to drive global hypomethylation. This moves beyond the well-established understanding of HD protein aggregation to propose a novel, mechanistically actionable epigenetic driver of early neurodevelopmental pathology."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "The study provides mechanistic insight into Huntington's disease pathology but offers limited immediate translational or licensing opportunities; it is primarily basic research with no clear product or service pathway."
+    "score": 4,
+    "reason": "The paper provides valuable mechanistic insights into a new disease pathway (mHTT-DNMT3B interaction), but it does not propose a specific therapeutic lead, diagnostic tool, or platform, leaving a significant gap between the discovery and a commercial product."
    },
    "market_size": {
-    "score": 3,
-    "reason": "The study addresses a specific mechanistic insight in neurodegeneration models, targeting a niche research area with limited immediate commercial demand; thus the addressable market is modest."
+    "score": 7,
+    "reason": "Huntington's disease represents a significant unmet medical need with a high-value target patient population, though it is rarer than Alzheimer's or Parkinson's. The identification of a core epigenetic pathway provides a foundation for high-value therapeutic development."
    },
    "trl": {
-    "score": 3,
-    "reason": "The study is basic laboratory research using iPSC-derived organoids to investigate epigenetic changes in Huntington's disease; it is at an early experimental stage with no demonstrated path toward clinical or commercial application."
+    "score": 2,
+    "reason": "This is fundamental basic research focused on mechanistic discovery using in vitro organoid models; it identifies a biological pathway but does not propose or test a specific therapeutic candidate or diagnostic tool."
    },
    "ip_strength": {
-    "score": 3,
-    "reason": "The study reports a novel biological observation about mutant Huntingtin's effect on DNA methylation in organoids, which is primarily basic research; it does not describe a specific therapeutic method, device, or compound that would be readily patentable, resulting in modest IP defensibility."
+    "score": 6,
+    "reason": "The discovery of a direct physical association between mutant HTT and DNMT3B identifies a novel mechanistic target for therapeutic intervention. However, the findings are primarily descriptive of a disease pathway rather than describing a proprietary composition of matter or a novel engineered modality, limiting immediate patentability."
    }
   },
   "pi": "Eran Meshorer",
   "pi_full_name": "Eran Meshorer",
   "pi_email": "eran.meshorer@mail.huji.ac.il.",
   "pi_affiliation": "Department of Genetics, The Alexander Silberman Institute of Life Sciences, Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel; The Edmond and Lily Center for Brain Sciences (ELSC), Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel. Electronic address: eran.meshorer@mail.huji.ac.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "16",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 9,
   "hts_reason": "The paper identifies mutant Huntingtin as a specific target linked to Huntington's disease and describes measuring global DNA methylation in iPSC-derived cerebral organoids, providing a clear assay for testing the target's effect.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -724,44 +722,44 @@
   "date": "2026-12-03",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43131856/",
   "source": "PubMed",
-  "score": 12,
-  "summary": "The study examines how maternal insulin levels and lipid profiles change during canine pregnancy and how these metabolic shifts correlate with the health of newborn puppies. It provides a longitudinal look at metabolic markers as predictors of neonatal wellness in a veterinary context.",
-  "opportunity": "Development of metabolic monitoring companion diagnostics or nutritional management platforms for high-value veterinary breeding and pet health.",
+  "score": 11,
+  "summary": "Researchers tracked insulin levels and lipid profiles in pregnant dogs to understand how metabolic changes affect litter size and birth weight. The study found that maternal insulin resistance during pregnancy is linked to higher neonatal weight and shorter gestation periods.",
+  "opportunity": "The findings could drive the development of metabolic monitoring kits or predictive diagnostic tools for managing pregnancy health in high-value canine breeding populations.",
   "fields": [
    "Diagnostics",
    "Clinical",
-   "Other"
+   "AgriTech"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The study extends existing knowledge on metabolic changes during canine pregnancy, but does not introduce fundamentally new concepts or technologies; it is an incremental observational analysis rather than a groundbreaking innovation."
+    "reason": "The study provides descriptive longitudinal data on known metabolic processes (insulin resistance and lipid changes during pregnancy) in a canine model without introducing a new mechanism, therapeutic target, or innovative methodology."
    },
    "commercial_potential": {
     "score": 3,
-    "reason": "The study is basic veterinary physiology with limited direct translation to a marketable product or licensable technology; commercial potential is modest."
+    "reason": "The study provides foundational physiological data on canine pregnancy but lacks a novel therapeutic target, diagnostic tool, or scalable technology that could be easily translated into a commercial product."
    },
    "market_size": {
     "score": 2,
-    "reason": "The study focuses on a highly specific veterinary research area (canine pregnancy physiology) with limited commercial applicability, indicating a very small addressable market."
+    "reason": "The study focuses on fundamental physiological observations in a small cohort of breeding dogs, which lacks a direct pathway to a large-scale commercial product or diagnostic market. While potentially useful for veterinary nutrition, the addressable demand is limited to specialized canine reproductive management rather than a broad therapeutic or platform market."
    },
    "trl": {
-    "score": 3,
-    "reason": "The study is basic physiological research in veterinary science with no immediate translational product or technology, placing it at a low technology readiness level."
+    "score": 2,
+    "reason": "This is basic physiological research characterizing biological correlations in a canine model, providing fundamental mechanistic insights rather than a developed diagnostic tool or therapeutic intervention. It represents early-stage fundamental science with no immediate technological application or commercial product described."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "This study is an observational analysis of physiological biomarkers in canine pregnancy and lacks any novel proprietary technology, composition of matter, or unique process that could be patented or defended as intellectual property."
+    "reason": "This is a basic physiological observational study describing natural biological trends in dogs; it lacks any novel therapeutic target, diagnostic tool, or proprietary technology that could be patented or defended."
    }
   },
   "pi": "Smadar Tal",
   "pi_full_name": "Smadar Tal",
   "pi_email": "smadartal@telhai.ac.il.",
   "pi_affiliation": "Koret School of Veterinary Medicine, The Hebrew University of Jerusalem, P.O. Box 12, Rehovot, 761001, Israel; Tel-Hai University of Kiryat Shmona in the Galilee, Upper Galilee, 12210, Israel. Electronic address: smadartal@telhai.ac.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "12",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it merely reports associations between maternal insulin sensitivity/lipid levels and neonatal outcomes, with no assay or method described for testing a target.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -834,43 +832,43 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43140124/",
   "source": "PubMed",
   "score": 19,
-  "summary": "The study shows that lysyl‑tRNA synthetase (KRS) regulates autophagy through lysine modification and phosphorylation, linking protein synthesis machinery to cellular degradation pathways. This mechanistic insight suggests KRS as a potential regulator of disease‑related autophagy processes.",
-  "opportunity": "Targeting KRS activity or its post‑translational modifications could yield novel therapeutics for neurodegenerative, metabolic, or cancer disorders where autophagy is dysregulated.",
+  "summary": "Researchers discovered that a specific modification of the protein KARS allows it to act as a nutrient sensor that regulates autophagy, the process cells use to clean out damaged components. The study shows that KARS responds to lysine levels and phosphorylation to control the activity of key transcription factors involved in cellular waste management.",
+  "opportunity": "Development of small-molecule modulators of p-KARS to treat diseases characterized by autophagy dysfunction, such as cancer or neurodegeneration.",
   "fields": [
    "Drug Discovery",
-   "Clinical",
-   "Proteomics"
+   "Proteomics",
+   "Genomics"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 7,
-    "reason": "The study uncovers a previously unreported regulatory role for lysyl‑tRNA synthetase in autophagy, linking amino‑acyl tRNA synthesis to lysine modification and phosphorylation signaling, which represents a novel mechanistic insight but is not yet a fully platform‑enabling breakthrough."
+    "score": 6,
+    "reason": "The research extends the known non-canonical functions of KARS into autophagy regulation and nutrient sensing, but it builds incrementally on the authors' own previous work regarding p-KARS and MITF."
    },
    "commercial_potential": {
     "score": 3,
-    "reason": "The study appears to be basic mechanistic research on a metabolic enzyme's role in autophagy, with no clear immediate product or licensing pathway outlined, indicating modest commercial potential."
+    "reason": "The paper describes a fundamental biological mechanism regarding nutrient sensing and autophagy regulation, but lacks a defined therapeutic target, lead compound, or a clear path toward a diagnostic or druggable product."
    },
    "market_size": {
-    "score": 2,
-    "reason": "The study focuses on a fundamental cellular mechanism with no immediate indication of a defined therapeutic or industrial target, suggesting a very limited and uncertain market size."
+    "score": 3,
+    "reason": "The paper describes basic mechanistic research on protein phosphorylation and autophagy regulation, which provides foundational biological insight but does not identify a specific therapeutic target, disease indication, or a scalable commercial application."
    },
    "trl": {
-    "score": 4,
-    "reason": "The study appears to be basic mechanistic research in cell biology, likely conducted in vitro or in animal models, and does not yet demonstrate a clear path toward a commercial product or clinical application."
+    "score": 2,
+    "reason": "The research is in the fundamental discovery phase, utilizing cell lines and phosphomimetic variants to map basic molecular mechanisms without any in vivo validation or therapeutic lead optimization."
    },
    "ip_strength": {
-    "score": 3,
-    "reason": "The study appears to describe a basic biological mechanism involving lysyl-tRNA synthetase and autophagy, which is unlikely to be highly patentable or defensible without a clear therapeutic or industrial application. The novelty is modest and does not suggest a platform or near-market product, leading to a low IP strength score."
+    "score": 5,
+    "reason": "The paper identifies a novel moonlighting mechanism for KARS, which could serve as a targetable regulatory node, but the mechanism is primarily mechanistic/biological rather than describing a novel chemical entity or platform technology. Defensibility is limited by the inherent difficulty in patenting a natural protein-protein interaction or phosphorylation event without a specific small-molecule modulator or diagnostic tool."
    }
   },
   "pi": "Hovav Nechushtan",
   "pi_full_name": "Hovav Nechushtan",
   "pi_email": "hovavnech@hadassah.org.il.",
   "pi_affiliation": "Department of Oncology, Hadassah Hebrew University Medical Center, Jerusalem, Israel. hovavnech@hadassah.org.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-31b-it",
+  "prev_score": "19",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper identifies Lysyl‑tRNA synthetase as a specific target, but it does not link this target to a particular disease or condition, nor does it describe a concrete assay or method for testing its effect.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -891,9 +889,9 @@
   "date": "2026-12-03",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43130007/",
   "source": "PubMed",
-  "score": 16,
-  "summary": "This study conducts a comprehensive multimodal assessment of hearing loss in military personnel following exposure to high-intensity combat noise. By analyzing various diagnostic metrics, the research aims to characterize the complex damage profiles associated with blast and acoustic trauma.",
-  "opportunity": "The findings can inform the development of novel predictive diagnostic software or wearable monitoring devices that identify early-stage inner ear injury in high-risk environments.",
+  "score": 13,
+  "summary": "This study demonstrates that standard hearing tests often fail to detect damage from combat-related acoustic trauma, whereas extended high-frequency testing and otoacoustic emissions reveal much higher rates of injury. The findings suggest that a multimodal diagnostic approach is necessary to accurately identify subclinical hearing loss in trauma patients.",
+  "opportunity": "Development of integrated, multimodal rapid-screening devices for military and industrial settings that combine high-frequency audiometry and DPOAE to detect early-stage auditory nerve or hair cell damage.",
   "fields": [
    "Medical Device",
    "Diagnostics",
@@ -903,32 +901,32 @@
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The study appears to be a conventional multimodal audiologic assessment of combat noise exposure, building on established methods without introducing fundamentally new techniques or concepts."
+    "reason": "The study is a clinical validation of established diagnostic modalities (SPTA, EHF, and DPOAE) rather than the development of a new technology or methodology. While it provides valuable clinical utility for combat injury assessment, it does not introduce a novel scientific principle or groundbreaking technological innovation."
    },
    "commercial_potential": {
-    "score": 5,
-    "reason": "The study appears to be a clinical evaluation of hearing outcomes after combat noise exposure, which may inform diagnostic or therapeutic approaches but does not directly present a new product, service, or licensable technology. Its commercial potential is moderate, mainly as supporting data for existing hearing care solutions."
+    "score": 2,
+    "reason": "This is a clinical observational study focused on diagnostic comparative accuracy rather than the development of a novel medical device, therapeutic, or proprietary diagnostic tool. While it informs clinical practice, it lacks a tangible, protectable technological asset or a clear path to a commercialized product."
    },
    "market_size": {
-    "score": 3,
-    "reason": "The study focuses on a very narrow niche of combat-related noise-induced hearing loss, which represents a limited patient population compared to the broader, multibillion-dollar global market for age-related hearing loss. While clinically relevant for military health systems, the specific scope lacks the high-volume commercial scalability required for a top-tier market size rating."
+    "score": 4,
+    "reason": "The market is limited to a highly specific niche of combat-related acoustic trauma patients, which lacks the broad commercial scalability of general occupational or age-related hearing loss markets. While clinically significant for veteran care, the addressable demand is constrained by the specific etiology and patient population described."
    },
    "trl": {
     "score": 3,
-    "reason": "This study is an observational clinical evaluation focused on characterizing hearing outcomes in a specific population rather than developing a new technology, therapeutic, or diagnostic platform. It lacks the developmental trajectory associated with moving a technical solution toward commercialization or real-world clinical application."
+    "reason": "This is a retrospective clinical observational study designed to validate existing diagnostic modalities (SPTA, EHF, DPOAE) rather than developing a new technology or device. It contributes to clinical understanding and diagnostic protocols but does not represent a new technological advancement moving toward commercialization."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "The study is a clinical evaluation of hearing outcomes, which provides descriptive data rather than a novel technology or method that can be patented; thus the IP defensibility is minimal."
+    "score": 1,
+    "reason": "The paper describes a retrospective observational clinical study using existing, standard diagnostic modalities (SPTA, EHF, and DPOAE) rather than a novel technology or proprietary device. There is no evidence of a new invention, algorithm, or method that would be eligible for patent protection."
    }
   },
   "pi": "Sagit Stern Shavit",
   "pi_full_name": "Sagit Stern Shavit",
   "pi_email": "",
   "pi_affiliation": "Department of Otolaryngology, Head & Neck Surgery, Hadassah Medical Organization, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "16",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The paper focuses on audiologic outcomes after noise exposure and does not identify a specific new molecule or target, nor link it to a disease, and it does not describe a testable assay for a particular target.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -1216,7 +1214,7 @@
   "pi_email": "",
   "pi_affiliation": "Department of Ophthalmology, Kaplan Medical Center, Rehovot, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 14,
+  "prev_score": "14",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it merely describes clinical entities and complications associated with facial nerve palsy, with no assay or method presented.",
@@ -1272,7 +1270,7 @@
   "pi_email": "",
   "pi_affiliation": "Braun School of Public Health and Community Medicine, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 12,
+  "prev_score": "12",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "This is a qualitative social science study focused on behavioral barriers to smoking cessation, which does not identify a molecular target, link to a pharmacological disease model, or describe a screening assay.",
@@ -1345,44 +1343,44 @@
   "date": "2026-11-30",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43113264/",
   "source": "PubMed",
-  "score": 17,
-  "summary": "This research utilizes FIT-PNA (Fluorescent Intercalating-Peptide Nucleic Acid) probes to develop a highly sensitive optical sensor capable of detecting mercury ions. The technology leverages the unique binding affinity of PNA structures to achieve precise, low-level identification of heavy metal contaminants in complex samples.",
-  "opportunity": "The sensor could be commercialized as a portable, cost-effective point-of-use diagnostic device for environmental water quality monitoring and industrial food safety testing.",
+  "score": 22,
+  "summary": "Researchers developed a highly sensitive fluorescent sensor using modified peptide nucleic acids to detect mercury pollution. The technology allows for the precise identification of toxic mercury levels in aquatic environments.",
+  "opportunity": "Development of portable, real-time environmental monitoring kits for industrial wastewater management and regulatory compliance.",
   "fields": [
    "Diagnostics",
-   "AgriTech",
-   "Materials"
+   "Materials",
+   "Other"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The use of PNA (peptide nucleic acid) and FIT (fluorogenic probe) chemistry for heavy metal detection is an established analytical strategy with extensive prior literature. This research represents an incremental application of known sensing motifs rather than a foundational or disruptive technological advancement."
+    "reason": "The use of PNA-based sensors for heavy metal detection, specifically mercury, is a well-established technique in analytical chemistry. The 'forced-intercalation' approach represents an incremental optimization rather than a groundbreaking scientific leap or platform-enabling innovation."
    },
    "commercial_potential": {
-    "score": 4,
-    "reason": "While mercury detection has industrial and environmental applications, the market for chemical sensors is highly saturated and commoditized, making it difficult to achieve significant commercial differentiation without a clear platform advantage or cost disruption. The reliance on PNA (peptide nucleic acid) adds synthetic cost and complexity, which may hinder adoption compared to existing electrochemical or optical sensor alternatives."
+    "score": 6,
+    "reason": "While the technology addresses a critical environmental need with high sensitivity, the commercial path is limited to a niche sensing market with significant competition from existing electrochemical and spectroscopic methods."
    },
    "market_size": {
-    "score": 3,
-    "reason": "While mercury detection is a critical environmental and health application, the addressable market for specialized FIT-PNA sensor platforms is fragmented and niche compared to high-throughput clinical diagnostics or industrial-scale environmental monitoring. The technology lacks a clear path to replacing established, lower-cost analytical methods like ICP-MS or standardized colorimetric kits."
+    "score": 6,
+    "reason": "Mercury detection is a globally relevant environmental and industrial necessity with steady demand, but the market is highly fragmented and dominated by established, low-cost electrochemical and spectroscopic methods."
    },
    "trl": {
     "score": 3,
-    "reason": "This is a fundamental proof-of-concept study using FIT-PNA for analytical sensing, which remains in the early laboratory research phase. It lacks the validation in complex clinical or industrial matrices, scalable manufacturing protocols, and regulatory strategy required to move toward commercial application."
+    "reason": "The work describes a laboratory-stage proof-of-concept for a fluorescent sensor, focusing on sensitivity and selectivity without evidence of prototype field-testing or a path to commercial scale-up."
    },
    "ip_strength": {
     "score": 4,
-    "reason": "While the use of FIT-PNA probes for mercury detection is scientifically sound, the field of fluorescent nucleic acid-based sensors is highly crowded with extensive prior art, making broad composition-of-matter claims difficult to secure. The innovation appears more incremental than platform-enabling, limiting its overall defensive IP moat."
+    "reason": "The work describes a specific sensor application using PNA, which is a known chemical modification; unless a novel forced-intercalation mechanism or sequence is claimed, it represents an incremental application rather than a broad, defensible platform."
    }
   },
   "pi": "Eylon Yavin",
   "pi_full_name": "Eylon Yavin",
   "pi_email": "eylony@ekmd.huji.ac.il.",
   "pi_affiliation": "The Institute for Drug Research, The School of Pharmacy, The Faculty of Medicine, The Hebrew University of Jerusalem, Hadassah Ein-Kerem, Jerusalem, 9112102, Israel. Electronic address: eylony@ekmd.huji.ac.il.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-31b-it",
+  "prev_score": "17",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 2,
   "hts_reason": "The paper focuses on an analytical sensor for detecting mercury (a heavy metal, not a biological target) rather than a therapeutic target or disease-linked molecular interaction. While it provides an assay method, it lacks a biological disease context or a drug-discovery target.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1398,9 +1396,9 @@
   "date": "2026-11-30",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43112335/",
   "source": "PubMed",
-  "score": 22,
-  "summary": "The study investigates how GLP-1 receptor agonists influence outcomes and complications in body contouring procedures, focusing on timing of drug exposure and adverse events. It provides clinical data that could inform safer perioperative management for patients using these weight‑loss medications.",
-  "opportunity": "Insights from this research could support the development of perioperative protocols or companion diagnostics to reduce complications in cosmetic and reconstructive surgery for patients on GLP‑1 therapies.",
+  "score": 19,
+  "summary": "The study investigates how the timing and dosage of GLP-1 receptor agonist use affect results and complication risks for patients undergoing body contouring procedures. It aims to establish clinical guidelines for managing weight loss medication in the context of aesthetic surgery.",
+  "opportunity": "There is a growing clinical need for specialized perioperative protocols and monitoring tools for aesthetic surgeons managing the high influx of GLP-1 users.",
   "fields": [
    "Clinical",
    "Medical Device"
@@ -1409,32 +1407,32 @@
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "This study addresses a clinical observational question regarding the safety and outcomes of existing therapies, which constitutes incremental clinical data rather than fundamental scientific or technological innovation. It lacks the IP-generating or platform-enabling characteristics required for a high novelty score in a deep-tech context."
+    "reason": "The paper appears to be a clinical observational study or retrospective analysis rather than the introduction of a new therapeutic modality or technological platform. It seeks to define clinical parameters and timing within an existing drug class rather than advancing the fundamental science of GLP-1 pharmacology."
    },
    "commercial_potential": {
-    "score": 5,
-    "reason": "The study investigates clinical outcomes of an existing drug class (GLP‑1 receptor agonists) in a specific cosmetic setting, offering limited new product or technology development; it may inform practice but does not present a clear, protectable, near‑market opportunity."
+    "score": 3,
+    "reason": "The paper appears to be a clinical observational study or retrospective analysis rather than the development of a new therapeutic or device. Its value lies in clinical guidelines and risk management for plastic surgeons rather than a patentable technology or new commercial product."
    },
    "market_size": {
-    "score": 9,
-    "reason": "The study targets the intersection of GLP‑1 receptor agonists—an expanding obesity‑treatment market—and body‑contouring procedures, both of which are sizable and growing segments, indicating a large and valuable addressable demand."
+    "score": 3,
+    "reason": "The paper focuses on clinical outcomes and complication timing for a specific patient subset rather than defining a new market or therapeutic modality. It addresses a niche clinical management issue within the existing aesthetic surgery market rather than expanding the addressable demand."
    },
    "trl": {
-    "score": 4,
-    "reason": "The study appears to be a clinical observational analysis of GLP‑1 receptor agonist exposure and body contouring outcomes, which is still at a pre‑clinical or early clinical research stage (TRL 3–4) and not yet near commercialization."
+    "score": 9,
+    "reason": "The study focuses on optimizing the application of already FDA-approved drugs (GLP-1 agonists) in a clinical surgical setting, representing near-market translational research aimed at refining existing standard-of-care protocols."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "The title suggests a clinical observational study focused on outcomes and timing rather than a novel molecule, device, or platform, offering no inherent patentable innovation or proprietary IP."
+    "reason": "The paper appears to be a clinical observational study or retrospective analysis regarding outcomes and complications, which describes clinical observations rather than a novel, patentable invention or technology."
    }
   },
   "pi": "Mor Rittblat",
   "pi_full_name": "Mor Rittblat",
   "pi_email": "",
   "pi_affiliation": "From the Department of Plastic and Reconstructive Surgery, Burn and Hand Units, Hadassah Hebrew University Medical Center, Jerusalem, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "22",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 3,
   "hts_reason": "While the paper identifies a specific target (GLP-1 receptor) and links it to a condition, it is an observational clinical study on patient outcomes rather than a drug discovery paper describing a chemical assay or high-throughput screening methodology.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1451,44 +1449,45 @@
   "date": "2026-11-27",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43125060/",
   "source": "PubMed",
-  "score": 19,
-  "summary": "The study investigates how pathogen indicators, toxic cyanobacteria, and antibiotic resistance genes behave at field scale in produce irrigated with wastewater reservoir water, revealing spatial and temporal patterns of contamination. It highlights the risks of using reclaimed water for agriculture and provides data that could inform monitoring and mitigation strategies.",
-  "opportunity": "Develop a real‑time, sensor‑based monitoring platform for wastewater‑irrigated crops that detects pathogen, cyanobacterial, and antibiotic resistance markers to ensure food safety and regulatory compliance.",
+  "score": 20,
+  "summary": "This study examines how pathogens and antibiotic resistance genes transfer from treated wastewater to crops used for irrigation in arid regions. It demonstrates that enrichment-based metagenomics can more effectively detect low-abundance, clinically significant microbial threats in food supply chains.",
+  "opportunity": "Development of high-sensitivity metagenomic surveillance platforms for real-time food safety monitoring and wastewater-to-irrigation risk assessment.",
   "fields": [
    "AgriTech",
    "FoodTech",
+   "Genomics",
    "Diagnostics"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "The research focuses on the monitoring and detection of well-characterized environmental contaminants and antibiotic resistance genes using established analytical methodologies, representing incremental surveillance rather than a novel scientific or technological breakthrough. It lacks the platform innovation or transformative methodology typically associated with high-novelty deep-tech investments."
+    "score": 4,
+    "reason": "The study follows a standard environmental monitoring methodology to assess known risks (pathogens and ARGs) in a common agricultural context. While the use of enrichment-based metagenomics is a helpful refinement for detection sensitivity, the research is an incremental ecological characterization rather than a groundbreaking scientific or technological innovation."
    },
    "commercial_potential": {
     "score": 4,
-    "reason": "The study provides valuable environmental data but does not directly describe a clear product, service, or licensable technology, limiting immediate commercial opportunities."
+    "reason": "While the study provides valuable ecological data for food safety risk assessment, it is primarily descriptive academic research rather than a novel diagnostic tool or a scalable mitigation technology. The 'enrichment-based metagenomics' approach shows potential for surveillance services, but the paper lacks a proprietary platform or a clear path to a commercial product."
    },
    "market_size": {
-    "score": 6,
-    "reason": "The study targets a niche intersection of wastewater irrigation, food safety, and antimicrobial resistance, which is relevant to large agricultural and food safety markets, but the specific focus on reservoir-irrigated produce limits immediate addressable demand to a subset of regions and practices."
+    "score": 7,
+    "reason": "The research addresses a massive global necessity for water security and food safety in arid regions, targeting a broad industrial and regulatory market. However, as a fundamental scientific study on contaminant dynamics rather than a specific product or service, the direct commercial addressable market for this specific research is secondary to the larger environmental health sector."
    },
    "trl": {
-    "score": 4,
-    "reason": "The study reports observational field data on pathogen and resistance gene dynamics in wastewater-irrigated produce, indicating early-stage research (TRL 3–4) focused on understanding environmental behavior rather than developing a deployable technology."
+    "score": 3,
+    "reason": "The study is a fundamental ecological assessment characterizing pathogen and ARG transfer in field settings rather than the development of a specific commercial technology or diagnostic tool. While it provides critical data for risk assessment, it represents basic environmental research rather than a deployable product or platform."
    },
    "ip_strength": {
     "score": 2,
-    "reason": "The paper appears to be an observational ecological or public health study on environmental contamination rather than a novel technological invention or platform. There is no evidence of a patentable method, molecule, or device, making the IP strength extremely low."
+    "reason": "The paper describes an observational ecological study and environmental monitoring methodology rather than the development of a novel, proprietary technology or tool. While the enrichment-based metagenomics approach provides insights, it is an application of existing scientific techniques rather than a patentable invention or defensible IP asset."
    }
   },
   "pi": "Kseniia Erokhina",
   "pi_full_name": "Kseniia Erokhina",
   "pi_email": "",
   "pi_affiliation": "Institute of Soil, Water and Environmental Sciences, Agricultural Research Organization-Volcani Institute, Rishon LeZion7505101, Israel.; Department of Agroecology and Plant Health, The Robert H. Smith Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, Rehovot76100, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "19",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper focuses on environmental monitoring of pathogens and antibiotic resistance genes in agricultural settings rather than identifying a specific drugable molecular target for therapeutic intervention. It lacks a specific molecule-to-disease link and an assay suitable for pharmaceutical high-throughput screening.",
   "hts_eval_model": "gemma-4-26b-a4b-it"
@@ -1509,44 +1508,45 @@
   "date": "2026 Nov 24",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43124981/",
   "source": "PubMed",
-  "score": 17,
-  "summary": "The study investigates how endogenous metabolites influence ionization efficiency in electrospray ionization mass spectrometry, comparing liquid chromatography–ESI-MS and desorption electrospray ionization imaging. It reveals that metabolite composition can alter drug ion signals, impacting quantitative accuracy in analytical workflows.",
-  "opportunity": "Developing software tools that correct or predict metabolite‑induced ion suppression could improve drug quantification and biomarker discovery in clinical and pharmaceutical settings.",
+  "score": 19,
+  "summary": "Researchers identified how natural metabolites in biological samples like urine and brain tissue interfere with the detection of drugs during mass spectrometry. They developed a method to use untargeted metabolomics to identify these interfering compounds, allowing for more accurate drug quantification.",
+  "opportunity": "This research enables the development of advanced software tools or analytical protocols to correct for matrix effects, significantly improving the accuracy of pharmacokinetic studies and clinical diagnostics.",
   "fields": [
-   "Drug Discovery",
    "Diagnostics",
-   "Imaging"
+   "Drug Discovery",
+   "Software/AI",
+   "Neuroscience"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "This research addresses a technical measurement artifact (ion suppression/enhancement) within established analytical chemistry workflows, which is an incremental optimization rather than a fundamental breakthrough in biotechnology. While valuable for diagnostic standardization, it represents a refinement of existing mass spectrometry methodology rather than a novel therapeutic or platform-enabling technology."
+    "score": 5,
+    "reason": "While the study provides valuable empirical data on matrix effects across different ionization modes, the phenomenon of signal suppression/enhancement is well-documented in mass spectrometry. The novelty lies primarily in the specific application of anti-correlation analysis to identify suppressors, which is an incremental improvement on existing analytical workflows rather than a groundbreaking discovery."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "This paper addresses a fundamental technical artifact in analytical chemistry instrumentation rather than a standalone product or clinical solution. Its commercial value is limited to niche methodological improvements for mass spectrometry service providers or hardware manufacturers, lacking a clear path to a scalable, high-margin commercial application."
+    "score": 4,
+    "reason": "The work describes a fundamental methodological improvement for data quality in mass spectrometry, but it lacks a clear path to a standalone product or platform beyond being a specialized analytical protocol. While it has value for pharmaceutical R&D, it functions more as academic troubleshooting for existing instrumentation rather than a scalable, licensable technology."
    },
    "market_size": {
-    "score": 3,
-    "reason": "This is a fundamental analytical chemistry study addressing technical ion suppression artifacts, which is valuable for research reproducibility but lacks a direct link to a high-value commercial application or significant addressable market. It serves as a tool refinement rather than a platform-enabling technology with large-scale industrial or clinical commercial demand."
+    "score": 4,
+    "reason": "The paper describes fundamental analytical methodology for understanding matrix effects in mass spectrometry rather than a standalone product or therapeutic. While improving MS accuracy has value across the broad diagnostics and pharmaceutical sectors, this is a niche technical optimization tool rather than a massive, direct-to-market solution."
    },
    "trl": {
     "score": 3,
-    "reason": "This work focuses on a fundamental characterization of analytical chemistry artifacts in mass spectrometry, representing basic methodological research rather than a commercial technology. It provides diagnostic insights for laboratory workflows but lacks the integrated hardware or clinical platform development required for high-TRL industrial application."
+    "reason": "The work is fundamental methodological research focused on understanding matrix effects and developing a 'suppressor-discovery strategy' in a laboratory setting. It provides analytical insights rather than a commercializable product or a validated clinical tool."
    },
    "ip_strength": {
-    "score": 5,
-    "reason": "The study presents a novel observation linking endogenous metabolites to ion intensity variations in mass spectrometry, which could be patentable as a method for improving analytical accuracy, but the lack of detailed mechanistic insight and potential for prior art limits its defensibility to a moderate level."
+    "score": 3,
+    "reason": "The paper describes a methodological approach for analyzing matrix effects and identifying suppressors, which is largely an incremental scientific finding rather than a patentable invention or a proprietary platform. It lacks a novel device, chemical entity, or specific unique algorithm that would provide strong commercial defensibility."
    }
   },
   "pi": "Katherine Margulis",
   "pi_full_name": "Katherine Margulis",
   "pi_email": "",
   "pi_affiliation": "Drug Delivery & Mass Spectrometry Imaging Laboratory, The Institute for Drug Research, School of Pharmacy, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem9112001, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "17",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper focuses on technical methodology for mass spectrometry signal interference rather than identifying a specific therapeutic target, disease link, or a high-throughput drug screening assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1602,7 +1602,7 @@
   "pi_email": "",
   "pi_affiliation": "Institute of Chemistry and Center for Nanoscience and Nanotechnology, The Hebrew University, Jerusalem9190401, Israel.",
   "eval_model": "gemma-4-31b-it",
-  "prev_score": 19,
+  "prev_score": "19",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper focuses on the fundamental chemistry of self-assembled metallacycles rather than a specific biological target or disease application. While it describes a physical method for structural control, it lacks any clinical disease link or high-throughput biological screening context.",
@@ -1680,45 +1680,45 @@
   "date": "2026-08",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43126909/",
   "source": "PubMed",
-  "score": 16,
-  "summary": "This research identifies specific fragments of alanine tRNA and the MEG3 long non-coding RNA as molecular signatures that fluctuate in response to the progression of Parkinson's disease. These biomarkers offer a new window into the cellular and tissue-specific changes occurring within the brain during neurodegeneration.",
-  "opportunity": "The findings provide a target for developing novel, non-invasive liquid biopsy diagnostics to detect and monitor Parkinson's disease severity.",
+  "score": 28,
+  "summary": "Researchers identified a specific interaction between a long non-coding RNA (MEG3) and tRNA fragments (3'-tRFs-Ala) that is dysregulated in Parkinson's disease patients. The study shows that these RNA levels in the blood correlate with disease-linked mutations and the severity of non-motor symptoms.",
+  "opportunity": "The correlation between blood-based tRNA fragment levels and Parkinson's mutation status and symptom severity presents a high-potential opportunity for a non-invasive liquid biopsy diagnostic tool.",
   "fields": [
-   "Genomics",
    "Diagnostics",
    "Neuroscience",
+   "Genomics",
    "Clinical"
   ],
   "added_date": "2026-12-07",
   "score_breakdown": {
    "novelty": {
-    "score": 4,
-    "reason": "While characterizing the interplay between tRNA fragments and MEG3 in Parkinson's disease adds nuance to existing non-coding RNA research, the approach is incremental and diagnostic-focused rather than introducing a novel therapeutic modality or platform innovation. It builds upon established patterns in RNA biology without fundamentally shifting the landscape of neurodegenerative disease mechanisms."
+    "score": 7,
+    "reason": "The paper identifies a novel molecular interaction between a specific lncRNA variant (MEG3) and tRNA fragments (3'-tRFs-Ala) that links disease genetics to subcellular dysregulation. While it expands the known regulatory landscape of Parkinson's, it functions more as a mechanistic discovery of a specific pathway rather than a platform-enabling paradigm shift."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "The study appears to be basic mechanistic research on tRNA fragments and MEG3 in Parkinson's disease, with no clear indication of a developable product, service, or licensable technology, thus limited commercial potential."
+    "score": 7,
+    "reason": "The discovery of blood-based biomarker correlations with genetic risk (LRRK2, GBA, SNCA) and disease severity provides a strong pathway for diagnostic or companion diagnostic development. However, the mechanism focuses on fundamental regulatory biology (lncRNA-tRF interactions), which is high-value for target discovery but lacks a direct therapeutic modality in this specific abstract."
    },
    "market_size": {
-    "score": 4,
-    "reason": "While Parkinson's disease represents a significant global market, this research focuses on a highly specific molecular mechanism (tRF/MEG3 interaction) that is currently at an early, discovery-based stage with uncertain clinical utility. Without evidence of a validated diagnostic or therapeutic application, the immediate addressable demand and commercial scalability remain speculative."
+    "score": 7,
+    "reason": "The research identifies high-value biomarkers for Parkinson's disease, a large and growing neurodegenerative market, with potential applications in both diagnostics and monitoring disease severity. However, the market size is currently limited to a specific disease indication rather than a broad-spectrum platform technology."
    },
    "trl": {
-    "score": 2,
-    "reason": "This study is in the fundamental discovery phase, focusing on characterizing the expression and interaction patterns of specific non-coding RNAs in Parkinson's disease models. It lacks validated clinical assays, diagnostic utility, or therapeutic intervention, placing it firmly at the early lab-stage of research."
+    "score": 3,
+    "reason": "The research is primarily at the basic science/discovery stage, establishing mechanistic interactions and correlations in patient tissue and cell models. While it identifies potential biomarkers, it lacks the validation in clinical diagnostic assays or therapeutic pipelines required for a higher TRL."
    },
    "ip_strength": {
-    "score": 3,
-    "reason": "The paper describes fundamental biological associations involving tRNA fragments and ncRNA expression patterns, which are generally considered natural phenomena and difficult to patent as novel compositions of matter. Establishing a robust IP moat would require demonstrating a highly specific, non-obvious diagnostic or therapeutic application that goes well beyond these foundational observational findings."
+    "score": 4,
+    "reason": "The findings describe natural biological correlations and mechanisms, which are difficult to patent; however, there is moderate potential for IP around specific diagnostic biomarkers or small-molecule modulators of the MEG3/tRF interaction. The defensibility is limited as the discovery focuses on endogenous regulatory pathways rather than a novel synthetic composition or platform technology."
    }
   },
   "pi": "Hermona Soreq",
   "pi_full_name": "Hermona Soreq",
   "pi_email": "hermona.soreq@mail.huji.ac.il.",
   "pi_affiliation": "The Edmond and Lily Safra Center of Brain Science, The Hebrew University of Jerusalem, Jerusalem, Israel. hermona.soreq@mail.huji.ac.il.; Department of Biological Chemistry, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel. hermona.soreq@mail.huji.ac.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "16",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 4,
   "hts_reason": "The paper identifies specific molecules (Alanine tRNA fragments and MEG3) and links them to a specific disease (Parkinson's), but lacks a description of a high-throughput assay or method to modulate these interactions for drug discovery purposes.",
   "hts_eval_model": "gemini-3.1-flash-lite"

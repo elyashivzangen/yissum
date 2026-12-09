@@ -19815,7 +19815,7 @@
     "pi_full_name": "Eylon Yavin",
     "pi_email": "eylony@ekmd.huji.ac.il.",
     "pi_affiliation": "The Institute for Drug Research, The School of Pharmacy, The Faculty of Medicine, The Hebrew University of Jerusalem, Hadassah Ein-Kerem, Jerusalem 9112102, Israel.",
-    "avg_score": 23.9,
+    "avg_score": 24.6,
     "max_hts_score": 7,
     "paper_count": 9,
     "description": "This researcher specializes in the chemical engineering of Peptide Nucleic Acids (PNAs), a synthetic DNA analogue, to create high-precision diagnostic and analytical tools. By optimizing the structural backbone and incorporating fluorescent 'forced intercalation' (FIT) probes, the research focuses on developing sensitive, reliable sensors for detecting specific RNA sequences, infectious diseases, and environmental contaminants. The work emphasizes overcoming traditional barriers in cellular uptake and signal brightness to make these molecular probes more effective for both basic research and clinical applications.",
@@ -20213,40 +20213,40 @@
         "date": "2027",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43113264/",
         "journal": "Analytica chimica acta",
-        "score": 17,
-        "summary": "This research utilizes FIT-PNA (Fluorescent Intercalating-Peptide Nucleic Acid) probes to develop a highly sensitive optical sensor capable of detecting mercury ions. The technology leverages the unique binding affinity of PNA structures to achieve precise, low-level identification of heavy metal contaminants in complex samples.",
-        "opportunity": "The sensor could be commercialized as a portable, cost-effective point-of-use diagnostic device for environmental water quality monitoring and industrial food safety testing.",
+        "score": 23,
+        "summary": "Researchers developed a highly sensitive fluorescent sensor using forced-intercalation Peptide Nucleic Acid (FIT-PNA) to detect mercury. This tool allows for the selective identification of toxic mercury pollutants in aquatic environments.",
+        "opportunity": "Development of low-cost, field-deployable environmental monitoring kits for industrial wastewater compliance and public water safety.",
         "abstract": "Mercury pollution remains a major concern today because of the extreme toxicity, persistence, and bioaccumulation of mercury compounds in aquatic environments. In this work, a forced-intercalation Peptide Nucleic Acid (FIT-PNA) based fluorescent sensor for the selective and sensitive detection of Hg",
         "fields": [
           "Diagnostics",
-          "AgriTech",
-          "Materials"
+          "Materials",
+          "Other"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 3,
-            "reason": "The use of PNA (peptide nucleic acid) and FIT (fluorogenic probe) chemistry for heavy metal detection is an established analytical strategy with extensive prior literature. This research represents an incremental application of known sensing motifs rather than a foundational or disruptive technological advancement."
+            "score": 4,
+            "reason": "While the application of FIT-PNA for mercury detection is functional, the use of peptide nucleic acids and forced intercalation for heavy metal sensing represents incremental improvement over existing PNA-based biosensor literature rather than a paradigm shift."
           },
           "commercial_potential": {
-            "score": 4,
-            "reason": "While mercury detection has industrial and environmental applications, the market for chemical sensors is highly saturated and commoditized, making it difficult to achieve significant commercial differentiation without a clear platform advantage or cost disruption. The reliance on PNA (peptide nucleic acid) adds synthetic cost and complexity, which may hinder adoption compared to existing electrochemical or optical sensor alternatives."
+            "score": 5,
+            "reason": "While the sensor addresses a critical environmental monitoring need, the use of PNA-based forced intercalation lacks a clear differentiation from existing electrochemical or optical mercury sensors, making the path to a scalable, low-cost commercial product uncertain."
           },
           "market_size": {
-            "score": 3,
-            "reason": "While mercury detection is a critical environmental and health application, the addressable market for specialized FIT-PNA sensor platforms is fragmented and niche compared to high-throughput clinical diagnostics or industrial-scale environmental monitoring. The technology lacks a clear path to replacing established, lower-cost analytical methods like ICP-MS or standardized colorimetric kits."
+            "score": 6,
+            "reason": "The market for environmental mercury monitoring is stable and essential for regulatory compliance, but it is a niche application compared to broader diagnostic or clinical platforms. While there is clear demand in water quality testing, the total addressable market is constrained to specific environmental monitoring sectors rather than high-volume healthcare or industrial process markets."
           },
           "trl": {
             "score": 3,
-            "reason": "This is a fundamental proof-of-concept study using FIT-PNA for analytical sensing, which remains in the early laboratory research phase. It lacks the validation in complex clinical or industrial matrices, scalable manufacturing protocols, and regulatory strategy required to move toward commercial application."
+            "reason": "The work describes a fundamental proof-of-concept for a novel molecular sensing mechanism in a laboratory setting. It lacks evidence of integration into a portable device, field testing in complex environmental matrices, or manufacturing scalability required for higher TRLs."
           },
           "ip_strength": {
-            "score": 4,
-            "reason": "While the use of FIT-PNA probes for mercury detection is scientifically sound, the field of fluorescent nucleic acid-based sensors is highly crowded with extensive prior art, making broad composition-of-matter claims difficult to secure. The innovation appears more incremental than platform-enabling, limiting its overall defensive IP moat."
+            "score": 5,
+            "reason": "While the use of FIT-PNA provides a specific chemical mechanism for selectivity, the core concept of using PNA for metal ion sensing is well-established in literature, potentially limiting the scope of novel, non-obvious claims."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 17,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Institute for Drug Research, The School of Pharmacy, The Faculty of Medicine, The Hebrew University of Jerusalem, Hadassah Ein-Kerem, Jerusalem, 9112102, Israel. Electronic address: eylony@ekmd.huji.ac.il.",
         "pi_email": "eylony@ekmd.huji.ac.il.",
         "hts_score": 2,
