@@ -241,6 +241,62 @@
     "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
+    "id": "pubmed_43125668",
+    "title": "Electrically tunable photon correlations over microscopic distances from waveguide dipolar polaritons.",
+    "authors": [
+      "Yoad Ordan",
+      "Dror Liran",
+      "Kirk Baldwin",
+      "Loren Pfeiffer",
+      "Hui Deng",
+      "Ronen Rapaport"
+    ],
+    "journal": "Reports on progress in physics. Physical Society (Great Britain)",
+    "date": "2026-12-02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125668/",
+    "source": "PubMed",
+    "score": 37,
+    "summary": "Researchers have developed a chip-based optical waveguide that allows for the precise electrical control of photon interactions using dipolar polaritons. This achievement creates a scalable way to manage single photons, overcoming previous size and scalability limitations of quantum light systems.",
+    "opportunity": "Development of scalable, chip-integrated photonic quantum computing hardware and high-efficiency quantum gates.",
+    "fields": [
+      "Quantum",
+      "Materials"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 9,
+        "reason": "The work introduces a scalable, chip-integrated platform that achieves Rydberg-like nonlinearity using dipolar polaritons, bridging the gap between high-performance atomic systems and scalable solid-state devices. The ability to electrically tune photon correlations over microscopic distances represents a platform-enabling leap for reconfigurable photonic quantum computing."
+      },
+      "commercial_potential": {
+        "score": 8,
+        "reason": "The work describes a scalable, chip-integrated platform for a universal two-photon gate, a critical bottleneck in photonic quantum computing. The ability to electrically tune nonlinearity on-chip transforms a fundamental physics discovery into a highly licensable and industrially relevant hardware primitive."
+      },
+      "market_size": {
+        "score": 9,
+        "reason": "The technology targets photonic quantum computing, a high-value strategic market. By providing a scalable, chip-integrated alternative to atomic systems for two-photon gates, it addresses a fundamental bottleneck for a platform-enabling technology."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "The work is at a fundamental proof-of-concept stage, demonstrating a physical effect (photon blockade) on a chip, but it is far from a functional device or commercial product."
+      },
+      "ip_strength": {
+        "score": 8,
+        "reason": "The work introduces a scalable, chip-integrated architecture for photon blockade using electrically tunable dipolar polaritons, which is a highly patentable platform technology for quantum computing hardware."
+      }
+    },
+    "pi": "Ronen Rapaport",
+    "pi_full_name": "Ronen Rapaport",
+    "pi_email": "",
+    "pi_affiliation": "Racah Institute of Physics, The Hebrew University of Jerusalem, Racah Institute of Physics, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel, Jerusalem, 9190501, Israel.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 20,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "The paper focuses on a physical phenomenon (waveguide dipolar polaritons) without identifying a specific molecule or target, linking it to any disease, or describing a biochemical assay suitable for HTS.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
     "id": "pubmed_43065768",
     "title": "CASCADE is an agentic AI framework for trustworthy biomarker discovery in precision oncology.",
     "authors": [
@@ -2803,73 +2859,6 @@
     "hts_eval_model": "groq:llama-3.1-8b-instant"
   },
   {
-    "id": "pubmed_43135204",
-    "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies.",
-    "authors": [
-      "Philip Blumenfeld",
-      "Alexander Pryanichnikov",
-      "Zelig Tochner",
-      "Marcel Fang",
-      "Ayman Salhab",
-      "Marc Wygoda",
-      "Yair Hillman",
-      "Eduard Arbit",
-      "Ella Wajnryt",
-      "Aviad Berger",
-      "Gal Goldstein",
-      "Iris Fried",
-      "Efrat Landau",
-      "Jon Feldman",
-      "Aron Popovtzer"
-    ],
-    "journal": "Advances in radiation oncology",
-    "date": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43135204/",
-    "source": "PubMed",
-    "score": 30,
-    "summary": "The study reports early clinical outcomes of using upright, image‑guided proton therapy for children with central nervous system, pericranial, and ocular cancers, highlighting potential benefits in precision and reduced side effects. It demonstrates feasibility and safety of this novel positioning approach in a pediatric population.",
-    "opportunity": "Commercial potential lies in developing and licensing the upright proton therapy system and associated imaging guidance software to oncology centers seeking improved pediatric treatment options.",
-    "fields": [
-      "Medical Device",
-      "Imaging",
-      "Neuroscience",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 9,
-        "reason": "Transitioning proton therapy from traditional gantry-based systems to an upright, image-guided platform represents a disruptive shift in clinical workflow, footprint requirements, and patient access for pediatric populations. This approach effectively addresses significant technical bottlenecks in radiotherapy infrastructure, making it highly innovative and commercially significant."
-      },
-      "commercial_potential": {
-        "score": 6,
-        "reason": "The technology demonstrates clear clinical utility for a niche patient population, but commercial potential is limited by the high capital expenditure of proton therapy infrastructure and the specialized nature of upright delivery systems."
-      },
-      "market_size": {
-        "score": 4,
-        "reason": "The target market is highly niche, focusing specifically on pediatric CNS, pericranial, and ocular malignancies, which represents a very small patient population compared to broader oncology indications."
-      },
-      "trl": {
-        "score": 8,
-        "reason": "The study reports initial clinical experience with a specific proton therapy system, indicating that the technology has moved beyond laboratory testing into real-world clinical use, approaching commercialization readiness."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The study reports clinical use of existing upright image-guided proton therapy, which is an established technology with limited novel technical contributions, offering minimal new patentable or defensible IP."
-      }
-    },
-    "pi": "Aron Popovtzer",
-    "pi_full_name": "Aron Popovtzer",
-    "pi_email": "",
-    "pi_affiliation": "Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "The paper describes a clinical radiotherapy delivery method rather than a molecular target; it lacks a specific molecule, a druggable target, and an HTS-compatible assay.",
-    "hts_eval_model": "gemma-4-31b-it"
-  },
-  {
     "id": "pubmed_43079002",
     "title": "Cell-Type-Specific Cell-Free DNA methylation profiling of central nervous system injury and inflammatory cell turnover in schizophrenia.",
     "authors": [
@@ -3446,6 +3435,72 @@
     "hts_score": 1,
     "hts_reason": "This is a fundamental organic chemistry methodology paper that lacks a biological target, a disease context, and a therapeutic screening assay.",
     "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43135204",
+    "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies.",
+    "authors": [
+      "Philip Blumenfeld",
+      "Alexander Pryanichnikov",
+      "Zelig Tochner",
+      "Marcel Fang",
+      "Ayman Salhab",
+      "Marc Wygoda",
+      "Yair Hillman",
+      "Eduard Arbit",
+      "Ella Wajnryt",
+      "Aviad Berger",
+      "Gal Goldstein",
+      "Iris Fried",
+      "Efrat Landau",
+      "Jon Feldman",
+      "Aron Popovtzer"
+    ],
+    "journal": "Advances in radiation oncology",
+    "date": "2026 Dec 4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135204/",
+    "source": "PubMed",
+    "score": 29,
+    "summary": "Researchers tested a new proton therapy system that allows pediatric patients to remain upright during cancer treatment rather than lying down. The system uses a fixed beam and robotic positioning to safely and accurately target tumors in the head, neck, and eyes.",
+    "opportunity": "Commercialization of gantry-less, upright radiotherapy systems to reduce hardware costs and improve patient comfort and positioning accuracy in pediatric oncology.",
+    "fields": [
+      "Medical Device",
+      "Imaging",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 6,
+        "reason": "The use of a gantry-less, upright proton therapy system for pediatric CNS and ocular cases is a novel application of hardware, but the study focuses on feasibility and setup accuracy rather than a breakthrough in therapeutic efficacy or a new biological mechanism."
+      },
+      "commercial_potential": {
+        "score": 7,
+        "reason": "The gantry-less upright system represents a significant hardware innovation that reduces the massive cost and footprint of traditional proton therapy, creating a clear path for a more scalable, licensable medical device. While clinical utility is demonstrated, the score is tempered by the small sample size (n=10) and the need for broader validation across more indications to prove market dominance."
+      },
+      "market_size": {
+        "score": 4,
+        "reason": "The target market is a highly specialized niche focusing on pediatric CNS and ocular malignancies, which represents a very small patient volume compared to broader oncology markets. While the technology is clinically relevant, the addressable demand for this specific upright delivery system in pediatrics is limited."
+      },
+      "trl": {
+        "score": 8,
+        "reason": "The technology has moved beyond lab-stage prototyping into early human clinical application with a defined patient cohort, demonstrating feasibility and safety in a real-world medical setting."
+      },
+      "ip_strength": {
+        "score": 4,
+        "reason": "The paper describes clinical application of a gantry-less system rather than a novel architectural invention. While the specific robotic integration may be patented, the focus is on clinical feasibility and retrospective data, offering limited evidence of new, protectable IP."
+      }
+    },
+    "pi": "Aron Popovtzer",
+    "pi_full_name": "Aron Popovtzer",
+    "pi_email": "",
+    "pi_affiliation": "Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 30,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "The paper describes a clinical radiotherapy delivery method rather than a molecular target; it lacks a specific molecule, a druggable target, and an HTS-compatible assay.",
+    "hts_eval_model": "gemma-4-31b-it"
   },
   {
     "id": "pubmed_42054541",
@@ -5757,61 +5812,6 @@
     "hts_score": 9,
     "hts_reason": "The paper identifies mutant Huntingtin as a specific target linked to Huntington's disease and describes measuring global DNA methylation in iPSC-derived cerebral organoids, providing a clear assay for testing the target's effect.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43116867",
-    "title": "Development and validation of the Home Observation Pediatric Evaluation (HOPE): a home video assessment of activity and participation of children with disabilities.",
-    "authors": [
-      "Shoshana Steinhart",
-      "Naomi Gefen",
-      "Hadar Dahan",
-      "Yafit Gilboa"
-    ],
-    "journal": "Disability and rehabilitation. Assistive technology",
-    "date": "2026-12-01",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43116867/",
-    "source": "PubMed",
-    "score": 26,
-    "summary": "The Home Observation Pediatric Evaluation (HOPE) is a clinical tool that uses video analysis to assess how children with disabilities participate in everyday home activities. By shifting evaluations from clinical settings to the home, it provides a more accurate and representative measure of functional development.",
-    "opportunity": "This methodology could be commercialized as a digital health platform integrating computer vision and AI to automate remote pediatric diagnostics and track therapeutic progress for insurance and clinical reimbursement.",
-    "fields": [
-      "Medical Device",
-      "Software/AI",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The development of a home-based observation tool for pediatric disability is a methodical clinical refinement rather than a groundbreaking technological or scientific innovation. It relies on established observational assessment frameworks and standard video technology, offering incremental clinical utility rather than a novel, protectable platform."
-      },
-      "commercial_potential": {
-        "score": 6,
-        "reason": "While the tool addresses a clear clinical need for home-based monitoring, it functions primarily as an observational assessment protocol rather than a proprietary, scalable technology platform. Its commercial potential relies heavily on successful integration into clinical workflows and potential digitization for reimbursement, but it lacks the clear intellectual property barriers or platform-enabling nature of deeper tech."
-      },
-      "market_size": {
-        "score": 6,
-        "reason": "The tool addresses a large, underserved pediatric disability market with high demand for remote monitoring, though the total addressable market is constrained by the niche focus on pediatric rehabilitation assessment rather than a broader diagnostic or therapeutic platform."
-      },
-      "trl": {
-        "score": 8,
-        "reason": "The study focuses on the 'development and validation' of a clinical assessment tool, indicating it has moved beyond proof-of-concept and into clinical validation, which is a near-market prerequisite for pediatric digital health diagnostic tools."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The innovation is essentially a clinical assessment tool or protocol, which is generally difficult to patent as it typically constitutes a method of organizing human activity or medical practice. While the specific content or digital implementation might hold minor copyright or trademark value, it lacks the technical novelty and barriers to entry required for strong IP defensibility."
-      }
-    },
-    "pi": "Yafit Gilboa",
-    "pi_full_name": "Yafit Gilboa",
-    "pi_email": "",
-    "pi_affiliation": "Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "This paper focuses on a clinical observation tool for pediatric functional assessment and does not identify a molecular target, link a target to a biochemical disease mechanism, or describe a chemical screening assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43110402",
@@ -9850,62 +9850,130 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
-    "id": "pubmed_43138636",
-    "title": "Hyperbaric Oxygen as Third-Line Treatment for Sudden Sensorineural Hearing Loss After Failed Steroid Therapy.",
+    "id": "pubmed_43128798",
+    "title": "A combined systemic inflammation score for predicting long-term mortality in patients admitted to the intensive cardiovascular care unit.",
     "authors": [
-      "Tarnovsky Yehuda",
-      "Orr Israeli",
-      "Shai Wolf",
-      "Eyal Avraham",
-      "Riki Salem",
-      "Jean-Yves Sichel",
-      "Ronen Perez",
-      "Chanan Shaul"
+      "Abed Qadan",
+      "Ziv Dadon",
+      "Louay Taha",
+      "Dov Gavish",
+      "Mohammad Karmi",
+      "Pierre Sabouret",
+      "Nour Karra",
+      "Ari Naimark",
+      "Mamas A Mamas",
+      "Noam Fink",
+      "Rana Al Hamori",
+      "Akiva Brin",
+      "Dana Deeb",
+      "Rafel Hitter",
+      "Hila Gerard",
+      "Netanel Zacks",
+      "Amjad Abu-Salman",
+      "Michael Glikson",
+      "Elad Asher"
     ],
-    "journal": "Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology",
-    "date": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138636/",
+    "journal": "Frontiers in cardiovascular medicine",
+    "date": "2026-12-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128798/",
     "source": "PubMed",
     "score": 23,
-    "summary": "This study evaluates the efficacy of hyperbaric oxygen therapy as a salvage treatment for patients who do not respond to traditional steroid protocols for sudden sensorineural hearing loss. By providing additional oxygen to damaged cochlear tissues, the therapy aims to facilitate recovery where standard pharmacological interventions have failed.",
-    "opportunity": "The research supports the commercial expansion of hyperbaric oxygen therapy services as a standardized clinical protocol in audiology and ENT clinics for refractory hearing loss patients.",
+    "summary": "Researchers developed a composite inflammation score using six common blood biomarkers to predict long-term mortality for patients in intensive cardiovascular care. The model was validated across a large patient cohort to improve the accuracy of long-term prognosis in critically ill cardiac patients.",
+    "opportunity": "Development of a clinical decision support software tool or diagnostic algorithm that integrates standard lab data to stratify cardiac patient risk and optimize long-term care pathways.",
     "fields": [
-      "Medical Device",
+      "Diagnostics",
+      "Software/AI",
+      "Immunology",
       "Clinical"
     ],
     "score_breakdown": {
       "novelty": {
         "score": 3,
-        "reason": "Hyperbaric oxygen therapy has been explored for sudden sensorineural hearing loss in prior studies; positioning it as a third-line treatment after steroid failure is an incremental clinical strategy rather than a groundbreaking innovation."
+        "reason": "The research applies well-known, existing inflammatory biomarkers to a specific patient population using standard statistical methods, offering incremental validation rather than a novel biological discovery or technical innovation."
       },
       "commercial_potential": {
-        "score": 5,
-        "reason": "The study proposes a repurposing of an existing therapy (hyperbaric oxygen) for a specific medical indication, which offers a clear clinical pathway but limited differentiation and market exclusivity, resulting in moderate commercial potential."
+        "score": 4,
+        "reason": "The research relies on common, low-cost blood biomarkers already available in clinical settings, meaning there is little to no protectable intellectual property or 'deep-tech' innovation. While clinically useful, it is at most a clinical decision support tool or a simple algorithm rather than a high-value licensable product."
       },
       "market_size": {
-        "score": 6,
-        "reason": "The target condition (sudden sensorineural hearing loss) affects a relatively small but clinically significant patient population; hyperbaric oxygen therapy is a niche, specialized treatment, suggesting a modest but meaningful market size."
+        "score": 7,
+        "reason": "The target market is substantial, as it addresses long-term mortality prediction for all ICCU admissions, a high-volume and high-cost clinical setting. However, the tool relies on existing biomarkers rather than a novel proprietary platform, limiting its standalone commercial value compared to a new diagnostic device."
       },
       "trl": {
         "score": 7,
-        "reason": "The study represents a clinical investigation of hyperbaric oxygen therapy in a specific patient population, indicating a system prototype in a real-world setting; it is beyond basic research but not yet a commercial product."
+        "reason": "The technology relies on existing, standard clinical biomarkers and has been validated in a large temporal cohort, making it very close to bedside implementation. It lacks only external multi-center validation and integration into a standardized clinical software tool to be near-market."
       },
       "ip_strength": {
         "score": 2,
-        "reason": "The paper reports a clinical application of an existing therapy (hyperbaric oxygen) to a new indication; it does not describe a novel device, method, or compound that would be patentable, so IP defensibility is minimal."
+        "reason": "The innovation is based on the mathematical combination of existing, widely available clinical biomarkers (NLR, PLR, etc.), which lacks novelty for patentability and is highly susceptible to replication by competitors. There is no proprietary technology, novel molecule, or unique diagnostic hardware providing a defensive moat."
       }
     },
-    "pi": "Chanan Shaul",
-    "pi_full_name": "Chanan Shaul",
+    "pi": "Elad Asher",
+    "pi_full_name": "Elad Asher",
     "pi_email": "",
-    "pi_affiliation": "Department of Otolaryngology and Head and Neck Surgery, Shaare Zedek Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
+    "pi_affiliation": "Jesselson Integrated Heart Center, the Eisenberg R&D Authority, Shaare Zedek Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 21,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
     "added_date": "2026-12-07",
     "hts_score": 2,
-    "hts_reason": "The paper discusses hyperbaric oxygen therapy, which is a treatment modality rather than a specific new molecule or target, and it does not describe a novel assay or method to test a target's effect. Only the disease link (sudden sensorineural hearing loss) is present, so fewer than two of the three required elements are satisfied.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
+    "hts_reason": "The paper focuses on a prognostic clinical score derived from broad inflammatory markers rather than identifying a specific molecular target for screening. It lacks a druggable target and a corresponding assay suitable for high-throughput chemical library screening.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43116867",
+    "title": "Development and validation of the Home Observation Pediatric Evaluation (HOPE): a home video assessment of activity and participation of children with disabilities.",
+    "authors": [
+      "Shoshana Steinhart",
+      "Naomi Gefen",
+      "Hadar Dahan",
+      "Yafit Gilboa"
+    ],
+    "journal": "Disability and rehabilitation. Assistive technology",
+    "date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116867/",
+    "source": "PubMed",
+    "score": 23,
+    "summary": "Researchers developed a validated tool called HOPE that allows clinicians to assess the activity and participation of children with disabilities using home videos recorded by parents. This method provides a more naturalistic evaluation of a child's abilities compared to traditional clinical settings.",
+    "opportunity": "Potential for a digital health platform integrating asynchronous video uploads with AI-driven behavioral analysis to automate pediatric disability assessments and remote patient monitoring.",
+    "fields": [
+      "Software/AI",
+      "Clinical",
+      "Diagnostics"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The research represents an incremental improvement in clinical assessment methodology by pivoting from clinician-led observation to parent-provided video, rather than introducing a fundamentally new biological or technological paradigm. While useful for clinical practice, it is an evolution of existing observational frameworks rather than a groundbreaking scientific discovery."
+      },
+      "commercial_potential": {
+        "score": 6,
+        "reason": "The tool offers a clear service-based model for remote clinical monitoring and telehealth, but its commercial scalability may be limited by the manual labor required for video assessment and the lack of an automated AI-driven scoring component."
+      },
+      "market_size": {
+        "score": 6,
+        "reason": "The target market includes a significant global population of children with physical and cognitive disabilities, but the tool's utility is limited to a specific niche of pediatric assessment rather than a broad-based healthcare platform. While there is clear clinical demand, the market is constrained by the specific diagnostic and monitoring workflows of specialized pediatric therapy."
+      },
+      "trl": {
+        "score": 4,
+        "reason": "The technology is currently at the pilot testing and preliminary validation stage (TRL 4), having demonstrated feasibility and psychometric reliability in a small cohort but lacking large-scale clinical validation or commercial deployment."
+      },
+      "ip_strength": {
+        "score": 3,
+        "reason": "The innovation is a clinical assessment tool based on observational methodology and psychometric validation, which is notoriously difficult to protect via patents. Defensibility relies on brand recognition or proprietary scoring algorithms rather than novel, non-obvious technical or biological inventions."
+      }
+    },
+    "pi": "Yafit Gilboa",
+    "pi_full_name": "Yafit Gilboa",
+    "pi_email": "",
+    "pi_affiliation": "Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 26,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "This paper focuses on a clinical observation tool for pediatric functional assessment and does not identify a molecular target, link a target to a biochemical disease mechanism, or describe a chemical screening assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43085292",
@@ -9969,61 +10037,6 @@
     "hts_score": 2,
     "hts_reason": "The study is a retrospective clinical observation of a transfusion protocol rather than the identification of a molecular target or the development of a druggable assay. It lacks a specific molecular target for screening and does not describe a method for high-throughput chemical or biological testing.",
     "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43139598",
-    "title": "Conditional Probability Density Functional Theory for Solids.",
-    "authors": [
-      "Peiwei You",
-      "Ryan Pederson",
-      "Kieron Burke",
-      "E K U Gross"
-    ],
-    "journal": "Physical review letters",
-    "date": "2026 Nov 20",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139598/",
-    "source": "PubMed",
-    "score": 23,
-    "summary": "The paper introduces a novel extension of density functional theory that incorporates conditional probability densities to better describe electron correlations in solid-state systems. It offers a more accurate and computationally efficient framework for predicting material properties across a wide range of crystalline compounds.",
-    "opportunity": "This methodology could accelerate the discovery of high-performance materials for batteries, photovoltaics, and catalysts, enabling faster development cycles for clean-energy technologies.",
-    "fields": [
-      "Materials",
-      "Clean Energy",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 8,
-        "reason": "The paper introduces a novel theoretical framework—Conditional Probability Density Functional Theory—for solid-state systems, representing a significant conceptual advance over existing density functional approaches, and thus scores high on scientific novelty."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The paper presents a theoretical framework for conditional probability density functional theory in solids, which is primarily fundamental research with limited immediate applicability to a product, service, or licensable technology."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "The research targets the foundational computational materials science market, which is essential for semiconductor and battery innovation, though it operates as a horizontal tool rather than a direct consumer product."
-      },
-      "trl": {
-        "score": 3,
-        "reason": "The work presents a theoretical framework for conditional probability density functional theory in solids, which is primarily a fundamental research contribution with no immediate experimental validation or commercial application, placing it at an early TRL stage."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The work is a theoretical development in density functional theory, which is typically considered a scientific method rather than a concrete invention, offering limited patentability and defensibility."
-      }
-    },
-    "pi": "E K U Gross",
-    "pi_full_name": "E K U Gross",
-    "pi_email": "",
-    "pi_affiliation": "The Hebrew University of Jerusalem, Fritz Haber Center for Molecular Dynamics, Institute of Chemistry, Jerusalem 91904, Israel.; Quantum Dynamics Laboratory, Tsientang Institute for Advanced Study, Hangzhou, Zhejiang 310024, China.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "The paper focuses on theoretical physics and computational methods (Density Functional Theory) for solids, lacking a specific biological target, disease link, or biological assay.",
-    "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
     "id": "pubmed_43104428",
@@ -10776,6 +10789,61 @@
     "hts_score": 1,
     "hts_reason": "The paper focuses on psychological and social models of community intervention rather than molecular targets or biochemical assays. It lacks all three required elements for high-throughput screening potential.",
     "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43139598",
+    "title": "Conditional Probability Density Functional Theory for Solids.",
+    "authors": [
+      "Peiwei You",
+      "Ryan Pederson",
+      "Kieron Burke",
+      "E K U Gross"
+    ],
+    "journal": "Physical review letters",
+    "date": "2026 Nov 20",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139598/",
+    "source": "PubMed",
+    "score": 22,
+    "summary": "Researchers have extended a new theoretical framework called Conditional Probability Density Functional Theory to simulate solid-state materials. This method allows for a much more accurate mapping of electron correlations, which standard simulation methods often miss in complex materials.",
+    "opportunity": "This breakthrough enables more precise digital twin simulations of advanced materials, significantly reducing the R&D cycle for designing next-generation superconductors and quantum electronics.",
+    "fields": [
+      "Materials",
+      "Quantum",
+      "Software/AI"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 8,
+        "reason": "The research represents a significant methodological leap by extending Conditional Probability DFT from molecular systems to periodic solids, providing a new platform for capturing correlation effects that standard DFT misses. This extension to complex materials like CsV3Sb5 demonstrates platform-enabling potential for predicting electronic phases in strongly correlated materials."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "This is a fundamental theoretical advancement in quantum chemistry and materials physics. While it improves the accuracy of electronic structure calculations, it is a long way from a commercial product and primarily serves as a tool for academic research or high-end materials discovery software."
+      },
+      "market_size": {
+        "score": 5,
+        "reason": "The work represents fundamental computational physics that improves material modeling accuracy, but it is a niche methodological advancement within the broad scientific software market rather than a direct driver of massive commercial demand. While it has potential for high-end R&D workflows, its market size is limited to specialized quantum chemistry and materials science simulation sectors."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is fundamental computational physics research focused on developing new mathematical frameworks for density functional theory. It represents early-stage theoretical groundwork that lacks a practical software implementation or a specific industrial/material application beyond proving proof-of-concept physics."
+      },
+      "ip_strength": {
+        "score": 4,
+        "reason": "The work is a fundamental methodological advancement in computational physics rather than a proprietary technology or application-specific algorithm. While the underlying mathematical framework could potentially be patented as part of a larger software suite, it is primarily an academic contribution to open-science theory."
+      }
+    },
+    "pi": "E K U Gross",
+    "pi_full_name": "E K U Gross",
+    "pi_email": "",
+    "pi_affiliation": "The Hebrew University of Jerusalem, Fritz Haber Center for Molecular Dynamics, Institute of Chemistry, Jerusalem 91904, Israel.; Quantum Dynamics Laboratory, Tsientang Institute for Advanced Study, Hangzhou, Zhejiang 310024, China.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 23,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "The paper focuses on theoretical physics and computational methods (Density Functional Theory) for solids, lacking a specific biological target, disease link, or biological assay.",
+    "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
     "id": "pubmed_43030793",
@@ -11661,76 +11729,6 @@
     "added_date": "2026-10-06",
     "hts_score": 2,
     "hts_reason": "The paper is a descriptive clinical review focused on diagnostic testing (MRD) rather than a mechanistic study. It lacks a specific druggable molecular target and does not describe a high-throughput screening assay for drug discovery.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43128798",
-    "title": "A combined systemic inflammation score for predicting long-term mortality in patients admitted to the intensive cardiovascular care unit.",
-    "authors": [
-      "Abed Qadan",
-      "Ziv Dadon",
-      "Louay Taha",
-      "Dov Gavish",
-      "Mohammad Karmi",
-      "Pierre Sabouret",
-      "Nour Karra",
-      "Ari Naimark",
-      "Mamas A Mamas",
-      "Noam Fink",
-      "Rana Al Hamori",
-      "Akiva Brin",
-      "Dana Deeb",
-      "Rafel Hitter",
-      "Hila Gerard",
-      "Netanel Zacks",
-      "Amjad Abu-Salman",
-      "Michael Glikson",
-      "Elad Asher"
-    ],
-    "journal": "Frontiers in cardiovascular medicine",
-    "date": "2026-12-03",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128798/",
-    "source": "PubMed",
-    "score": 21,
-    "summary": "This research develops a composite scoring system using systemic inflammation markers to forecast long-term mortality risk in intensive cardiovascular care patients. By integrating routine blood-based inflammatory data, the study aims to improve prognostic accuracy and clinical decision-making for high-acuity cardiac cases.",
-    "opportunity": "The methodology can be commercialized as an AI-driven clinical decision support software integrated into hospital electronic health records to perform real-time patient risk stratification.",
-    "fields": [
-      "Diagnostics",
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "This study represents an incremental application of existing inflammatory biomarkers in a clinical setting rather than a novel methodology or discovery. Scoring systems for systemic inflammation are well-established, and applying them to a new patient cohort offers limited intellectual property potential or scientific breakthrough."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "This study describes a retrospective clinical scoring system based on existing biomarkers rather than a proprietary diagnostic technology or therapeutic invention. Its commercial potential is limited by the lack of IP-defensible novelty and the difficulty of monetizing standard inflammatory markers that are already widely available in clinical settings."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "The study targets the intensive cardiovascular care population, a large and high-cost clinical segment where improved risk stratification directly addresses significant unmet needs in hospital resource management and patient mortality reduction. While the market is substantial and valuable, it is somewhat limited to clinical decision support software rather than a novel therapeutic or high-growth platform technology."
-      },
-      "trl": {
-        "score": 6,
-        "reason": "The study proposes a clinical prognostic score using existing biomarkers, which is highly translational and actionable in a hospital setting but lacks the proprietary platform technology or novel therapeutic intervention required for a higher score."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study presents a clinical scoring system, which is unlikely to be patentable or defensible as IP; it offers limited novelty and no clear platform or technology that can be protected."
-      }
-    },
-    "pi": "Elad Asher",
-    "pi_full_name": "Elad Asher",
-    "pi_email": "",
-    "pi_affiliation": "Jesselson Integrated Heart Center, the Eisenberg R&D Authority, Shaare Zedek Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 2,
-    "hts_reason": "The paper focuses on a prognostic clinical score derived from broad inflammatory markers rather than identifying a specific molecular target for screening. It lacks a druggable target and a corresponding assay suitable for high-throughput chemical library screening.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
@@ -12719,63 +12717,6 @@
     "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
-    "id": "pubmed_43145506",
-    "title": "Predicting Pediatric Acute Mastoiditis Complications: Lab Tests and Machine Learning in 597 Children.",
-    "authors": [
-      "Talia Yeshua",
-      "Ayalon Hadar",
-      "Chanan Shaul",
-      "Jean Yves Sichel",
-      "Pierre Attal",
-      "Yehuda Schwarz"
-    ],
-    "journal": "The Laryngoscope",
-    "date": "2026-12-06",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43145506/",
-    "source": "PubMed",
-    "score": 20,
-    "summary": "The study develops a machine‑learning model that predicts complications in children with acute mastoiditis using routine laboratory tests and clinical data. It demonstrates that a data‑driven approach can identify high‑risk patients early, potentially guiding treatment decisions and resource allocation.",
-    "opportunity": "A commercial diagnostic platform could integrate this predictive model into electronic health records to flag at‑risk pediatric patients, improving outcomes and reducing hospital stays.",
-    "fields": [
-      "Diagnostics",
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The study applies standard machine learning techniques to existing clinical laboratory data, representing an incremental improvement in predictive diagnostics rather than a paradigm shift or a novel technological breakthrough. It lacks the architectural innovation or unique biological insight required for high-novelty ratings in a deep-tech context."
-      },
-      "commercial_potential": {
-        "score": 6,
-        "reason": "The study offers a clinically useful predictive model that could be integrated into electronic health records or decision support systems, indicating a clear commercial pathway, but it is still early-stage and would require further validation, regulatory approval, and commercialization effort."
-      },
-      "market_size": {
-        "score": 3,
-        "reason": "The addressable market is extremely narrow, focusing on a specific complication of a niche pediatric condition (acute mastoiditis) rather than a high-volume diagnostic or therapeutic platform. The limited patient population and specialized clinical context result in a highly restricted commercial opportunity."
-      },
-      "trl": {
-        "score": 6,
-        "reason": "The study demonstrates a clear clinical application using retrospective data from a substantial cohort, moving beyond basic discovery into algorithm validation. However, it remains a retrospective observational study that has not yet undergone prospective clinical validation or regulatory integration."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study presents a clinical predictive model using existing lab tests and machine learning; the methodology and data are standard and unlikely to be patentable or defensible as a unique innovation."
-      }
-    },
-    "pi": "Yehuda Schwarz",
-    "pi_full_name": "Yehuda Schwarz",
-    "pi_email": "",
-    "pi_affiliation": "Department of Otolaryngology-Head and Neck Surgery, Shaare Zedek Medical Center, Affiliated With the Hebrew University Medical School, Jerusalem, Israel.; Department of Otolaryngology-Head and Neck Surgery, Samson Assuta Ashdod University Hospital, Ben Gurion University Faculty of Health Sciences, Ashdod, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it focuses on clinical prediction using lab tests and machine learning, lacking a defined assay for a molecular target.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
     "id": "pubmed_43137477",
     "title": "CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data.",
     "authors": [
@@ -12831,62 +12772,6 @@
     "added_date": "2026-12-07",
     "hts_score": 1,
     "hts_reason": "The paper presents a benchmark framework for phenotype prediction from metagenomic data; it does not identify a specific new molecule or target, nor link it to a disease, and it does not describe a testable assay for a particular target.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43125668",
-    "title": "Electrically tunable photon correlations over microscopic distances from waveguide dipolar polaritons.",
-    "authors": [
-      "Yoad Ordan",
-      "Dror Liran",
-      "Kirk Baldwin",
-      "Loren Pfeiffer",
-      "Hui Deng",
-      "Ronen Rapaport"
-    ],
-    "journal": "Reports on progress in physics. Physical Society (Great Britain)",
-    "date": "2026-12-02",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43125668/",
-    "source": "PubMed",
-    "score": 20,
-    "summary": "Hebrew University researchers have demonstrated a method to control the behavior of light particles as they travel through microscopic waveguides using electrical signals. This breakthrough allows for precise manipulation of quantum light correlations over tiny distances, which is a foundational requirement for high-speed, low-energy data transmission.",
-    "opportunity": "This technology provides the hardware foundation for scalable on-chip quantum communication and photonic computing, potentially replacing traditional electronic data buses with high-bandwidth, power-efficient optical interconnects.",
-    "fields": [
-      "Quantum",
-      "Materials"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 8,
-        "reason": "This research achieves a breakthrough in on-chip quantum optics by enabling dynamic, electrically controlled manipulation of photon correlations, a critical capability for scalable quantum photonic networks. It moves beyond passive structures to a platform-enabling active control scheme, representing a significant advancement in the integration of polaritonic devices for quantum information processing."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "While this represents fundamental advancement in quantum photonics, it currently describes a laboratory-scale physical phenomenon rather than a defined product or scalable technology. The path to commercial application remains highly speculative and requires significant hardware integration beyond the current proof-of-concept stage."
-      },
-      "market_size": {
-        "score": 3,
-        "reason": "While this research advances the fundamental physics of quantum light-matter interaction, the current stage of waveguide dipolar polaritons is highly experimental and lacks a clear, immediate application in a specific multi-billion dollar industrial or clinical market."
-      },
-      "trl": {
-        "score": 2,
-        "reason": "This work represents fundamental physics research on waveguide dipolar polaritons, focusing on proof-of-concept quantum optical phenomena in a laboratory setting. It remains several development cycles away from practical application, as it lacks a defined integration pathway into scalable photonic integrated circuits or commercial hardware."
-      },
-      "ip_strength": {
-        "score": 4,
-        "reason": "While the underlying quantum optical physics is sophisticated, the innovation resides in fundamental academic research rather than a clear, industrial-grade IP architecture. The transition from theoretical waveguide polariton phenomena to a proprietary, defensible commercial device remains highly speculative and currently lacks identifiable novel structural claims."
-      }
-    },
-    "pi": "Ronen Rapaport",
-    "pi_full_name": "Ronen Rapaport",
-    "pi_email": "",
-    "pi_affiliation": "Racah Institute of Physics, The Hebrew University of Jerusalem, Racah Institute of Physics, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel, Jerusalem, 9190501, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "The paper focuses on a physical phenomenon (waveguide dipolar polaritons) without identifying a specific molecule or target, linking it to any disease, or describing a biochemical assay suitable for HTS.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
@@ -13454,6 +13339,64 @@
     "hts_score": 1,
     "hts_reason": "This paper is a clinical/psychological study on behavioral therapy and does not identify a specific molecular target, biochemical disease mechanism, or a high-throughput biological assay.",
     "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43138636",
+    "title": "Hyperbaric Oxygen as Third-Line Treatment for Sudden Sensorineural Hearing Loss After Failed Steroid Therapy.",
+    "authors": [
+      "Tarnovsky Yehuda",
+      "Orr Israeli",
+      "Shai Wolf",
+      "Eyal Avraham",
+      "Riki Salem",
+      "Jean-Yves Sichel",
+      "Ronen Perez",
+      "Chanan Shaul"
+    ],
+    "journal": "Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology",
+    "date": "2026 Dec 4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138636/",
+    "source": "PubMed",
+    "score": 19,
+    "summary": "Researchers found that hyperbaric oxygen therapy can significantly improve hearing recovery in patients with sudden sensorineural hearing loss who did not respond to standard steroid treatments. The study validates a sequential treatment protocol where oxygen therapy serves as an effective third-line salvage option.",
+    "opportunity": "Opportunities exist for developing specialized, portable, or more accessible hyperbaric oxygen delivery systems optimized for otolaryngology clinics to reduce reliance on hospital-grade chambers.",
+    "fields": [
+      "Medical Device",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study examines HBOT for SSNHL, a well-known existing treatment; it applies it as a third-line therapy rather than introducing a new mechanism, molecule, or technology. The novelty is limited to a specific clinical sequencing protocol rather than a groundbreaking scientific discovery."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The paper evaluates a service-based clinical protocol using existing hardware (HBOT) rather than a protectable product or novel technology. There is no proprietary IP or scalable platform, limiting the opportunity to incremental clinical practice changes rather than high-growth commercial ventures."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The target market is a narrow sub-segment of a rare condition: only patients with SSNHL who have already failed two prior lines of therapy (third-line salvage). This severely restricts the addressable patient population."
+      },
+      "trl": {
+        "score": 9,
+        "reason": "The technology (HBOT) is already FDA-approved and available in clinical settings; this study focuses on optimizing a specific third-line clinical protocol for a defined patient population, representing near-market application."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "The paper describes the clinical application of an existing therapy (HBOT) for an existing condition; there is no novel device, drug, or proprietary method that is patentable or defensible."
+      }
+    },
+    "pi": "Chanan Shaul",
+    "pi_full_name": "Chanan Shaul",
+    "pi_email": "",
+    "pi_affiliation": "Department of Otolaryngology and Head and Neck Surgery, Shaare Zedek Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 23,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-07",
+    "hts_score": 2,
+    "hts_reason": "The paper discusses hyperbaric oxygen therapy, which is a treatment modality rather than a specific new molecule or target, and it does not describe a novel assay or method to test a target's effect. Only the disease link (sudden sensorineural hearing loss) is present, so fewer than two of the three required elements are satisfied.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_43112335",
@@ -14254,76 +14197,6 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
-    "id": "pubmed_43138783",
-    "title": "The epidemiology burden and management of inflammatory bowel diseases: a decade of insights from the epi-IIRN nationwide cohort.",
-    "authors": [
-      "Ohad Atia",
-      "Gili Focht",
-      "Chagit Friss",
-      "Adi Mendelovici-Tzvi",
-      "Elad Sinai",
-      "Amir Ben-Tov",
-      "Galia Zacay",
-      "Eran Matz",
-      "Shir Zekaria",
-      "Haggai Bar-Yoseph",
-      "Doron Schwartz",
-      "Rami Eliakim",
-      "Uri Kopylov",
-      "Shomron Ben-Horin",
-      "Henit Yanai",
-      "Yehuda Chowers",
-      "Iris Dotan",
-      "Dan Turner"
-    ],
-    "journal": "Journal of Crohn's & colitis",
-    "date": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138783/",
-    "source": "PubMed",
-    "score": 18,
-    "summary": "This research presents a decade of longitudinal data from a nationwide cohort to analyze the epidemiological patterns and management strategies for inflammatory bowel diseases. It provides deep insights into disease progression, patient demographics, and the effectiveness of current clinical interventions.",
-    "opportunity": "The longitudinal dataset offers significant value for developing precision medicine algorithms, targeted drug discovery pipelines, and specialized digital health monitoring tools for chronic GI conditions.",
-    "fields": [
-      "Clinical",
-      "Immunology",
-      "Software/AI",
-      "Diagnostics"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This is an epidemiological cohort study focused on tracking disease burden and management trends over a decade, which is descriptive in nature rather than a novel technological or scientific breakthrough. While valuable for public health insights, it represents incremental observational data rather than groundbreaking or platform-enabling innovation."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The paper provides epidemiological insights rather than a specific technology or therapeutic, offering limited direct commercial opportunities for product development or licensing."
-      },
-      "market_size": {
-        "score": 9,
-        "reason": "The study addresses inflammatory bowel diseases, a chronic condition with a substantial global prevalence and significant healthcare expenditures, indicating a large and valuable target market for diagnostics, therapeutics, and management solutions."
-      },
-      "trl": {
-        "score": 2,
-        "reason": "The study is an observational epidemiology analysis, which is early-stage research providing data rather than a developed technology or product, placing it at a low technology readiness level."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study is an observational epidemiology analysis with no novel technology or method that could be patented; it offers limited defensibility beyond standard data reporting."
-      }
-    },
-    "pi": "Dan Turner",
-    "pi_full_name": "Dan Turner",
-    "pi_email": "",
-    "pi_affiliation": "Juliet Keidan Institute of Pediatric Gastroenterology Hepatology and Nutrition, The Eisenberg R&D Authority, Shaare Zedek Medical Center, Jerusalem, Israel.; The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "This is an epidemiological cohort study focused on clinical data and patient outcomes rather than molecular target identification, assay development, or pharmacological intervention.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_43080589",
     "title": "Association between iatrogenic atrial septal shunt VTI and clinical outcomes after mitral transcatheter edge-to-edge repair.",
     "authors": [
@@ -14508,42 +14381,42 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43124632/",
     "source": "PubMed",
     "score": 18,
-    "summary": "The study develops a rapid computational approach (MRSF‑TDDFT) to simulate numerous reaction pathways of peroxy radicals, a key class of reactive intermediates in combustion and atmospheric chemistry. By enabling on‑the‑fly exploration of diverse reaction channels, the method offers a powerful tool for predicting reaction kinetics and mechanisms in complex chemical systems.",
-    "opportunity": "This high‑throughput simulation framework can accelerate the design of cleaner combustion processes and advanced materials by providing detailed mechanistic insights into radical‑mediated reactions.",
+    "summary": "Researchers have developed a new computational method using MRSF-TDDFT to simulate complex chemical reactions involving peroxy radicals in real-time. This approach allows for the simultaneous modeling of many different reaction pathways in medium-to-large molecular systems that were previously too difficult to calculate accurately.",
+    "opportunity": "This high-fidelity molecular dynamics method can be integrated into specialized simulation software to accelerate the discovery of new atmospheric chemicals, advanced materials, and complex reactive catalysts.",
     "fields": [
+      "Software/AI",
       "Materials",
-      "Clean Energy",
-      "Software/AI"
+      "Clean Energy"
     ],
     "score_breakdown": {
       "novelty": {
         "score": 6,
-        "reason": "The research provides a valuable incremental improvement in computational methodology by enabling efficient simulations of complex peroxy radical reaction networks, but it functions primarily as an refinement of existing TDDFT frameworks rather than a foundational paradigm shift. While technically sophisticated, its impact is largely constrained to the niche field of atmospheric and combustion chemistry modeling."
+        "reason": "The paper demonstrates significant methodological advancement by applying the relatively new MRSF-TDDFT method to complex atmospheric radical dynamics, but it serves more as a validation of a tool for specific chemical systems rather than a fundamental paradigm shift in computational physics."
       },
       "commercial_potential": {
         "score": 3,
-        "reason": "This paper focuses on fundamental computational chemistry methodology rather than a direct industrial application or scalable software product. While it contributes to the scientific toolkit for chemical simulation, it lacks the clear, market-ready IP or product-oriented framework required for high commercial potential in the near term."
+        "reason": "The work is a highly specialized methodological advancement in computational chemistry focused on atmospheric radical dynamics, which lacks a direct path to a standalone commercial product. While it enhances predictive modeling for environmental science, its commercial utility is limited to niche academic software or specialized R&D consulting rather than a scalable industrial platform."
       },
       "market_size": {
-        "score": 2,
-        "reason": "The research focuses on a specialized computational chemistry method for peroxy radical reactions, targeting a narrow academic and niche industrial niche; the addressable market is limited and not broadly commercializable."
+        "score": 3,
+        "reason": "The research is highly specialized fundamental science focused on atmospheric chemistry modeling, which lacks a direct, high-value commercial market or scalable industrial application. While scientifically significant for climate modeling, it does not address a large-scale, high-margin commercial demand."
       },
       "trl": {
-        "score": 3,
-        "reason": "The study presents a theoretical computational method for simulating reaction channels, which is still in the research and development phase and not yet validated or deployed in real-world applications."
+        "score": 2,
+        "reason": "The paper describes fundamental computational chemistry research focused on developing and validating a new quantum mechanical simulation method (MRSF-TDDFT). It is at the basic research stage, providing mechanistic insights into atmospheric chemistry rather than a deployable product or applied software tool."
       },
       "ip_strength": {
         "score": 4,
-        "reason": "The paper presents a computational method (MRSF-TDDFT) for simulating reaction channels, which is a theoretical algorithm rather than a tangible product or process; while such methods can be patented, they often face challenges in proving novelty and non-obviousness, and the work appears more academic than platform‑enabling, yielding moderate defensibility."
+        "reason": "The work describes a computational methodology and its application to atmospheric chemistry, which is inherently difficult to patent as it pertains to mathematical algorithms and fundamental scientific observations. While the MRSF-TDDFT method represents a technical advancement in simulation accuracy, its defensibility is limited to software copyright or trade secrets rather than strong, broad-utility molecular IP."
       }
     },
     "pi": "R Benny Gerber",
     "pi_full_name": "R Benny Gerber",
     "pi_email": "",
     "pi_affiliation": "The Fritz Haber Research Center for Molecular Dynamics, Institute of Chemistry, The Hebrew University of Jerusalem, Jerusalem91904, Israel.; Department of Chemistry, University of California, Irvine, California92697, United States.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 18,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
     "added_date": "2026-12-07",
     "hts_score": 2,
     "hts_reason": "The paper focuses on computational simulations of peroxy radical reaction channels, identifying no specific new molecule or target relevant to a disease, and it does not describe a testable assay or method for screening.",
@@ -15385,6 +15258,134 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43145506",
+    "title": "Predicting Pediatric Acute Mastoiditis Complications: Lab Tests and Machine Learning in 597 Children.",
+    "authors": [
+      "Talia Yeshua",
+      "Ayalon Hadar",
+      "Chanan Shaul",
+      "Jean Yves Sichel",
+      "Pierre Attal",
+      "Yehuda Schwarz"
+    ],
+    "journal": "The Laryngoscope",
+    "date": "2026-12-06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145506/",
+    "source": "PubMed",
+    "score": 16,
+    "summary": "Researchers developed a machine learning model to predict which children with acute mastoiditis will require surgery based on initial admission data and biomarkers. The goal is to reduce unnecessary CT scans in pediatric patients by accurately identifying high-risk cases early.",
+    "opportunity": "Development of a clinical decision support (CDS) software tool for pediatric emergency departments to optimize triage and reduce radiation exposure from diagnostic imaging.",
+    "fields": [
+      "Diagnostics",
+      "Software/AI",
+      "Imaging",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study applies standard machine learning and multivariable analysis to well-known biomarkers (like CRP) for a specific clinical indication, representing an incremental application of existing methods rather than a groundbreaking scientific or technical innovation."
+      },
+      "commercial_potential": {
+        "score": 4,
+        "reason": "The study describes a clinical decision support tool using standard lab tests (CRP) and ML, which has clear utility but low protectability and high competition from existing clinical protocols."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The target market is a niche pediatric sub-specialty (Acute Mastoiditis) with low incidence, limiting the total addressable demand compared to broader diagnostic platforms."
+      },
+      "trl": {
+        "score": 4,
+        "reason": "The study is a retrospective analysis using historical data to develop a predictive model, placing it at the proof-of-concept stage. It requires prospective clinical validation and integration into a clinical workflow before it can be considered near-market."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The innovation is a predictive model based on standard clinical lab tests and retrospective data, which is generally considered non-patentable and easily replicable by any clinician with a similar dataset."
+      }
+    },
+    "pi": "Yehuda Schwarz",
+    "pi_full_name": "Yehuda Schwarz",
+    "pi_email": "",
+    "pi_affiliation": "Department of Otolaryngology-Head and Neck Surgery, Shaare Zedek Medical Center, Affiliated With the Hebrew University Medical School, Jerusalem, Israel.; Department of Otolaryngology-Head and Neck Surgery, Samson Assuta Ashdod University Hospital, Ben Gurion University Faculty of Health Sciences, Ashdod, Israel.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 20,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it focuses on clinical prediction using lab tests and machine learning, lacking a defined assay for a molecular target.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
+    "id": "pubmed_43138783",
+    "title": "The epidemiology burden and management of inflammatory bowel diseases: a decade of insights from the epi-IIRN nationwide cohort.",
+    "authors": [
+      "Ohad Atia",
+      "Gili Focht",
+      "Chagit Friss",
+      "Adi Mendelovici-Tzvi",
+      "Elad Sinai",
+      "Amir Ben-Tov",
+      "Galia Zacay",
+      "Eran Matz",
+      "Shir Zekaria",
+      "Haggai Bar-Yoseph",
+      "Doron Schwartz",
+      "Rami Eliakim",
+      "Uri Kopylov",
+      "Shomron Ben-Horin",
+      "Henit Yanai",
+      "Yehuda Chowers",
+      "Iris Dotan",
+      "Dan Turner"
+    ],
+    "journal": "Journal of Crohn's & colitis",
+    "date": "2026 Dec 4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138783/",
+    "source": "PubMed",
+    "score": 16,
+    "summary": "Researchers analyzed a decade of nationwide Israeli data to track the rising prevalence, treatment patterns, and clinical outcomes of Inflammatory Bowel Disease (IBD). The study highlights a significant increase in IBD cases and demonstrates that earlier biologic intervention improves long-term outcomes for Crohn's disease patients.",
+    "opportunity": "The high-quality, longitudinal real-world evidence (RWE) dataset provides a foundation for developing predictive AI models for disease progression and optimizing personalized biologic treatment protocols.",
+    "fields": [
+      "Clinical",
+      "Software/AI",
+      "Immunology",
+      "Genomics"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "This is a longitudinal epidemiological cohort study providing descriptive data and trend analysis rather than introducing a new biological mechanism, therapeutic modality, or technological platform. While the scale and depth of the dataset are high-value for clinical practice, the work represents incremental observational science rather than groundbreaking scientific innovation."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "This is an epidemiological cohort study providing longitudinal population health insights rather than a novel therapeutic, diagnostic, or platform technology. While the data is valuable for market sizing and real-world evidence, it does not represent a direct product or licensable deep-tech asset."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "The paper highlights a rapidly expanding and significant disease burden in IBD, showing prevalence rates that have doubled in a decade, which indicates a growing and high-value therapeutic market. However, the specific data focus is limited to a single national cohort (Israel), which characterizes a large segment of a global market rather than defining the total addressable market (TAM) for a new technology."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is an epidemiological observational study providing population-level insights rather than the development of a new medical device, therapeutic, or diagnostic technology. While the data is clinically relevant for public health strategy, it does not represent a technological product moving through the TRL pipeline."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "The paper describes an epidemiological cohort study providing observational data; it contains no novel composition of matter, device, or proprietary method that would be patentable or defensible as IP."
+      }
+    },
+    "pi": "Dan Turner",
+    "pi_full_name": "Dan Turner",
+    "pi_email": "",
+    "pi_affiliation": "Juliet Keidan Institute of Pediatric Gastroenterology Hepatology and Nutrition, The Eisenberg R&D Authority, Shaare Zedek Medical Center, Jerusalem, Israel.; The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 18,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "This is an epidemiological cohort study focused on clinical data and patient outcomes rather than molecular target identification, assay development, or pharmacological intervention.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43073533",
     "title": "Gene therapy for developmental and epileptic encephalopathies: a mechanism-driven framework for therapeutic design.",
     "authors": [
@@ -15829,62 +15830,6 @@
     "added_date": "2026-12-07",
     "hts_score": 1,
     "hts_reason": "The paper discusses delirium risk factors and mortality but does not identify a specific new molecule or target, nor link it to a disease in a mechanistic way, and it provides no assay or method for testing a target's effect.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43134077",
-    "title": "From Access to Action: Patients' Experiences of Obtaining Raw Genomic Data for Themselves or Their Offspring in Clinical Care.",
-    "authors": [
-      "Israelashvili Hallel",
-      "Weissman Sarah",
-      "Mor Shaked Hagar",
-      "Shkedi-Rafid Shiri"
-    ],
-    "journal": "Journal of genetic counseling",
-    "date": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43134077/",
-    "source": "PubMed",
-    "score": 15,
-    "summary": "The study explores how patients navigate the process of acquiring their raw genomic data for personal or familial use within clinical settings. It highlights barriers, motivations, and the implications of patient-driven data access for healthcare decision-making.",
-    "opportunity": "Develop a secure, user-friendly platform that streamlines patient access to raw genomic data and integrates actionable insights for clinicians and patients alike.",
-    "fields": [
-      "Genomics",
-      "Diagnostics",
-      "Software/AI",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The study focuses on patient experiences and qualitative outcomes of data access, which is a descriptive sociological/clinical observation rather than a groundbreaking scientific or technical innovation."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The study focuses on patient experiences and access to raw genomic data, which is more of a policy/ethical research area with limited direct product or licensing opportunities."
-      },
-      "market_size": {
-        "score": 3,
-        "reason": "The paper focuses on qualitative patient experiences regarding data access, which is a niche psychosocial study rather than a scalable product or platform targeting a large addressable market."
-      },
-      "trl": {
-        "score": 4,
-        "reason": "The study describes a clinical research process and patient experiences, indicating laboratory or early clinical investigation (TRL 3–4), but it does not present a near‑market product or platform ready for commercialization."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study focuses on patient experiences and data access, not on a novel technology or method, so it offers minimal patentable or defensible IP value."
-      }
-    },
-    "pi": "Shkedi-Rafid Shiri",
-    "pi_full_name": "Shkedi-Rafid Shiri",
-    "pi_email": "",
-    "pi_affiliation": "Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.; Department of Genetics, Hadassah Medical Center, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "The article focuses on patient experiences with accessing raw genomic data and does not identify a specific new molecule or target, link it to a particular disease, nor describe a testable assay.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
@@ -17280,59 +17225,6 @@
     "hts_score": 2,
     "hts_reason": "The paper describes an epidemiological association between nicotine dependence and age-related macular degeneration using electronic health records, which lacks a specific molecular target and a testable biochemical or cellular assay for high-throughput screening.",
     "hts_eval_model": "gemma-4-26b-a4b-it"
-  },
-  {
-    "id": "pubmed_43127772",
-    "title": "Difficulties in Temporal Judgments in ASC: Task or Stimulus Related?",
-    "authors": [
-      "Keren Kasten",
-      "Merav Ahissar"
-    ],
-    "journal": "Autism research : official journal of the International Society for Autism Research",
-    "date": "2026-12-02",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43127772/",
-    "source": "PubMed",
-    "score": 12,
-    "summary": "This research investigates whether temporal processing deficits in individuals with Autism Spectrum Conditions (ASC) are driven by the specific task requirements or the inherent nature of the stimuli used. By isolating these variables, the study clarifies the underlying neurobiological mechanisms responsible for how individuals with ASC perceive and process time.",
-    "opportunity": "The findings could inform the development of precision digital phenotyping tools and software-based therapeutic interventions designed to improve cognitive and social outcomes for neurodivergent populations.",
-    "fields": [
-      "Software/AI",
-      "Neuroscience",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 4,
-        "reason": "The paper appears to address a specific behavioral phenomenon (temporal judgments in ASC) without indicating a fundamentally new theory, method, or technology, suggesting modest novelty relative to existing literature."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "This paper addresses a fundamental cognitive science question regarding temporal perception in autism, which lacks a clear pathway to a commercial product, service, or IP-protected intervention. It is highly theoretical and lacks the translational framework necessary for clinical or industrial application."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "The paper appears to be a basic research study on temporal judgments in a specific context, with no clear indication of a large or commercially relevant market."
-      },
-      "trl": {
-        "score": 3,
-        "reason": "The paper appears to be basic research on temporal judgments, likely conducted in a controlled laboratory setting without evidence of prototype development or market testing, placing it at an early TRL stage."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper focuses on basic cognitive psychology research regarding temporal judgment in ASC (Autism Spectrum Conditions) and lacks any novel technical, hardware, or therapeutic innovation that could be subject to intellectual property protection. The findings describe behavioral observations rather than a patentable process, composition, or device."
-      }
-    },
-    "pi": "Merav Ahissar",
-    "pi_full_name": "Merav Ahissar",
-    "pi_email": "",
-    "pi_affiliation": "The Edmond and Lily Safra Center for Brain Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel.; Department of Psychology, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-07",
-    "hts_score": 1,
-    "hts_reason": "This paper is a behavioral study focusing on cognitive processing in Autism Spectrum Conditions and lacks a molecular target, disease-linked drug target, or an HTS-compatible biological assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43117054",
@@ -18749,6 +18641,116 @@
     "hts_score": 1,
     "hts_reason": "The abstract is missing and the title is generic; no specific molecule, disease link, or assay is identified.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
+    "id": "pubmed_43134077",
+    "title": "From Access to Action: Patients' Experiences of Obtaining Raw Genomic Data for Themselves or Their Offspring in Clinical Care.",
+    "authors": [
+      "Israelashvili Hallel",
+      "Weissman Sarah",
+      "Mor Shaked Hagar",
+      "Shkedi-Rafid Shiri"
+    ],
+    "journal": "Journal of genetic counseling",
+    "date": "2026 Dec 4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134077/",
+    "source": "PubMed",
+    "score": 10,
+    "summary": "This study examines the experiences of patients who requested raw genomic data, finding that while motivation for ownership is high, most lack the expertise to act on it. The results highlight a significant gap between the availability of raw genetic data and the ability of patients to interpret it meaningfully.",
+    "opportunity": "There is a clear market gap for AI-driven, patient-facing interpretation tools that translate raw genomic files into actionable health insights without requiring deep bioinformatics expertise.",
+    "fields": [
+      "Genomics",
+      "Software/AI",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study is a small-scale qualitative analysis of patient experiences, which provides incremental social insight rather than scientific, technical, or platform-level innovation. It does not introduce new methodologies, technologies, or groundbreaking findings that advance the state of the art in genomics."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a qualitative behavioral study on patient perspectives rather than a technical or clinical innovation. It provides sociological insight but does not offer a protectable technology, product, or scalable service."
+      },
+      "market_size": {
+        "score": 2,
+        "reason": "The paper is a small-scale qualitative study on patient psychology and data access, providing no evidence of a scalable commercial product, addressable market, or industrial application."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is a qualitative sociological study exploring patient perceptions and experiences rather than a technical or clinical innovation. It provides foundational behavioral insights but does not develop a product, tool, or protocol ready for commercial or clinical deployment."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a qualitative social science study based on patient interviews; it describes human experiences and does not contain any novel technology, process, or composition that is patentable or defensible."
+      }
+    },
+    "pi": "Shkedi-Rafid Shiri",
+    "pi_full_name": "Shkedi-Rafid Shiri",
+    "pi_email": "",
+    "pi_affiliation": "Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.; Department of Genetics, Hadassah Medical Center, Jerusalem, Israel.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 15,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "The article focuses on patient experiences with accessing raw genomic data and does not identify a specific new molecule or target, link it to a particular disease, nor describe a testable assay.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
+    "id": "pubmed_43127772",
+    "title": "Difficulties in Temporal Judgments in ASC: Task or Stimulus Related?",
+    "authors": [
+      "Keren Kasten",
+      "Merav Ahissar"
+    ],
+    "journal": "Autism research : official journal of the International Society for Autism Research",
+    "date": "2026-12-02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127772/",
+    "source": "PubMed",
+    "score": 10,
+    "summary": "This study investigates why research results on temporal perception in autism vary, finding that difficulties arise specifically during tasks requiring probability updating and target verification. It demonstrates that individuals with autism struggle with predictive temporal cues when tasks are uncertain rather than predictable.",
+    "opportunity": "The findings could inform the development of specialized digital therapeutics or cognitive assessment software designed to accurately measure and train executive functions in neurodivergent populations.",
+    "fields": [
+      "Neuroscience",
+      "Software/AI",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The research is an incremental refinement of existing literature aimed at resolving conflicting empirical findings through a methodological dissociation. While it provides useful nuance to the field of neurodevelopmental assessment, it does not introduce a new scientific paradigm or a groundbreaking technical innovation."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "The paper is a fundamental cognitive psychology study focused on mechanism elucidation rather than product development. It lacks a clear path to a diagnostic tool, therapeutic intervention, or licensable technology."
+      },
+      "market_size": {
+        "score": 2,
+        "reason": "This is a basic cognitive psychology study focused on mechanism elucidation rather than a therapeutic or diagnostic tool; it identifies a behavioral difference but does not propose a scalable product or addressable market."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is basic mechanistic research aimed at understanding cognitive processing in ASC; it is purely academic/exploratory and lacks a specific prototype, therapeutic tool, or pathway to commercial application."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a basic cognitive psychology study exploring behavioral differences in temporal judgment; it describes an observation rather than a patentable invention, drug, or device."
+      }
+    },
+    "pi": "Merav Ahissar",
+    "pi_full_name": "Merav Ahissar",
+    "pi_email": "",
+    "pi_affiliation": "The Edmond and Lily Safra Center for Brain Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel.; Department of Psychology, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 12,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-07",
+    "hts_score": 1,
+    "hts_reason": "This paper is a behavioral study focusing on cognitive processing in Autism Spectrum Conditions and lacks a molecular target, disease-linked drug target, or an HTS-compatible biological assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43030822",
