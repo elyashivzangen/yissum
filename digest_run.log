@@ -2,70 +2,74 @@
 =======================================================
 Branch: All Branches
 Loading top papers from Google Sheet...
-  Sheet response: 200, 1162360 bytes
-  Cutoff date: 2026-11-30  (DIGEST_WINDOW=7 days)
-  Rows: 369 total, 343 excluded, 26 kept.
-  Sample pub date values: ['2026-12-07', '2026-12-06', '2026 Dec 5']
-  26 candidates in window.
-  5 HUJI-primary paper(s) selected (high-potential).
+  Sheet response: 200, 1273902 bytes
+  Cutoff date: 2026-12-08  (DIGEST_WINDOW=7 days)
+  Rows: 402 total, 385 excluded, 17 kept.
+  Sample pub date values: ['2026-12-14', '2026-12-14', '2026 Dec 12']
+  17 candidates in window.
+  6 HUJI-primary paper(s) selected (high-potential).
 Asking Gemini to curate the digest...
   Trying model: gemini-2.5-flash (attempt 1/2)
   Success with: gemini-2.5-flash
-  Gemini selected 5 papers.
-  Executive summary: This week's dossier highlights high-impact innovations from Hebrew University spanning digital health, precision oncolog...
+  Gemini selected 6 papers.
+  Executive summary: This week's digest highlights standout Hebrew University innovations spanning AgriTech, therapeutics, and digital health...
 Generating HTML + PDF reports...
-  HTML written: digests/HUJI_digest_2026_W50.html  (65 KB)
-  PDF written:  digests/HUJI_digest_2026_W50.pdf  (59 KB)
+  HTML written: digests/HUJI_digest_2026_W51.html  (70 KB)
+  PDF written:  digests/HUJI_digest_2026_W51.pdf  (62 KB)
 
 =======================================================
 Branch: Healthcare
 Loading top papers from Google Sheet...
-  Sheet response: 200, 1162360 bytes
-  Cutoff date: 2026-11-30  (DIGEST_WINDOW=7 days)
-  Rows: 369 total, 347 excluded, 22 kept.
-  Sample pub date values: ['2026-12-06', '2026 Dec 5', '2026 Dec 5']
-  22 candidates in window.
+  Sheet response: 200, 1273902 bytes
+  Cutoff date: 2026-12-08  (DIGEST_WINDOW=7 days)
+  Rows: 402 total, 388 excluded, 14 kept.
+  Sample pub date values: ['2026-12-14', '2026-12-14', '2026 Dec 12']
+  14 candidates in window.
   5 HUJI-primary paper(s) selected (high-potential).
 Asking Gemini to curate the digest...
   Trying model: gemini-2.5-flash (attempt 1/2)
   Success with: gemini-2.5-flash
   Gemini selected 5 papers.
-  Executive summary: This week's technology-transfer digest features five high-potential innovations from Hebrew University spanning digital ...
+  Executive summary: This week's digest highlights Hebrew University's most commercially viable translational research, spanning breakthrough...
 Generating HTML + PDF reports...
-  HTML written: digests/HUJI_digest_2026_W50_Healthcare.html  (65 KB)
-  PDF written:  digests/HUJI_digest_2026_W50_Healthcare.pdf  (59 KB)
+  HTML written: digests/HUJI_digest_2026_W51_Healthcare.html  (65 KB)
+  PDF written:  digests/HUJI_digest_2026_W51_Healthcare.pdf  (59 KB)
 
 =======================================================
 Branch: Agriculture & Food
 Loading top papers from Google Sheet...
-  Sheet response: 200, 1162360 bytes
-  Cutoff date: 2026-11-30  (DIGEST_WINDOW=7 days)
-  Rows: 369 total, 369 excluded, 0 kept.
-  0 candidates in window.
-  No HUJI-primary papers for Agriculture & Food — writing an empty report.
-  Gemini selected 0 papers.
-  Executive summary: ...
+  Sheet response: 200, 1273902 bytes
+  Cutoff date: 2026-12-08  (DIGEST_WINDOW=7 days)
+  Rows: 402 total, 401 excluded, 1 kept.
+  Sample pub date values: ['2026 Dec 9']
+  1 candidates in window.
+  1 HUJI-primary paper(s) selected (high-potential).
+Asking Gemini to curate the digest...
+  Trying model: gemini-2.5-flash (attempt 1/2)
+  Success with: gemini-2.5-flash
+  Gemini selected 1 papers.
+  Executive summary: This week's tech-transfer digest highlights a breakthrough in AgriTech and FoodTech addressing the critical economic and...
 Generating HTML + PDF reports...
-  HTML written: digests/HUJI_digest_2026_W50_Agriculture_Food.html  (39 KB)
-  PDF written:  digests/HUJI_digest_2026_W50_Agriculture_Food.pdf  (42 KB)
+  HTML written: digests/HUJI_digest_2026_W51_Agriculture_Food.html  (45 KB)
+  PDF written:  digests/HUJI_digest_2026_W51_Agriculture_Food.pdf  (45 KB)
 
 =======================================================
 Branch: Exact & Social Sciences
 Loading top papers from Google Sheet...
-  Sheet response: 200, 1162360 bytes
-  Cutoff date: 2026-11-30  (DIGEST_WINDOW=7 days)
-  Rows: 369 total, 365 excluded, 4 kept.
-  Sample pub date values: ['2026-12-07', '2026 Dec 4', '2026-12-03']
-  4 candidates in window.
-  2 HUJI-primary paper(s) selected (high-potential).
+  Sheet response: 200, 1273902 bytes
+  Cutoff date: 2026-12-08  (DIGEST_WINDOW=7 days)
+  Rows: 402 total, 400 excluded, 2 kept.
+  Sample pub date values: ['2026 Dec 9', '2026-12-09']
+  2 candidates in window.
+  1 HUJI-primary paper(s) selected (FALLBACK — no high-potential).
 Asking Gemini to curate the digest...
   Trying model: gemini-2.5-flash (attempt 1/2)
   Success with: gemini-2.5-flash
-  Gemini selected 2 papers.
-  Executive summary: This week's digest highlights cutting-edge Hebrew University innovations bridging fundamental quantum physics and next-g...
+  Gemini selected 1 papers.
+  Executive summary: This week's technology-transfer digest features a high-impact clinical software innovation from the Hebrew University of...
 Generating HTML + PDF reports...
-  HTML written: digests/HUJI_digest_2026_W50_Exact_Social_Sciences.html  (50 KB)
-  PDF written:  digests/HUJI_digest_2026_W50_Exact_Social_Sciences.pdf  (49 KB)
+  HTML written: digests/HUJI_digest_2026_W51_Exact_Social_Sciences.html  (45 KB)
+  PDF written:  digests/HUJI_digest_2026_W51_Exact_Social_Sciences.pdf  (46 KB)
 
 All digests done.
 
