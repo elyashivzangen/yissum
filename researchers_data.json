@@ -16812,7 +16812,7 @@
     "pi_full_name": "Ronen Rapaport",
     "pi_email": "",
     "pi_affiliation": "Racah Institute of Physics, The Hebrew University of Jerusalem, Racah Institute of Physics, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel, Jerusalem, 9190501, Israel.",
-    "avg_score": 32.7,
+    "avg_score": 34.7,
     "max_hts_score": 1,
     "paper_count": 3,
     "description": "This researcher specializes in nanophotonics and quantum optics, focusing on the manipulation of light-matter interactions at the nanoscale. Their work centers on developing scalable, energy-efficient components for quantum computing and photonic circuits, such as high-speed optical transistors and single-photon sources. By integrating these systems with chip-based waveguides and antennas, they are bridging the gap between fundamental laboratory physics and practical, room-temperature photonic architectures.",
@@ -16927,40 +16927,40 @@
         "date": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38166209/",
         "journal": "Nano letters",
-        "score": 26,
-        "summary": "Researchers have developed a room-temperature, fiber-coupled single-photon source that uses a nanostructured bullseye antenna to direct light efficiently into optical fibers. This design allows for high-performance quantum light emission without the need for complex cooling systems or bulky external collection optics.",
-        "opportunity": "This architecture significantly lowers the barrier for integrating quantum photonics into portable, chip-scale devices for sensing, secure communications, and high-resolution imaging.",
+        "score": 32,
+        "summary": "Researchers have developed a way to create single-photon sources that work at room temperature and can be easily connected to optical fibers. By using tiny antennas and specific nano-emitters, they can direct light efficiently without needing complex external lenses.",
+        "opportunity": "This technology enables the scalable manufacturing of chip-integrated quantum light sources for next-generation quantum computing and secure communication networks.",
         "abstract": "We demonstrate an important step toward on-chip integration of single-photon sources at room temperature. Excellent photon directionality is achieved with a hybrid metal-dielectric bullseye antenna, while back-excitation is permitted by placement of the emitter in a subwavelength hole positioned at its center. The unique design enables a direct back-excitation and very efficient front coupling of emission either to a low numerical aperture (NA) optics or directly to an optical fiber. To show the versatility of the concept, we fabricate devices containing either a colloidal quantum dot or a nanodiamond containing silicon-vacancy centers, which are accurately positioned using two different nanopositioning methods. Both of these back-excited devices display front collection efficiencies of ∼70% at NAs as low as 0.5. The combination of back-excitation with forward directionality enables direct coupling of the emitted photons into a proximal optical fiber without any coupling optics, thereby facilitating and simplifying future integration.",
         "fields": [
           "Quantum",
-          "Imaging",
-          "Diagnostics"
+          "Materials",
+          "Other"
         ],
         "score_breakdown": {
           "novelty": {
             "score": 7,
-            "reason": "The research introduces a highly practical and clever engineering architecture for fiber-integrated photonics that significantly reduces the complexity of coupling, though it utilizes well-characterized emitter materials rather than discovering entirely new quantum phenomena. Its strength lies in its immediate industrial translatability for scalable quantum communication hardware rather than fundamental scientific paradigm shifting."
+            "reason": "The research presents a highly effective engineering solution for integrating diverse single-photon emitters into fiber-coupled architectures via a hybrid bullseye antenna design. While the specific combination of back-excitation and directionality is a significant architectural advancement for on-chip integration, it builds upon established plasmonic antenna principles rather than introducing a fundamentally new physical phenomenon."
           },
           "commercial_potential": {
-            "score": 6,
-            "reason": "While the technology solves a critical integration bottleneck for quantum communications and sensing, it remains at the component-level prototype stage with significant manufacturing scalability and stability challenges to overcome before reaching commercial viability."
+            "score": 7,
+            "reason": "The research presents a strong platform-enabling technology for quantum communication and computing by simplifying fiber coupling, which addresses a major bottleneck in scalable photonic integration. However, the reliance on hybrid nanoantennas and complex positioning methods poses significant manufacturing scalability and yield challenges for mass-market commercialization."
           },
           "market_size": {
-            "score": 4,
-            "reason": "While single-photon sources are foundational for quantum communications and sensing, this paper describes a highly specialized hardware component for integration rather than a large-scale commercial market. The addressable demand remains constrained to the niche segment of quantum photonics R&D and early-stage experimental infrastructure."
+            "score": 7,
+            "reason": "The technology addresses the critical bottleneck of scalable single-photon integration for quantum computing and secure communications, representing a massive multi-billion dollar future market. However, the specific focus on component-level hardware (antennas and emitters) places it in a high-value niche of the broader quantum infrastructure stack rather than a massive end-user market."
           },
           "trl": {
-            "score": 3,
-            "reason": "The paper demonstrates a proof-of-concept for integrating quantum emitters with nanophotonic structures, but it remains at an early laboratory stage requiring significant advancements in manufacturing scalability, device reliability, and system-level packaging before commercial deployment."
+            "score": 4,
+            "reason": "The work demonstrates a successful proof-of-concept for a hybrid nanoantenna architecture in a lab setting, but it remains at the fundamental component level without integration into a functional end-user system or scalable manufacturing process."
           },
           "ip_strength": {
-            "score": 6,
-            "reason": "The innovation utilizes specific nanostructuring and integration architectures that are potentially patentable, but the reliance on standard colloidal quantum dots and SiV centers limits the 'composition of matter' defensibility, making the IP value largely dependent on the specific geometric design of the antenna."
+            "score": 7,
+            "reason": "The hybrid metal-dielectric bullseye antenna design and the specific subwavelength hole geometry for back-excitation offer strong potential for structural patentability. However, the reliance on widely studied emitters like colloidal quantum dots and SiV centers may limit the breadth of the IP moat compared to a novel material discovery."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 26,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "Racah Institute of Physics, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.; The Center for Nanoscience and Nanotechnology, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
         "pi_email": "",
         "hts_score": 1,
@@ -17300,7 +17300,7 @@
     "pi_full_name": "Sharon Schlesinger",
     "pi_email": "sharon.shle@mail.huji.ac.il",
     "pi_affiliation": "Department of Animal Sciences, The Robert H. Smith Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, Rehovot, Israel. sharon.shle@mail.huji.ac.il.",
-    "avg_score": 26.0,
+    "avg_score": 25.8,
     "max_hts_score": 5,
     "paper_count": 5,
     "description": "This researcher specializes in stem cell biology and tissue engineering, with a primary focus on developing scalable platforms for the cultivated meat industry. Their work integrates bio-material science—using plant-derived scaffolds like cellulose and Aloe vera—with cellular reprogramming and epigenetic regulation to optimize cell growth, differentiation, and cost-efficiency. Additionally, they explore fundamental epigenetic mechanisms, such as chromatin remodeling and cellular stress memory, to enhance the stability and functional identity of stem cells.",
@@ -17512,9 +17512,9 @@
         "date": "2027",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43160974/",
         "journal": "Food research international (Ottawa, Ont.)",
-        "score": 36,
-        "summary": "Hebrew University researchers have developed a platform using engineered bovine mesenchymal stem cells to optimize the production of cultivated meat. This technology aims to overcome traditional scalability and cost barriers by improving cell growth and differentiation efficiency for the food industry.",
-        "opportunity": "The platform offers a high-value licensing or platform-as-a-service opportunity for cultivated meat companies looking to reduce production costs through optimized cell lines.",
+        "score": 35,
+        "summary": "Researchers have developed an immortalized bovine stem cell line from umbilical cord tissue that can grow indefinitely without losing its essential characteristics. By adding a genetic switch, they also enabled these cells to transform into both fat and muscle cells, solving a major hurdle in lab-grown meat production.",
+        "opportunity": "This platform provides a scalable, genetically stable cell source essential for the industrial-scale manufacturing of high-quality cultivated meat products.",
         "abstract": "Cultivated meat production requires cell platforms that combine long-term proliferative stability with efficient differentiation and compatibility with scalable manufacturing workflows. Mesenchymal stem cells (MSCs) are attractive in this context because of their adipogenic potential and relative ease of isolation and expansion, but primary MSCs undergo replicative senescence and typically show limited myogenic competence. Here, we developed an engineered bovine Wharton's jelly-derived MSC platform designed to address these limitations. We evaluated bovine MSC lines generated using hTERT- or SV40 large T antigen-based immortalization. The WJ-hTERT line retained MSC marker expression, showed a more favorable chromosome-number distribution and DNA-content profile, and maintained robust neutral lipid accumulation following adipogenic induction, whereas the WJ-SV40 line showed substantial aneuploidy and reduced adipogenic differentiation. However, like most MSC-based systems, WJ-hTERT cells showed limited intrinsic myogenic competence under the tested conditions. To overcome this bottleneck, we introduced an inducible MYOD program into WJ-hTERT cells. Upon doxycycline induction and exposure to a reduced myogenic differentiation cocktail, the engineered cells showed enhanced myogenic differentiation, including localized multinucleated myotube formation, actin alignment, and induction of canonical myogenic markers. We further demonstrate that these cells are compatible with long-term 3D spheroid culture, enabling repeated weekly expansion cycles over more than 60 days, and can subsequently be transferred onto edible cellulose scaffolds for lineage-specific differentiation. On scaffolds, the cells supported both adipogenic remodeling and organized myogenic differentiation. In addition, preloading scaffolds with myogenic factors reduced the need for repeated growth factor supplementation during maturation, suggesting a route toward lower-cost differentiation workflows. Together, these results establish a proof-of-concept modular bovine MSC-based cultivated meat platform in which controlled immortalization, inducible myogenic programming, suspension-compatible expansion, and scaffold-guided tissue formation are each validated and interoperable at the module level.",
         "fields": [
           "AgriTech",
@@ -17523,29 +17523,29 @@
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 6,
-            "reason": "While the development of a bovine-specific mesenchymal stem cell platform is industrially relevant for the cultivated meat sector, it represents an incremental application of established mammalian cell engineering techniques rather than a fundamental scientific breakthrough. It provides a valuable technical tool, but follows a well-trodden path in stem cell biology and bioprocess optimization."
+            "score": 7,
+            "reason": "The research provides a significant engineering improvement by combining immortalization with inducible myogenic programming to solve specific biological bottlenecks in MSCs, though the individual components (hTERT and MYOD) are well-established in biotechnology."
           },
           "commercial_potential": {
-            "score": 9,
-            "reason": "Bovine mesenchymal stem cells are a direct, high-demand platform technology for the cultivated meat industry, addressing the critical commercial bottleneck of cost-effective cell line development and scaling. This approach is highly protectable through IP and has immediate relevance for industrial licensing to major food-tech companies."
+            "score": 8,
+            "reason": "The research addresses two critical, high-value bottlenecks in cultivated meat—immortalization for scalability and myogenic induction for texture—positioning it as a highly licensable platform technology. By moving beyond primary cells to an engineered cell line, it provides a clear path toward industrial-scale manufacturing."
           },
           "market_size": {
             "score": 9,
-            "reason": "The cultivated meat sector addresses a massive, multi-billion dollar global protein market, and a scalable mesenchymal stem cell platform offers the modularity needed to overcome the industry's primary bottleneck of cost-effective, large-scale biomass production."
+            "reason": "The technology targets the global cultivated meat market, which represents a multi-billion dollar addressable demand aimed at disrupting the massive traditional livestock and protein industries. By providing an engineered, immortalized cell platform, the work addresses the core scalability bottleneck required to capture significant market share in alternative proteins."
           },
           "trl": {
             "score": 4,
-            "reason": "While the development of bovine mesenchymal stem cell lines is a critical foundational step for cultivated meat, it remains at the bench-scale R&D stage focused on cell line characterization rather than scalable manufacturing or pilot-plant validation. It lacks the integrated bioprocess engineering and cost-reduction data required for near-market commercialization."
+            "reason": "The research is at the proof-of-concept stage, having successfully engineered an immortalized cell line with inducible differentiation, but it remains in a lab-based validation phase without testing in scalable bioreactor systems or complex food matrices."
           },
           "ip_strength": {
-            "score": 8,
-            "reason": "Engineering stable, bovine-specific mesenchymal stem cell lines provides a clear basis for composition-of-matter and method-of-use patents that create a high barrier to entry for competitors. The platform nature of this technology allows for broad claims covering cell line modifications that are essential for the commercial scalability of cultivated meat production."
+            "score": 7,
+            "reason": "The combination of specific immortalization (hTERT) with an inducible MYOD myogenic program creates a multi-layered, patentable cell engineering stack that addresses key industry bottlenecks. However, the reliance on established genetic tools like hTERT and MYOD may face freedom-to-operate challenges, slightly limiting absolute defensibility compared to novel, proprietary gene-editing tools."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 36,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "Department of Animal Sciences, The Robert H. Smith Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, Rehovot, 7610001, Israel.. Electronic address: sharon.shle@mail.huji.ac.il.",
         "pi_email": "sharon.shle@mail.huji.ac.il.",
         "hts_score": 2,
@@ -19840,7 +19840,7 @@
     "pi_full_name": "Michal Linial",
     "pi_email": "michall@mail.huji.ac.il.",
     "pi_affiliation": "Department of Biological Chemistry, Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "avg_score": 23.6,
+    "avg_score": 23.9,
     "max_hts_score": 9,
     "paper_count": 18,
     "description": "This researcher specializes in computational biology and genomic medicine, focusing on the intersection of machine learning and large-scale multi-omics data. Their work centers on identifying novel biomarkers and genetic mechanisms—such as micropeptides from non-coding RNAs and complex genomic rearrangements—to better understand cancer progression, neurodegenerative diseases, and viral immune evasion. By integrating AI, protein language models, and biobank-scale datasets, they aim to translate complex biological patterns into actionable insights for disease risk prediction and therapeutic target identification.",
@@ -20664,41 +20664,41 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43176656/",
         "journal": "Cells",
-        "score": 19,
-        "summary": "This research develops a transition-based computational method to identify specific long non-coding RNAs (lncRNAs) that act as biomarkers for breast cancer progression and molecular subtyping. By mapping gene expression shifts across clinical stages, the study provides a high-resolution framework for categorizing tumors based on their unique regulatory landscape.",
-        "opportunity": "This methodology can be commercialized as a precision diagnostics software platform that improves patient stratification and clinical decision-making by predicting breast cancer stage and subtype from genomic data.",
+        "score": 24,
+        "summary": "Researchers have identified specific long noncoding RNAs (lncRNAs) that act as markers for either the progression stage or the molecular subtype of breast cancer. This distinction allows for better differentiation between RNAs that track disease severity and those that define the specific biological type of the tumor.",
+        "opportunity": "The identification of stage-specific and subtype-specific lncRNA signatures provides a foundation for developing high-precision multi-stage liquid biopsies and targeted RNA-based therapeutics.",
         "abstract": "Long noncoding RNAs (lncRNAs) are poorly characterized, and it is unclear whether their expression in breast cancer (BC) tracks clinical stage, molecular subtype, or both. In 1067 TCGA-BRCA tumors, we ranked lncRNAs by expression differences between adjacent clinical-stage groups, in all tumors and within subtypes, and compared these transition-associated lncRNAs (Tr-lncRNAs) with those of 16 other cancer types. Most BC Tr-lncRNAs were specific to BC, and 87% of those ranked within subtypes were specific to one subtype. Thirty were shared between rankings, including the known BC lncRNAs DSCAM-AS1 and LINC00993; ST8SIA6-AS1 ranked in all tumors and in three subtypes, always higher in the later-stage group. In contrast, subtype differences were stable across stages: 90 lncRNAs discriminated subtype pairs in the same direction in at least two stages, and only two had a significant stage-by-subtype interaction. Among the 90, higher PCAT18 expression was associated with longer overall survival independently of clinical covariates and subtype, as validated in a second, population-based cohort (SCAN-B). Ribosome-profiling data support translation of short open reading frames in nine of these lncRNAs, with translation-initiation evidence for KCNMB2-AS1, RP11-191L9.4 and FEZF1-AS1. The transition-based framework thus distinguishes stage- from subtype-associated lncRNA expression and prioritizes understudied transcripts for functional study.",
         "fields": [
           "Diagnostics",
           "Genomics",
-          "Software/AI",
+          "Drug Discovery",
           "Clinical"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 3,
-            "reason": "The paper applies existing transition-based analysis methods to known lncRNA datasets, which represents incremental bioinformatic refinement rather than a fundamental scientific breakthrough or a novel platform technology. It lacks the transformative innovation required to achieve a high score in deep-tech investment terms."
+            "score": 5,
+            "reason": "The study applies a logical statistical framework (transition-based analysis) to existing TCGA datasets to disentangle stage vs. subtype variables, which is an incremental refinement of bioinformatic methodology rather than a groundbreaking discovery of new biological mechanisms. While it identifies specific lncRNA candidates like PCAT18, the core innovation is descriptive and observational rather than a paradigm-shifting technological or biological breakthrough."
           },
           "commercial_potential": {
-            "score": 4,
-            "reason": "While the identification of lncRNA signatures offers a foundation for potential diagnostic biomarkers, the study is purely analytical and lacks the experimental validation or clinical utility data required to demonstrate a clear path to a commercial product. The transition-based methodology remains in the domain of basic computational research rather than an actionable, protectable diagnostic platform."
+            "score": 5,
+            "reason": "The study identifies high-potential biomarkers for breast cancer staging and subtyping, which could serve as diagnostic or prognostic tools; however, the lack of a defined technological platform or therapeutic target limits its immediate commercial scalability."
           },
           "market_size": {
             "score": 7,
-            "reason": "The paper addresses the breast cancer diagnostics market, which is massive and high-value, but the research focuses on lncRNA biomarkers that are currently in an early exploratory stage compared to established liquid biopsy or genomics platforms."
+            "reason": "The research identifies highly specific lncRNA biomarkers for breast cancer staging and subtyping, targeting a massive oncology market with significant clinical utility for diagnostics and precision medicine. While the biological targets are promising, the market size is limited to the specific diagnostic niche of breast cancer rather than a broad-spectrum platform."
           },
           "trl": {
-            "score": 2,
-            "reason": "This study represents fundamental computational biology and biomarker discovery at an early, hypothesis-generating stage. It lacks the experimental validation, clinical data, or diagnostic device development required to move toward commercial application."
+            "score": 3,
+            "reason": "This is early-stage discovery research focused on biomarker identification and bioinformatic analysis of existing datasets. It provides foundational evidence for potential targets but lacks functional validation, prototype development, or clinical trial data required for higher TRL."
           },
           "ip_strength": {
-            "score": 3,
-            "reason": "The paper focuses on bioinformatics-based identification of biomarker signatures, which generally faces high hurdles for patentability due to natural law exclusions and difficulty in establishing non-obviousness. Without a novel experimental platform or unique composition of matter, these diagnostic signatures lack the robust, enforceable IP moat required for deep-tech investment."
+            "score": 4,
+            "reason": "The innovation relies on identifying specific lncRNA expression signatures from public datasets (TCGA), which offers limited defensibility against competitors using similar bioinformatic approaches. While certain biomarkers like PCAT18 show clinical relevance, the underlying discovery is primarily observational rather than a novel platform or a composition-of-matter invention."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 19,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "Department of Biological Chemistry, The Life Science Institute, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
         "pi_email": "",
         "hts_score": 3,

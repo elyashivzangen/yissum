@@ -73,43 +73,43 @@
   "date": "2026-12-14",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43182709/",
   "source": "PubMed",
-  "score": 28,
-  "summary": "Hebrew University researchers developed a long-acting glucagon analogue designed to treat severe cases of congenital hyperinsulinism in newborns. This therapeutic approach provides a more stable and effective blood glucose management solution for an underserved patient population with high unmet clinical needs.",
-  "opportunity": "This drug candidate presents a high-value orphan drug opportunity for pharmaceutical licensing or acquisition by companies specializing in neonatal endocrine and rare metabolic disorders.",
+  "score": 34,
+  "summary": "Researchers demonstrated that a long-acting glucagon analogue, efpegerglucagon, successfully stabilized blood sugar levels in an infant with severe congenital hyperinsulinism. The treatment significantly reduced the need for emergency glucose interventions and allowed for a substantial reduction in medical dependency.",
+  "opportunity": "There is a high-value orphan drug opportunity for long-acting peptide therapeutics targeting metabolic disorders where current standard-of-care treatments fail or necessitate invasive surgery.",
   "fields": [
-   "Clinical",
-   "Drug Discovery"
+   "Drug Discovery",
+   "Clinical"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
     "score": 7,
-    "reason": "The repurposing of long-acting glucagon analogues for neonatal hyperinsulinism represents a significant clinical innovation that addresses a high-unmet need with a clear path to regulatory approval. While highly valuable, it is an application-focused improvement on existing pharmacological classes rather than a fundamental breakthrough in molecular mechanism or platform technology."
+    "reason": "The research demonstrates the clinical utility of a novel, long-acting glucagon analogue in a high-unmet-need population, representing a significant evolution from short-acting glucagon. While the molecule itself is a specialized iteration of existing hormone classes, its application for once-weekly management of severe CHI represents a clinically impactful innovation."
    },
    "commercial_potential": {
     "score": 8,
-    "reason": "This intervention addresses a clear, high-unmet-need clinical indication (severe neonatal congenital hyperinsulinism) with a defined therapeutic modality, offering strong potential for orphan drug designation and rapid regulatory approval. The transition to a long-acting analogue suggests a significant improvement over existing standard-of-care, facilitating a high-value commercial pathway."
+    "reason": "The study demonstrates a clear clinical translation of a novel long-acting molecule (efpegerglucagon) to a high-unmet-need orphan disease, showing significant reduction in intensive care requirements. The once-weekly subcutaneous administration profile offers a strong competitive advantage over current standards of care, supporting high licensing or product development value."
    },
    "market_size": {
-    "score": 2,
-    "reason": "Congenital Hyperinsulinism is an ultra-rare orphan disease with a very small patient population, limiting the total addressable market size significantly. While clinically vital, the commercial scale is restricted to a niche pediatric indication with limited prospects for broader blockbuster expansion."
+    "score": 3,
+    "reason": "The target market is limited to a rare, neonatal orphan indication (congenital hyperinsulinism) with a very small patient population. While the clinical need is high, the total addressable market lacks the scale of broader metabolic or endocrine indications."
    },
    "trl": {
-    "score": 7,
-    "reason": "The study demonstrates clinical efficacy in a high-need patient population, indicating a move beyond fundamental discovery into clinical validation. However, as it involves a therapeutic intervention, it requires further regulatory navigation and manufacturing scale-up before reaching commercial market entry."
+    "score": 8,
+    "reason": "The technology has moved beyond preclinical models into human clinical application, demonstrating successful therapeutic efficacy in a patient with a specific genetic mutation. While presented as a case report rather than a large-scale trial, the administration of the drug in a real-world clinical setting indicates high readiness for further pivotal trials."
    },
    "ip_strength": {
-    "score": 4,
-    "reason": "The innovation involves an analogue of a well-characterized endogenous hormone, which typically faces significant challenges regarding patentability due to obviousness and limited composition-of-matter novelty. Without evidence of a unique, non-obvious structural modification or a proprietary delivery platform, the defensibility of this therapeutic approach remains low."
+    "score": 8,
+    "reason": "The innovation involves a 'novel, once-weekly, long-acting glucagon analogue,' implying a specific chemical entity or modified peptide sequence that is highly patentable and provides a significant pharmacological advantage over existing standards."
    }
   },
   "pi": "David H Zangen",
   "pi_full_name": "David H Zangen",
   "pi_email": "",
   "pi_affiliation": "Division of Pediatric Endocrinology, Hadassah Medical Center, Jerusalem, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "28",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 4,
   "hts_reason": "The paper identifies a specific molecule (glucagon analogue) and links it to a specific disease (neonatal congenital hyperinsulinism), but lacks a novel HTS-ready assay or target discovery component as it describes a therapeutic application of an existing class of molecules.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -132,9 +132,9 @@
   "date": "2026 Dec 12",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43180015/",
   "source": "PubMed",
-  "score": 29,
-  "summary": "Hebrew University researchers have identified the receptor ACKR3 as a key regulator of triglyceride accumulation in the liver by modulating CXCL12 signaling pathways. This mechanism suggests that targeting ACKR3 could effectively treat steatotic liver disease and associated metabolic complications.",
-  "opportunity": "The findings present a novel therapeutic target for drug development programs aimed at reversing non-alcoholic fatty liver disease (NAFLD) and metabolic syndrome.",
+  "score": 34,
+  "summary": "Researchers have identified a novel mechanism where the Ackr3 receptor regulates liver fat accumulation by modulating CXCL12 signaling. The study shows that manipulating this pathway can influence triglyceride storage and insulin signaling in models of metabolic dysfunction-associated steatotic liver disease (MASLD).",
+  "opportunity": "Targeting the Ackr3-CXCL12 signaling axis presents a novel pharmacological pathway for developing small molecule drugs to treat MASLD and metabolic syndrome.",
   "fields": [
    "Drug Discovery",
    "Clinical",
@@ -143,33 +143,33 @@
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 6,
-    "reason": "While characterizing ACKR3 as a regulator of hepatic lipid metabolism identifies a novel molecular target for steatotic liver disease, the approach remains largely incremental within the well-trodden field of chemokine signaling modulation. It provides a solid biological insight for potential therapeutic intervention, but lacks the disruptive platform-level novelty typically associated with higher scores."
+    "score": 7,
+    "reason": "The study identifies a novel regulatory mechanism where the decoy receptor ACK3 modulates CXCL12 signaling to drive lipid accumulation, representing a distinct departure from traditional inflammatory-centric views of steatosis. While the biological mechanism is a significant new target for MASLD, it builds upon known chemokine pathways rather than inventing an entirely new paradigm of metabolic regulation."
    },
    "commercial_potential": {
     "score": 7,
-    "reason": "Targeting ACKR3 in hepatic steatosis offers a clear therapeutic hypothesis for a high-prevalence disease, though the novelty of the target requires significant validation before it can be considered a de-risked clinical platform."
+    "reason": "The paper identifies a novel, druggable signaling axis (ACKR3/CXCL12) in a massive therapeutic market (MASLD), offering a clear target for small molecule or biologic development. However, the specific mechanism of 'modulating' the receptor to control lipid accumulation requires further validation to determine if it is a viable therapeutic window versus a secondary metabolic effect."
    },
    "market_size": {
-    "score": 9,
-    "reason": "Steatotic liver disease (NAFLD/MASLD) affects approximately 25-30% of the global adult population, representing one of the largest unmet clinical needs in metabolic health with multi-billion dollar market potential for effective therapeutic interventions."
+    "score": 10,
+    "reason": "The research targets Metabolic dysfunction-associated steatotic liver disease (MASLD), a massive global health epidemic with hundreds of millions of patients and a multi-billion dollar unmet medical need. Any therapeutic intervention addressing the fundamental mechanisms of hepatic triglyceride accumulation targets a premier, high-value blockbuster market."
    },
    "trl": {
     "score": 3,
-    "reason": "This is a basic research study identifying a novel molecular mechanism (ACKR3/CXCL12 signaling) in liver disease, which is in the early discovery/target validation phase rather than clinical development. It lacks evidence of a proprietary therapeutic modality, in vivo efficacy of a drug candidate, or a translational pipeline, placing it firmly at the laboratory discovery stage."
+    "reason": "The study is in the early discovery phase, utilizing mouse models and viral vectors to establish a biological mechanism rather than testing a drug candidate. It identifies a novel target (ACKR3/CXCL12) but lacks the preclinical development or pharmacological validation required for higher TRLs."
    },
    "ip_strength": {
-    "score": 4,
-    "reason": "The paper identifies a novel biological mechanism (ACKR3-CXCL12 signaling) for liver disease, but therapeutic targeting of G protein-coupled receptors typically faces significant freedom-to-operate hurdles given existing crowded IP landscapes. The lack of specific proprietary compositions or novel delivery modalities limits the immediate defensibility of the findings."
+    "score": 7,
+    "reason": "The identification of a novel regulatory mechanism involving the ACK3/CXCL12 axis provides a specific, druggable target for MASLD that is highly patentable. However, the current stage is mechanistic discovery, and the defensibility would depend on subsequent proof of small-molecule or biologic modulation efficacy."
    }
   },
   "pi": "Kfir Sharabi",
   "pi_full_name": "Kfir Sharabi",
   "pi_email": "kfir.sharabi@mail.huji.ac.il.",
   "pi_affiliation": "The Institute of Biochemistry, Food Science, and Nutrition, The Robert H. Smith Faculty of Agriculture, The Hebrew University of Jerusalem, Israel. Electronic address: kfir.sharabi@mail.huji.ac.il.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "29",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 9,
   "hts_reason": "The study identifies a specific target (ACKR3) linked to a clear disease context (steatotic liver disease) and involves a pathway (CXCL12/triglyceride accumulation) that is highly amenable to HTS assay development for receptor modulation.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -248,44 +248,44 @@
   "date": "2026 Dec 10",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43163545/",
   "source": "PubMed",
-  "score": 23,
-  "summary": "This paper explores the theoretical and practical boundaries of using artificial intelligence to simulate empathetic interactions in sensitive human contexts. It evaluates whether AI can effectively replicate emotional intelligence to improve outcomes in high-stakes professional and therapeutic environments.",
-  "opportunity": "The development of empathetic AI agents presents a high-growth commercial opportunity for next-generation digital health platforms, mental health therapeutic interfaces, and automated patient support systems.",
+  "score": 17,
+  "summary": "This paper examines the paradox where AI-generated language is often rated as more empathic than human text, yet users value human connection more when they know an AI is responsible. It explores how human perception shifts based on the perceived source of emotional support.",
+  "opportunity": "There is a significant commercial opening for specialized 'empathy-tuned' LLMs and human-in-the-loop digital therapeutics that bridge the gap between high-quality AI communication and human-perceived authenticity.",
   "fields": [
    "Software/AI",
-   "Clinical",
-   "Neuroscience"
+   "Neuroscience",
+   "Clinical"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The paper functions primarily as a conceptual review or meta-analysis rather than proposing a novel technical architecture or breakthrough methodology for artificial empathy. It synthesizes existing discourse rather than introducing a protectable, platform-enabling advancement in AI-driven human-computer interaction."
+    "reason": "The paper is a literature review and synthesis of existing empirical work rather than a presentation of new experimental data, unique algorithms, or original technical breakthroughs. It consolidates known paradoxes in human-AI interaction rather than introducing a novel scientific methodology or technology."
    },
    "commercial_potential": {
-    "score": 7,
-    "reason": "The paper addresses a high-demand market in digital health and customer service, offering a clear framework for productizing 'empathetic' AI interfaces. However, it lacks the technical proprietary moat or specific IP focus required for the highest scores, as it operates primarily as a conceptual roadmap rather than a specific, protectable technological asset."
+    "score": 3,
+    "reason": "The paper is a review and synthesis of existing empirical work rather than a novel product or technical framework; it identifies a psychological paradox rather than providing a protectable or scalable commercial technology."
    },
    "market_size": {
     "score": 9,
-    "reason": "The integration of AI-generated empathy has massive horizontal applicability across digital health, mental wellness, customer experience, and elderly care, representing a multi-billion dollar addressable market. It functions as a platform-enabling technology that can scale across nearly all human-computer interaction touchpoints."
+    "reason": "The target market for AI-driven emotional support and mental health is massive and rapidly expanding, addressing a global shortage of human mental health resources. While the paper is a review rather than a product, it targets a high-value, platform-enabling frontier of the digital health and wellness industry."
    },
    "trl": {
-    "score": 2,
-    "reason": "This is a theoretical and philosophical review paper exploring the conceptual landscape of AI-driven empathy rather than an engineering or clinical pilot study. It lacks the empirical data, hardware/software prototypes, or validation frameworks required to move beyond foundational research into the development phase."
+    "score": 1,
+    "reason": "This is a qualitative literature review and conceptual synthesis rather than a technical development or prototype. It offers theoretical insights into human perception but does not present a new technology or a functional product moving through the development pipeline."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "The paper focuses on the philosophical and sociotechnical implications of AI empathy rather than a novel technical architecture, making it a conceptual analysis rather than a protectable invention. It lacks the specific, non-obvious technical implementations required for a strong utility patent or proprietary trade secret."
+    "score": 1,
+    "reason": "This is a review and synthesis paper discussing empirical observations and psychological paradoxes, containing no novel methodology, algorithm, or proprietary technology that could be patented or defended."
    }
   },
   "pi": "Anat Perry",
   "pi_full_name": "Anat Perry",
   "pi_email": "",
   "pi_affiliation": "Department of Psychology, The Hebrew University of Jerusalem.; Radcliffe Institute for Advanced Study, Harvard University.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "23",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The paper is a conceptual review regarding artificial intelligence and empathy, lacking a specific molecular target, a direct link to a biological disease, or a biochemical assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -704,44 +704,44 @@
   "date": "2026 Nov 25",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43176094/",
   "source": "PubMed",
-  "score": 18,
-  "summary": "This research explores the biological role and regulatory mechanisms of endogenous cardiac steroids, which are hormone-like compounds that help maintain electrolyte balance and blood pressure. The study advances our understanding of how these molecules act as signaling agents that influence systemic cardiovascular health and disease states.",
-  "opportunity": "The identification of these pathways opens therapeutic avenues for developing next-generation hypertensive drugs or diagnostic biomarkers for cardiovascular dysfunction.",
+  "score": 22,
+  "summary": "The research explores how endogenous cardiac steroids influence sodium channel function to impact neurodegenerative diseases like Alzheimer's. It investigates the link between hormonal regulation, ion homeostasis, and the prevention of neuronal death.",
+  "opportunity": "Identification of novel steroid-based small molecule drug candidates to stabilize ion homeostasis in patients with neurodegenerative disorders.",
   "fields": [
    "Drug Discovery",
-   "Clinical",
-   "Immunology"
+   "Neuroscience",
+   "Clinical"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "The study of endogenous cardiac steroids and their regulation of the Na+/K+-ATPase is a well-established field of endocrine research dating back several decades. This work represents incremental characterization of known physiological pathways rather than a novel therapeutic platform or groundbreaking discovery."
+    "score": 4,
+    "reason": "The title and abstract suggest a study of known physiological mechanisms (cardiac steroids and sodium channels) in the context of well-established neurodegenerative pathology, lacking evidence of a fundamental paradigm shift or a novel therapeutic platform."
    },
    "commercial_potential": {
     "score": 3,
-    "reason": "The study of endogenous cardiac steroids focuses on fundamental physiological mechanisms rather than a specific therapeutic or diagnostic product, lacking a clear path to commercial application. Without a defined target, delivery mechanism, or translational proof-of-concept, it remains primarily academic research."
+    "reason": "The paper appears to be fundamental basic science exploring physiological mechanisms rather than a structured drug discovery program or a developed therapeutic platform. While the mechanism may eventually reveal targets, the current work lacks a clear path toward a specific product, lead compound, or licensable technology."
    },
    "market_size": {
-    "score": 7,
-    "reason": "Cardiac steroids and Na+/K+-ATPase regulation are central to the multi-billion dollar heart failure and hypertension markets, offering significant therapeutic potential for addressing large, underserved patient populations. However, the complexity of clinical translation and the established nature of existing ion-channel therapeutics present moderate barriers to immediate commercial disruption."
+    "score": 10,
+    "reason": "The research targets neurodegenerative diseases like Alzheimer's, which represent one of the largest and most underserved global therapeutic markets with massive unmet medical need. Success in this space addresses a multi-billion dollar market opportunity across a vast patient population."
    },
    "trl": {
     "score": 2,
-    "reason": "This paper explores the fundamental physiological mechanisms and biochemical characterization of endogenous cardiac steroids, representing basic discovery research rather than a developed clinical or industrial application. It lacks the translational validation, therapeutic lead optimization, or scalable technology stack required to move toward commercialization."
+    "reason": "The provided text is an abstract describing the biological mechanisms and drivers of neurodegenerative diseases, indicating basic research at the discovery or lab-stage without any evidence of a developed prototype or therapeutic lead."
    },
    "ip_strength": {
     "score": 3,
-    "reason": "The paper concerns endogenous cardiac steroids, which are naturally occurring physiological molecules, presenting significant challenges for patentability regarding composition-of-matter claims. Without novel synthetic analogs or proprietary delivery mechanisms, the underlying science lacks a robust framework for defensible intellectual property."
+    "reason": "The abstract describes basic physiological mechanisms involving endogenous steroids and ion homeostasis, which are natural biological processes that are difficult to patent. Without specific mention of a novel synthetic analog, a unique delivery platform, or a non-obvious method of modulation, the underlying science lacks high defensibility."
    }
   },
   "pi": "David Lichtstein",
   "pi_full_name": "David Lichtstein",
   "pi_email": "",
   "pi_affiliation": "Department of Medical Neurobiology, Institute for Medical Research Israel-Canada, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem 9112102, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "18",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 3,
   "hts_reason": "While the paper identifies a specific class of molecules (endogenous cardiac steroids) and relates them to conditions like hypertension, it lacks the description of a novel, scalable assay or a specific druggable target site required for an HTS collaboration.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -773,44 +773,45 @@
   "date": "2026 Nov 24",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43176067/",
   "source": "PubMed",
-  "score": 14,
-  "summary": "This research investigates the genetic and molecular mechanisms underlying dilated cardiomyopathy, a condition where the heart's chambers enlarge and lose the ability to pump blood effectively. By identifying specific pathological drivers, the study provides a foundation for developing targeted therapeutic interventions or predictive screening tools for heart failure patients.",
-  "opportunity": "The findings offer a clear commercial pathway for developing small-molecule therapeutics or precision gene therapies aimed at reversing myocardial dysfunction in high-risk cardiac patient populations.",
+  "score": 21,
+  "summary": "Researchers are investigating a potential genetic link between defects in the DNA repair pathway and the development of pediatric dilated cardiomyopathy. This work aims to identify specific genetic drivers in patients that connect DNA repair mechanisms to heart muscle dysfunction.",
+  "opportunity": "The identification of these genetic drivers enables the development of targeted diagnostic panels and precision therapies for rare forms of cardiomyopathy linked to DNA repair deficiencies.",
   "fields": [
-   "Clinical",
    "Genomics",
-   "Drug Discovery"
+   "Diagnostics",
+   "Drug Discovery",
+   "Clinical"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 1,
-    "reason": "Without an abstract or specific methodology provided, it is impossible to identify any unique mechanism, target, or diagnostic innovation that would distinguish this work from established clinical knowledge on dilated cardiomyopathy."
+    "score": 7,
+    "reason": "The research proposes a novel mechanistic link between a known DNA repair deficiency (XP) and a distinct clinical phenotype (DCM), potentially identifying a new genetic etiology for pediatric cardiomyopathy. While the underlying pathway is established, the specific application to cardiomyopathy represents a significant expansion of the disease's clinical spectrum."
    },
    "commercial_potential": {
-    "score": 1,
-    "reason": "The input provided consists only of a title fragment without a methodology, discovery, or therapeutic target, making it impossible to assess any commercial value or technical feasibility."
+    "score": 4,
+    "reason": "While the study identifies a novel mechanistic link between DNA repair defects and cardiomyopathy, the focus on a rare genetic intersection limits the immediate addressable market and commercial scalability compared to broader DCM drivers."
    },
    "market_size": {
-    "score": 8,
-    "reason": "Dilated cardiomyopathy is a major cause of heart failure, representing a massive, high-unmet-need clinical market with significant global prevalence and substantial healthcare expenditure. The addressable population is large, and therapeutic interventions in this space command premium pricing due to the severity of the disease."
+    "score": 4,
+    "reason": "Dilated cardiomyopathy is a significant clinical condition, but the research focuses on a highly specific genetic link (NER defects) that likely targets a very small orphan patient population. While the mechanism could have broader implications, the immediate addressable market defined by this specific pathway is limited."
    },
    "trl": {
-    "score": 2,
-    "reason": "Without an abstract or specific methodological details, this appears to be a descriptive study or foundational research on a disease state rather than a technology development project. It lacks evidence of a functional prototype, therapeutic candidate, or platform utility required for higher TRL categorization."
+    "score": 3,
+    "reason": "The work is in the basic research/discovery phase, focused on identifying genetic associations and mechanistic links in mouse models and pediatric cohorts. It lacks validation in functional assays or preclinical development required for higher TRL scores."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "Without an abstract or specific technical disclosure, the innovation is undefined, making it impossible to assess the novelty, inventive step, or potential for patent protection. In the absence of proprietary methodology or distinct intellectual property claims, the defensibility cannot be evaluated."
+    "score": 3,
+    "reason": "The abstract describes basic mechanistic research into the genetic basis of a disease, which is difficult to protect beyond foundational discovery. Without mention of a novel therapeutic agent, diagnostic kit, or specific platform technology, the IP defensibility is low."
    }
   },
   "pi": "Reeval Segel",
   "pi_full_name": "Reeval Segel",
   "pi_email": "",
   "pi_affiliation": "The Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem 9391120, Israel.; The Fuld Family Medical Genetics Institute and The Eisenberg R&D Authority, Shaare Zedek Medical Center, Jerusalem 9103102, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "14",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The title provides only a general clinical condition (Dilated Cardiomyopathy) without specifying a target molecule, assay, or unique mechanistic insight, making it insufficient for HTS collaboration.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -892,9 +893,9 @@
   "date": "2026 Dec 9",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43160974/",
   "source": "PubMed",
-  "score": 36,
-  "summary": "Hebrew University researchers have developed a platform using engineered bovine mesenchymal stem cells to optimize the production of cultivated meat. This technology aims to overcome traditional scalability and cost barriers by improving cell growth and differentiation efficiency for the food industry.",
-  "opportunity": "The platform offers a high-value licensing or platform-as-a-service opportunity for cultivated meat companies looking to reduce production costs through optimized cell lines.",
+  "score": 34,
+  "summary": "Researchers have engineered a stable bovine stem cell platform using immortalization techniques to overcome the common issues of cell aging and limited growth in cultivated meat production. By combining these stable cells with a genetic switch to trigger muscle growth, they have created a more scalable method for producing lab-grown meat.",
+  "opportunity": "This technology provides a scalable, genetically stable cell chassis for companies developing high-fidelity cultivated meat products, specifically addressing the industry-wide bottleneck of muscle tissue differentiation.",
   "fields": [
    "AgriTech",
    "FoodTech",
@@ -903,33 +904,33 @@
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 6,
-    "reason": "While the development of a bovine-specific mesenchymal stem cell platform is industrially relevant for the cultivated meat sector, it represents an incremental application of established mammalian cell engineering techniques rather than a fundamental scientific breakthrough. It provides a valuable technical tool, but follows a well-trodden path in stem cell biology and bioprocess optimization."
+    "score": 7,
+    "reason": "The research provides a significant incremental advancement by combining hTERT immortalization with an inducible MYOD program to solve specific physiological bottlenecks in bovine MSCs. While the individual techniques (immortalization and myogenic induction) are established in cell biology, their integration into a specific, scalable platform for cultivated meat represents a high-value engineering application."
    },
    "commercial_potential": {
-    "score": 9,
-    "reason": "Bovine mesenchymal stem cells are a direct, high-demand platform technology for the cultivated meat industry, addressing the critical commercial bottleneck of cost-effective cell line development and scaling. This approach is highly protectable through IP and has immediate relevance for industrial licensing to major food-tech companies."
+    "score": 8,
+    "reason": "The paper addresses two critical industrial bottlenecks in cultivated meat—cell longevity and lineage control—by creating an engineered, immortalized platform with inducible muscle differentiation. This represents a high-value, licensable technology that could serve as a foundational 'cell chassis' for meat biotechnology companies."
    },
    "market_size": {
     "score": 9,
-    "reason": "The cultivated meat sector addresses a massive, multi-billion dollar global protein market, and a scalable mesenchymal stem cell platform offers the modularity needed to overcome the industry's primary bottleneck of cost-effective, large-scale biomass production."
+    "reason": "The technology targets the global cultivated meat industry, which represents a multi-billion dollar addressable market aimed at replacing or supplementing traditional animal protein. By providing an engineered, immortalized cell platform, the work addresses a critical scalability bottleneck for a massive, high-growth consumer sector."
    },
    "trl": {
-    "score": 4,
-    "reason": "While the development of bovine mesenchymal stem cell lines is a critical foundational step for cultivated meat, it remains at the bench-scale R&D stage focused on cell line characterization rather than scalable manufacturing or pilot-plant validation. It lacks the integrated bioprocess engineering and cost-reduction data required for near-market commercialization."
+    "score": 3,
+    "reason": "The research is currently at the fundamental proof-of-concept stage, focusing on cell line immortalization and genetic reprogramming in a laboratory setting. While it addresses key scalability bottlenecks, the platform has not yet been integrated into bioreactor workflows or tested for food-grade safety and cost-effectiveness."
    },
    "ip_strength": {
-    "score": 8,
-    "reason": "Engineering stable, bovine-specific mesenchymal stem cell lines provides a clear basis for composition-of-matter and method-of-use patents that create a high barrier to entry for competitors. The platform nature of this technology allows for broad claims covering cell line modifications that are essential for the commercial scalability of cultivated meat production."
+    "score": 7,
+    "reason": "The use of specific immortalization (hTERT) combined with a proprietary inducible MYOD genetic circuit creates a multi-layered, patentable cell platform. However, the reliance on common genetic tools like hTERT and MYOD may present challenges regarding freedom-to-operate and the breadth of novelty compared to more novel synthetic biology approaches."
    }
   },
   "pi": "Sharon Schlesinger",
   "pi_full_name": "Sharon Schlesinger",
   "pi_email": "sharon.shle@mail.huji.ac.il.",
   "pi_affiliation": "Department of Animal Sciences, The Robert H. Smith Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, Rehovot, 7610001, Israel.. Electronic address: sharon.shle@mail.huji.ac.il.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "36",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 2,
   "hts_reason": "The paper focuses on tissue engineering for food science rather than human disease pathology, lacking a specific disease link and a clinical molecular target for HTS drug discovery.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -945,9 +946,9 @@
   "date": "2026 Dec 9",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43160142/",
   "source": "PubMed",
-  "score": 10,
-  "summary": "This paper proposes a new framework to identify and measure medical neglect by integrating direct feedback from youth populations into clinical assessment protocols. It aims to standardize how healthcare providers detect unmet needs in minors by centering the patient's lived experience within the diagnostic process.",
-  "opportunity": "The framework can be commercialized as a digital screening tool or clinical decision support software for pediatric health systems and social services to improve early intervention outcomes.",
+  "score": 13,
+  "summary": "This research develops new validated tools for adolescents to self-report their basic healthcare needs and experiences of medical neglect. The study demonstrates that youth perceive healthcare holistically, often blending mental and physical health needs in ways adult-centric models overlook.",
+  "opportunity": "The framework could be integrated into digital health platforms or patient-reported outcome (PRO) software to improve pediatric engagement and early detection of healthcare gaps in diverse populations.",
   "fields": [
    "Software/AI",
    "Clinical",
@@ -956,33 +957,33 @@
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "The paper focuses on a sociomedical policy framework rather than a technical, therapeutic, or diagnostic innovation, offering limited utility for deep-tech investment. Its contribution is primarily in the humanities and public policy domain, lacking the intellectual property or platform-based technological advancement required for a higher novelty score."
+    "score": 4,
+    "reason": "The novelty lies in the paradigm shift of using a youth-centric rather than adult-centric lens to define medical neglect, which is a qualitative improvement in social science methodology. However, it lacks the groundbreaking scientific discovery or technological innovation required for a high score in a deep-tech or life-sciences context."
    },
    "commercial_potential": {
     "score": 2,
-    "reason": "This work is a psychosocial and policy-oriented framework rather than a technical innovation, offering limited pathways for intellectual property protection or scalable commercial product development. Its utility resides in clinical guidance and academic policy rather than high-growth deep-tech market opportunity."
+    "reason": "The paper presents validated psychometric scales for social and behavioral research rather than a tangible product, platform, or therapeutic technology. While useful for public health policy and academic study, it lacks a direct pathway to industrial application or a commercialized service model."
    },
    "market_size": {
     "score": 2,
-    "reason": "This paper focuses on a sociomedical framework for defining neglect rather than a scalable technology, clinical diagnostic, or therapeutic product. It lacks a clear commercial pathway or a defined addressable market size beyond policy advisory and academic research utility."
+    "reason": "The paper is an academic sociological/psychological study focused on framework development and measurement scales rather than a commercial product or technology. It does not identify a scalable market, a commercializable solution, or an addressable economic demand in a deep-tech or life-science industry context."
    },
    "trl": {
-    "score": 2,
-    "reason": "This is a sociological and conceptual framework for assessing medical neglect rather than a technological intervention, placing it in the realm of policy research rather than commercializable deep-tech. It lacks the technical or clinical hardware/software component required for TRL advancement."
+    "score": 3,
+    "reason": "The paper describes the development and psychometric validation of social science measurement scales rather than a technical product or clinical intervention. While the framework provides foundational data, it is at a theoretical/observational stage rather than a near-market technological application."
    },
    "ip_strength": {
-    "score": 1,
-    "reason": "This paper focuses on a social and clinical framework for assessing healthcare neglect, which constitutes non-patentable subject matter such as diagnostic criteria or clinical guidelines. There is no underlying proprietary technology, hardware, or composition of matter to establish defensibility."
+    "score": 2,
+    "reason": "The innovation consists of psychometric scales and qualitative frameworks, which are inherently difficult to protect via patents and lack the technical or biochemical defensibility required for deep-tech IP. While the frameworks may have academic value, they do not represent a proprietary technological moat or a patentable biological/digital platform."
    }
   },
   "pi": "Asher Ben-Arieh",
   "pi_full_name": "Mayada Karjawally",
   "pi_email": "Mayada.karjawally@mail.huji.ac.il.",
   "pi_affiliation": "Hebrew University Jerusalem, Paul Baerwald School of Social Work and Social Welfare, Mount Scopus, Jerusalem, 9190501, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "10",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The paper is a qualitative sociological/policy study focused on healthcare frameworks rather than molecular biology; it lacks a specific molecular target, a disease-linked biological mechanism, and an assay for drug screening.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1390,44 +1391,45 @@
   "date": "2026-12-07",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43150776/",
   "source": "PubMed",
-  "score": 15,
-  "summary": "This research explores the neurological and psychological links between collective trauma and addictive behaviors such as cannabis and tobacco use. It aims to identify how shared traumatic experiences influence physiological craving mechanisms and behavioral patterns in affected populations.",
-  "opportunity": "Insights from this study could drive the development of targeted digital therapeutics or pharmacological interventions for trauma-informed addiction recovery.",
+  "score": 10,
+  "summary": "The study demonstrates that reminders of collective traumatic events increase fear and death-related thoughts, which in turn drive cravings for substances like cannabis and tobacco. It highlights how external societal stressors can trigger physiological and psychological pathways leading to addiction.",
+  "opportunity": "Developing digital therapeutics or AI-driven mental health platforms that utilize biometric feedback to mitigate trauma-induced substance cravings in high-stress populations.",
   "fields": [
    "Neuroscience",
+   "Software/AI",
    "Clinical",
-   "Software/AI"
+   "Other"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The study explores established psychological frameworks linking trauma to substance dependence, which is a well-characterized area of behavioral research. It lacks the technical or methodological innovation necessary to represent a disruptive shift in either clinical practice or therapeutic platform development."
+    "reason": "The study follows an established psychological framework regarding the relationship between trauma, fear, and substance use rather than introducing a new mechanism or disruptive methodology. While clinically relevant, the research incrementally adds to existing literature on collective trauma and craving without presenting a groundbreaking or novel paradigm."
    },
    "commercial_potential": {
     "score": 2,
-    "reason": "The paper addresses a psychological/sociological phenomenon regarding trauma and substance use, which lacks a clear pathway to a patentable therapeutic, device, or industrial platform. It provides research insights that are difficult to translate into a standalone commercial product or licensable technology."
+    "reason": "The paper is a fundamental psychological study exploring cognitive mechanisms and does not present a novel therapeutic agent, device, or digital health intervention that can be directly commercialized or licensed."
    },
    "market_size": {
-    "score": 7,
-    "reason": "The paper addresses addiction, a massive global health burden with significant unmet medical need and recurring consumer demand. While highly relevant, the scope is focused on the neurobiological mechanisms of trauma and addiction rather than a direct commercial application, limiting its immediate market-size score."
+    "score": 2,
+    "reason": "The paper is a fundamental psychological study on behavioral mechanisms rather than a commercial product or therapeutic intervention. It lacks a defined market application or a scalable technological solution to address the identified demand."
    },
    "trl": {
     "score": 2,
-    "reason": "This study is an observational psychological or neurobiological assessment of human behavior and trauma, which provides academic insights rather than a scalable, investable technology. It lacks a commercializable product, diagnostic tool, or therapeutic intervention required for higher TRL status."
+    "reason": "This is fundamental behavioral research exploring psychological mechanisms rather than a developed therapeutic intervention or product. It provides theoretical insights into substance craving but lacks a prototype or clinical application ready for testing."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "The paper focuses on psychological and behavioral phenomena related to collective trauma and addiction, which are generally not subject to patent protection. As a study of human behavior and sociology, it lacks any novel composition of matter, technical device, or proprietary process that could be defensibly claimed as intellectual property."
+    "reason": "The paper describes basic psychological research into human behavior and emotional mediation; it lacks any proprietary technology, novel molecular entities, or specialized hardware that could be patented or protected as intellectual property."
    }
   },
   "pi": "Mario Mikulincer",
   "pi_full_name": "Mario Mikulincer",
   "pi_email": "mario.mikulincer1@mail.huji.ac.il",
   "pi_affiliation": "Department of Psychology, Israel Center for Addiction and Mental Health, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "15",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The title suggests a psychological or sociological study rather than a molecular target-based investigation. It lacks a specific molecular target, a defined biochemical assay for high-throughput screening, and does not propose a drug-discovery framework.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1502,44 +1504,44 @@
   "date": "2026-12-07",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43148908/",
   "source": "PubMed",
-  "score": 28,
-  "summary": "This study evaluates the FIB-4 index, typically used for liver fibrosis, as a predictive biomarker for the development of chronic kidney disease in a large general population cohort. The research demonstrates that this non-invasive blood-based scoring system can effectively identify patients at high risk for kidney function decline before clinical symptoms manifest.",
-  "opportunity": "The FIB-4 index offers a low-cost, scalable clinical decision support tool that can be integrated into electronic health records to proactively screen and stratify patients for early renal intervention.",
+  "score": 24,
+  "summary": "This study demonstrates that the FIB-4 index, traditionally used for liver fibrosis, can effectively predict the long-term risk of developing chronic kidney disease in a large population. The findings suggest that a simple calculation based on existing lab data can identify high-risk patients years before renal failure occurs.",
+  "opportunity": "Development of integrated clinical decision support software that leverages routine blood markers to provide early systemic metabolic risk stratification for kidney and liver health.",
   "fields": [
    "Diagnostics",
-   "Clinical",
-   "Software/AI"
+   "Software/AI",
+   "Clinical"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "This study applies an existing, well-validated clinical marker (FIB-4) to a different longitudinal endpoint, representing incremental epidemiological research rather than the development of a novel diagnostic platform or therapeutic innovation. It provides clinical utility through validation but lacks the fundamental scientific novelty required for a high-impact deep-tech investment score."
+    "score": 2,
+    "reason": "The study applies an existing, well-known clinical score (FIB-4) to a new outcome (CKD) in a large cohort, which provides clinical validation but lacks fundamental scientific or methodological innovation. It represents incremental observational evidence rather than a groundbreaking discovery or a new technological platform."
    },
    "commercial_potential": {
-    "score": 6,
-    "reason": "The study validates a simple, non-invasive biomarker index for renal risk which offers high utility for clinical decision support systems and risk-stratification software. However, the commercial potential is limited by the fact that the FIB-4 index is already public domain, meaning the value lies primarily in workflow integration rather than a novel, protectable therapeutic or diagnostic IP."
+    "score": 3,
+    "reason": "The study validates an existing, non-proprietary clinical calculator (FIB-4) rather than developing a new diagnostic tool or therapeutic. While it demonstrates clinical utility for risk stratification, there is no novel, protectable technology or productizable IP presented."
    },
    "market_size": {
     "score": 9,
-    "reason": "Chronic Kidney Disease affects over 850 million people globally, and the FIB-4 index—originally for liver fibrosis—serves as an extremely low-cost, high-volume biomarker test that could be integrated into routine clinical workflows worldwide. Its application in identifying CKD risk represents a massive, near-universal addressable market in diagnostic screening and preventive primary care."
+    "reason": "The study targets the intersection of metabolic dysfunction-associated steatotic liver disease (MASLD) and chronic kidney disease (CKD), both of which represent massive, high-prevalence global healthcare markets. Validating a low-cost biomarker like FIB-4 for renal risk prediction addresses a huge addressable population of patients requiring early intervention and monitoring."
    },
    "trl": {
     "score": 9,
-    "reason": "The FIB-4 index is an established, non-invasive, and clinically validated diagnostic tool already utilized in routine clinical practice for liver fibrosis, making the application to chronic kidney disease (CKD) risk stratification highly translational and near-market-ready."
+    "reason": "The study validates a clinically ready tool (FIB-4 index) using massive, real-world longitudinal data, confirming its utility for immediate practical application in risk stratification. Since the index uses standard laboratory metrics already available in clinical practice, there is no further development gap between validation and real-world deployment."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "The FIB-4 index is a well-established, non-proprietary clinical tool based on standard laboratory parameters, making it impossible to secure patent protection or meaningful IP defensibility for its application."
+    "reason": "The study utilizes the FIB-4 index, which is a well-established, publicly available clinical formula derived from standard laboratory values (age, AST, ALT, and platelet count). There is no novel proprietary technology, unique biomarker, or protected algorithm presented that offers intellectual property defensibility."
    }
   },
   "pi": "Taiba Zornitzki",
   "pi_full_name": "Viviana Ostrovsky",
   "pi_email": "viviana.ostrovsky@gmail.com.",
   "pi_affiliation": "Diabetes, Endocrinology and Metabolic Disease Institute, Kaplan Medical Center, Rehovot, Hebrew University, Faculty of Medicine, Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "28",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 2,
   "hts_reason": "The study focuses on a clinical index (FIB-4) for prognostic risk assessment rather than identifying a druggable molecular target or a high-throughput assay platform. It lacks a specific molecular target for therapeutic screening and a screening-amenable assay method.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1556,10 +1558,9 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43153429/",
   "source": "PubMed",
   "score": 6,
-  "summary": "This paper provides a technical rebuttal concerning the interpretation of longitudinal reductions in Left Ventricular (LV) size in cardiac patients. It emphasizes that clinicians must adjust for physiological variables like age, preexisting comorbidities, and hemodynamic loading conditions when analyzing heart structure changes.",
-  "opportunity": "The findings underscore the need for AI-driven clinical decision support software that standardizes longitudinal cardiac imaging data to reduce diagnostic errors in cardiovascular medicine.",
+  "summary": "This paper is a scientific rebuttal or clarification addressing how age, existing health conditions, and physical loading affect changes in left ventricular (LV) size over time. It focuses on refining the interpretation of longitudinal cardiac imaging data to ensure clinical accuracy.",
+  "opportunity": "Improved algorithmic modeling of cardiac remodeling patterns could enhance the precision of digital health tools used for monitoring heart failure progression.",
   "fields": [
-   "Diagnostics",
    "Clinical",
    "Imaging",
    "Software/AI"
@@ -1568,32 +1569,32 @@
   "score_breakdown": {
    "novelty": {
     "score": 1,
-    "reason": "This paper is a response to a letter to the editor regarding previously published work, representing a clarification of existing data rather than the introduction of new scientific concepts, methodologies, or groundbreaking discoveries."
+    "reason": "This is a 'Response to Letter to the Editor,' which is a formal commentary or rebuttal rather than a primary research paper presenting new data or methodologies. It lacks scientific novelty as its purpose is to discuss and clarify existing literature rather than introduce groundbreaking innovation."
    },
    "commercial_potential": {
     "score": 1,
-    "reason": "This paper is a technical correspondence regarding the interpretation of clinical data and lacks any novel technology, therapeutic intervention, or diagnostic tool. It offers no pathway for product development or intellectual property generation."
+    "reason": "This is a scholarly correspondence (Letter to the Editor) discussing the interpretation of longitudinal data in clinical observations, which lacks any direct product, service, or proprietary technology development."
    },
    "market_size": {
-    "score": 2,
-    "reason": "This paper is a technical correspondence regarding clinical measurement methodology for left ventricular size and provides no commercial product, platform, or scalable solution. It addresses a niche academic nuance in cardiology rather than a significant market opportunity."
+    "score": 1,
+    "reason": "The document is a technical letter to the editor discussing physiological interpretations of cardiac imaging data, which is a scientific commentary rather than a commercial product, technology, or therapeutic intervention with a market."
    },
    "trl": {
-    "score": 1,
-    "reason": "This paper is a piece of academic correspondence (a Letter to the Editor) providing commentary on existing clinical interpretation rather than presenting a new technology, invention, or development pathway. It lacks any experimental data or technical innovation that would advance a solution toward clinical application or commercialization."
+    "score": 2,
+    "reason": "This is a letter to the editor providing a statistical or clinical interpretation of existing longitudinal data, rather than the development of a new technology or product. It represents academic discourse on data interpretation rather than a tangible technological advancement or application."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "This paper is a clinical editorial response discussing physiological data interpretation rather than an original technological invention, providing zero novel IP or proprietary methodology to defend."
+    "reason": "This is a scientific commentary/letter responding to an editorial, which represents academic discourse rather than a novel technical invention or proprietary technology. It contains no patentable subject matter or defensible intellectual property."
    }
   },
   "pi": "David Leibowitz",
   "pi_full_name": "David Leibowitz",
   "pi_email": "",
   "pi_affiliation": "Heart Institute, Hadassah Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "6",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "This paper is a correspondence/letter regarding clinical observation and cardiovascular physiology rather than a discovery-based study; it lacks a specific molecular target, a defined therapeutic screen, or experimental methods suitable for HTS.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1726,9 +1727,9 @@
   "date": "2026-12-07",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43148833/",
   "source": "PubMed",
-  "score": 24,
-  "summary": "This research identifies that disrupting cannabinoid signaling pathways induces metabolic stress specifically within neuroendocrine tumors. By targeting these unique metabolic vulnerabilities, the study provides a potential therapeutic mechanism to selectively kill cancer cells while sparing healthy tissue.",
-  "opportunity": "This discovery offers a novel therapeutic target for developing small-molecule inhibitors or metabolic-intervention drugs to treat neuroendocrine neoplasms.",
+  "score": 25,
+  "summary": "Researchers have discovered that modulating the cannabinoid receptor 1 (CB1R) can disrupt the metabolism of neuroendocrine neoplasms, making them more vulnerable to treatment. Combining CB1R antagonism with the existing drug Everolimus significantly suppresses tumor growth by inducing severe mitochondrial and metabolic stress in cancer cells.",
+  "opportunity": "Development of novel combination therapies targeting the endocannabinoid system to enhance the efficacy of existing mTOR inhibitors in treating neuroendocrine tumors.",
   "fields": [
    "Drug Discovery",
    "Clinical",
@@ -1737,33 +1738,33 @@
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 7,
-    "reason": "Targeting cannabinoid signaling in neuroendocrine neoplasms (NENs) represents a highly original therapeutic hypothesis, providing a unique metabolic angle in a field often reliant on standard somatostatin analogs. While the concept is scientifically innovative and offers a distinct mechanism for potential drug development, its broader platform applicability remains to be validated beyond specific neuroendocrine contexts."
+    "score": 6,
+    "reason": "The research identifies a novel biological role for the endocannabinoid system in NENs, but the therapeutic approach relies on the well-established combination of a known target (CB1R) with an existing mTOR inhibitor (Everolimus). While the metabolic mechanism provides new mechanistic insight, the innovation is incremental rather than a paradigm-shifting platform discovery."
    },
    "commercial_potential": {
     "score": 7,
-    "reason": "Targeting cannabinoid signaling in neuroendocrine neoplasms offers a clear, actionable pharmacological strategy with high therapeutic relevance for a difficult-to-treat oncology indication. However, it requires further validation regarding target selectivity and the complex regulatory landscape of cannabinoid-related drug development to reach higher platform-enabling status."
+    "reason": "The study identifies a clear, actionable combination therapy (CB1R antagonism + Everolimus) with validated efficacy in xenograft models, representing a strong candidate for drug repurposing or new drug development. However, the commercial potential is slightly tempered by the complexities of targeting the endocannabinoid system and the competitive landscape of metabolic oncology."
    },
    "market_size": {
-    "score": 3,
-    "reason": "Neuroendocrine neoplasms are rare diseases with a relatively small patient population, limiting the total addressable market compared to broader metabolic or neurological indications. While clinically significant, the niche nature of this oncology sub-segment restricts the overall commercial market size."
+    "score": 5,
+    "reason": "The target indication, neuroendocrine neoplasms (NENs), is a relatively niche orphan disease market with limited patient populations compared to broader oncology segments. While the mechanism offers potential for combination therapy, the total addressable market is constrained by the specific rarity of these tumors."
    },
    "trl": {
     "score": 3,
-    "reason": "The research identifies a basic biological signaling mechanism in neuroendocrine neoplasms, which is at the foundational discovery stage of target identification rather than therapeutic validation or clinical development."
+    "reason": "The research is currently at the preclinical stage, demonstrating proof-of-concept in cell lines and mouse xenograft models. While the mechanistic insights are strong, it lacks the IND-enabling studies or clinical trial data required for a higher TRL score."
    },
    "ip_strength": {
     "score": 4,
-    "reason": "Targeting cannabinoid signaling in oncology involves well-characterized pathways where 'composition of matter' IP for known ligands is difficult to secure, likely limiting defensibility to narrow method-of-use or specific delivery formulations. Without novel, proprietary small molecules or biologics, the competitive moat is thin compared to platform-enabling technologies."
+    "reason": "The paper identifies a target (CB1R) and a drug combination (CB1R antagonist + Everolimus), both of which likely involve known compounds, limiting the potential for novel composition-of-matter patents. Defensibility relies on method-of-use claims for a specific indication, which are generally weaker than molecular patents."
    }
   },
   "pi": "David Polak",
   "pi_full_name": "David Polak",
   "pi_email": "david.polak@sheba.health.gov.il.",
   "pi_affiliation": "Oral Medicine Unit, Sheba Medical Center, Tel Hashomer; The Goldschleger School of Dental Medicine, Faculty of Medical and Health Sciences, Tel Aviv University, Tel Aviv, Israel; Department of Periodontology, Faculty of Dental Medicine, Hebrew University, Hadassah Medical Center, Jerusalem, Israel. Electronic address: david.polak@sheba.health.gov.il.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "24",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 5,
   "hts_reason": "The paper links a broad signaling pathway (cannabinoid signaling) to a specific disease (neuroendocrine neoplasms), but lacks a specific molecular target or a detailed description of a scalable screening assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
