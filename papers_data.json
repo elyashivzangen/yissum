@@ -14148,61 +14148,6 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
-    "id": "epmc_41633807",
-    "title": "Defining preclinical stages of Crohn's disease by faecal calprotectin and other risk factors: response to letter.",
-    "authors": [
-      "Dan Turner",
-      "Sarah Kenigsberg",
-      "Gili Focht",
-      "Kenneth Croitoru"
-    ],
-    "journal": "",
-    "date": "2026-12-07",
-    "url": "https://europepmc.org/article/MED/41633807",
-    "source": "Europe PMC",
-    "score": 19,
-    "summary": "This paper discusses the clinical utility of fecal calprotectin as a longitudinal biomarker for identifying individuals in the preclinical stages of Crohn's disease. It evaluates how screening asymptomatic high-risk populations could improve early intervention strategies before clinical symptoms manifest.",
-    "opportunity": "The findings support the commercial development of non-invasive, predictive diagnostic panels that combine fecal biomarkers with risk-factor algorithms to enable early detection and preventive therapy in inflammatory bowel disease.",
-    "fields": [
-      "Diagnostics",
-      "Clinical",
-      "Immunology"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This paper is a response to a letter regarding previously published work, rather than original research, and offers no novel scientific contribution or groundbreaking innovation. It serves only as a clarification or defense of existing findings within the field."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "This paper is a brief correspondence/response article rather than a primary research study, offering no novel diagnostic technology or proprietary methodology. It merely discusses the interpretation of existing clinical data, lacking the clear intellectual property or scalable product potential required for commercial investment."
-      },
-      "market_size": {
-        "score": 6,
-        "reason": "While Crohn's disease represents a significant global market, this paper focuses on diagnostic stratification for preclinical stages, which addresses a smaller, niche segment of the overall IBD population. Its impact is limited to clinical utility and improved patient selection rather than addressing the total addressable market of the broader IBD therapeutics landscape."
-      },
-      "trl": {
-        "score": 6,
-        "reason": "The paper focuses on clinical risk stratification using established biomarkers (faecal calprotectin), moving beyond basic discovery into the refinement of diagnostic criteria for clinical practice. While it bridges the gap between research and clinical application, it remains a retrospective data analysis rather than a validated, ready-to-deploy commercial diagnostic platform."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "This paper is a response letter discussing clinical definitions and biomarker utility rather than a novel, proprietary technological invention; it offers little to no opportunity for establishing patentable intellectual property."
-      }
-    },
-    "pi": "Gili Focht",
-    "pi_full_name": "Dan Turner",
-    "pi_email": "turnerd@szmc.org.il.",
-    "pi_affiliation": "The Juliet Keidan Institute of Paediatric Gastroenterology and Nutrition, The Eisenberg R&D Authority, Shaare Zedek Medical Center, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 2,
-    "hts_reason": "The paper is a correspondence regarding clinical biomarkers (faecal calprotectin) for disease staging rather than identifying a druggable molecular target or presenting a high-throughput assay for drug discovery.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_43176656",
     "title": "Transition-Based Analysis Distinguishes Stage-Associated and Subtype-Specific lncRNA Signatures in Breast Cancer.",
     "authors": [
@@ -19446,6 +19391,61 @@
     "hts_score": 2,
     "hts_reason": "The paper does not identify a specific new molecule or target, nor does it describe a testable assay; it only discusses a training program for Prader‑Willi syndrome, lacking the required elements for HTS collaboration.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
+    "id": "epmc_41633807",
+    "title": "Defining preclinical stages of Crohn's disease by faecal calprotectin and other risk factors: response to letter.",
+    "authors": [
+      "Dan Turner",
+      "Sarah Kenigsberg",
+      "Gili Focht",
+      "Kenneth Croitoru"
+    ],
+    "journal": "",
+    "date": "2026-12-07",
+    "url": "https://europepmc.org/article/MED/41633807",
+    "source": "Europe PMC",
+    "score": 11,
+    "summary": "This paper responds to previous discussions regarding the use of fecal calprotectin and other clinical risk factors to identify early, preclinical stages of Crohn's disease. It focuses on refining diagnostic criteria to better distinguish between healthy individuals and those at risk of developing inflammatory bowel disease.",
+    "opportunity": "Development of non-invasive, high-sensitivity diagnostic screening kits for early detection of inflammatory bowel disease in asymptomatic patients.",
+    "fields": [
+      "Diagnostics",
+      "Immunology",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 2,
+        "reason": "The title indicates this is a 'response to letter,' which implies it is a technical rebuttal or a clarification of existing literature rather than the presentation of original, groundbreaking research. It addresses incremental refinements to diagnostic parameters rather than proposing a novel scientific paradigm or platform."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a 'response to letter' regarding clinical biomarkers (faecal calprotectin), which is a scientific clarification rather than a development of new technology or a novel diagnostic product. It lacks the proprietary substance or platform innovation required for high commercial value."
+      },
+      "market_size": {
+        "score": 4,
+        "reason": "The paper focuses on clinical diagnostics/stratification for Crohn's disease rather than a novel therapeutic or platform technology, limiting the direct market capture to a specific niche in disease monitoring. While the patient population is large, the commercial value of a diagnostic refinement tool is significantly lower than a transformative drug or platform."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is a scientific response to a letter regarding the definition of clinical stages using biomarkers, representing fundamental academic research rather than a developed technology or product. It focuses on diagnostic methodology and statistical validation in a research setting rather than a commercialized diagnostic tool."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "The paper is a 'response to letter' regarding the use of fecal calprotectin, which is an existing, non-proprietary biomarker. The work describes clinical observation and statistical correlation rather than a novel, patentable composition, platform, or therapeutic invention."
+      }
+    },
+    "pi": "Gili Focht",
+    "pi_full_name": "Dan Turner",
+    "pi_email": "turnerd@szmc.org.il.",
+    "pi_affiliation": "The Juliet Keidan Institute of Paediatric Gastroenterology and Nutrition, The Eisenberg R&D Authority, Shaare Zedek Medical Center, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 19,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 2,
+    "hts_reason": "The paper is a correspondence regarding clinical biomarkers (faecal calprotectin) for disease staging rather than identifying a druggable molecular target or presenting a high-throughput assay for drug discovery.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43131856",
