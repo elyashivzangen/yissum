@@ -485,42 +485,43 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43175539/",
   "source": "PubMed",
   "score": 8,
-  "summary": "This study evaluates the vision-related quality of life and functional challenges faced by children diagnosed with oculocutaneous albinism through a cross-sectional questionnaire. The research provides a baseline for understanding the patient-reported impact of this condition, which is essential for measuring future therapeutic outcomes.",
-  "opportunity": "The data can inform the development of patient-reported outcome (PRO) tools required by regulators for clinical trials of gene therapies or assistive visual-aid technologies targeting albinism-related vision loss.",
+  "summary": "This study investigates how vision impairment affects the daily functional lives of children living with oculocutaneous albinism. It uses questionnaires to explore the intersection of visual limitations and activities of daily living in this specific pediatric population.",
+  "opportunity": "The findings could inform the development of specialized assistive technologies or digital vision aids tailored to the unique functional needs of pediatric patients with albinism.",
   "fields": [
+   "Medical Device",
    "Clinical",
-   "Imaging"
+   "Other"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
     "score": 2,
-    "reason": "This study is an incremental, descriptive questionnaire-based analysis of a well-characterized condition, offering no novel therapeutic mechanisms, diagnostic platforms, or transformative insights into disease pathology. It serves as a clinical observation rather than a groundbreaking advancement in deep-tech or life-science innovation."
+    "reason": "The study describes an exploratory cross-sectional questionnaire, which is a descriptive observational method rather than a novel technological or biological breakthrough. It characterizes existing clinical phenomena rather than introducing a new platform, mechanism, or therapeutic intervention."
    },
    "commercial_potential": {
     "score": 2,
-    "reason": "This study is an exploratory clinical assessment of patient functioning and lacks the technical innovation, intervention development, or proprietary technology required to create a commercial product or service. It provides clinical insight into a condition but does not offer a mechanism for diagnosis, treatment, or scalable platform development."
+    "reason": "This is a descriptive, observational clinical study focused on patient-reported outcomes rather than a novel therapeutic, diagnostic, or medical device technology. While it provides valuable epidemiological data, it lacks a direct path to a proprietary product, service, or licensable platform."
    },
    "market_size": {
     "score": 2,
-    "reason": "Oculocutaneous albinism is a rare genetic condition with a small, niche patient population, representing a very limited total addressable market for commercial therapeutic or diagnostic development."
+    "reason": "The study focuses on a niche, rare disease population (Oculocutaneous Albinism), which represents a very small patient cohort and limited commercial addressable demand. As an exploratory questionnaire study, it identifies clinical needs rather than demonstrating a high-value market opportunity or platform scalability."
    },
    "trl": {
     "score": 1,
-    "reason": "This is an exploratory clinical observational study based on questionnaires; it involves no technological development, intervention, or hardware, and thus has no path toward commercial technology readiness."
+    "reason": "This is an observational clinical questionnaire study focused on characterizing patient symptoms rather than developing a medical device, drug, or platform technology. It provides foundational epidemiological data but does not advance a specific technological product toward commercialization."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "This is an observational clinical study describing patient-reported outcomes; it does not involve the development of a novel technology, therapeutic agent, or proprietary methodology that could be protected by intellectual property."
+    "reason": "The paper is a clinical observational study involving questionnaires, which describes patient characteristics rather than a novel therapeutic, device, or platform technology. Such observational data is generally not patentable and offers no proprietary defensibility."
    }
   },
   "pi": "Claudia Yahalom",
   "pi_full_name": "Claudia Yahalom",
   "pi_email": "",
   "pi_affiliation": "Department of Ophthalmology, Hadassah Medical Center, Jerusalem 9112001, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem 9112102, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 8,
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The study is a clinical/questionnaire-based descriptive report on patient functioning and does not identify a molecular target, link a specific molecule to the disease, or describe a screening assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1226,44 +1227,45 @@
   "date": "2026-12-08",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43153799/",
   "source": "PubMed",
-  "score": 17,
-  "summary": "This study investigates how fluctuations in blood sugar levels affect the sleep patterns and quality of adolescents living with Type 1 diabetes. By mapping glycemic excursions to sleep architecture, the research identifies physiological correlations that could improve personalized diabetes management.",
-  "opportunity": "The findings support the development of AI-driven closed-loop insulin delivery algorithms that dynamically adjust basal rates based on real-time sleep stage monitoring to prevent nocturnal hypoglycemia.",
+  "score": 16,
+  "summary": "Researchers studied how blood sugar fluctuations affect sleep patterns and brain wave activity in adolescents with Type 1 diabetes. The study found that better blood glucose control is linked to longer periods of deep sleep (N3), suggesting a bidirectional relationship between glycemic stability and sleep quality.",
+  "opportunity": "Development of integrated digital therapeutics or AI-driven closed-loop systems that optimize glucose management specifically to improve neurological sleep architecture.",
   "fields": [
    "Medical Device",
    "Software/AI",
+   "Neuroscience",
    "Clinical"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "This study focuses on characterizing an observational correlation between physiological parameters rather than introducing a novel therapeutic mechanism, diagnostic platform, or technical innovation. It follows a conventional clinical research paradigm that lacks the groundbreaking conceptual leap or IP-generative potential required for a high novelty score."
+    "score": 4,
+    "reason": "The study provides incremental physiological insights into the interaction between glycemic control and sleep architecture, but it follows an established clinical inquiry rather than introducing a new methodology or a groundbreaking paradigm shift. While scientifically sound, it characterizes existing known relationships rather than proposing a novel mechanism or a disruptive technological platform."
    },
    "commercial_potential": {
     "score": 3,
-    "reason": "This study focuses on clinical characterization and observational data analysis rather than the development of a novel therapeutic, diagnostic device, or scalable software platform. While the findings inform clinical guidelines, they lack the intellectual property or direct product-market fit necessary to drive commercial venture investment."
+    "reason": "The study is an observational academic inquiry that identifies physiological correlations rather than developing a novel diagnostic tool, therapeutic, or device. While it provides mechanistic insight that could inform future digital health algorithms, it lacks a direct path to a standalone product or licensable technology."
    },
    "market_size": {
-    "score": 6,
-    "reason": "While Type 1 Diabetes is a significant chronic condition with a high demand for management solutions, this research focuses on a narrow physiological correlation in adolescents rather than a scalable therapeutic or diagnostic intervention. The market potential is constrained by the niche academic nature of the study, which lacks a direct pathway to a commercial product or platform."
+    "score": 4,
+    "reason": "The research identifies a niche physiological correlation within a specific patient subset (adolescents with T1D), which lacks the immediate scale of a broad diagnostic platform or a blockbuster therapeutic application. While clinically interesting, the direct commercial addressable market for this specific mechanistic finding is limited to specialized metabolic-sleep monitoring tools."
    },
    "trl": {
     "score": 3,
-    "reason": "This is an observational clinical study investigating physiological correlations, which serves as foundational research rather than the development of a commercial technology, diagnostic tool, or therapeutic intervention."
+    "reason": "This is a fundamental observational study characterizing physiological correlations in a small cohort, representing basic clinical research rather than a developed medical device or therapeutic intervention. It lacks the validation or technical integration required for higher TRL stages."
    },
    "ip_strength": {
     "score": 2,
-    "reason": "This is an observational clinical study investigating physiological correlations, which lacks a novel technological invention or proprietary method suitable for patent protection. The findings describe biological phenomena rather than creating an IP-protected therapeutic or diagnostic device."
+    "reason": "This is a clinical observational study identifying physiological correlations rather than a disclosure of a new device, molecule, or proprietary algorithm. The findings are academic in nature and lack the novel technical architecture required for patent protection or significant defensive moats."
    }
   },
   "pi": "Dana Ekstein",
   "pi_full_name": "Dana Ekstein",
   "pi_email": "dekstein@hadassah.org.il.",
   "pi_affiliation": "Department of Neurology, the Agnes Ginges Center for Human Neurogenetics, Hadassah Medical Center, Jerusalem, Israel; Faculty of Medicine, the Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: dekstein@hadassah.org.il.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": 17,
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The paper is a clinical observational study focusing on physiological correlations rather than identifying a molecular target, disease-linked protein, or an assay suitable for high-throughput screening.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1873,7 +1875,7 @@
   "pi_email": "turnerd@szmc.org.il.",
   "pi_affiliation": "The Juliet Keidan Institute of Paediatric Gastroenterology and Nutrition, The Eisenberg R&D Authority, Shaare Zedek Medical Center, The Hebrew University of Jerusalem, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 19,
+  "prev_score": "19",
   "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 2,
   "hts_reason": "The paper is a correspondence regarding clinical biomarkers (faecal calprotectin) for disease staging rather than identifying a druggable molecular target or presenting a high-throughput assay for drug discovery.",
