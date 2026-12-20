@@ -5932,72 +5932,6 @@
     "hts_eval_model": "groq:llama-3.1-8b-instant"
   },
   {
-    "id": "pubmed_43161193",
-    "title": "Combined MRD Monitoring and Early Platelet Recovery Refine Risk Stratification in NPM1-Mutated AML Treated With Venetoclax-Azacitidine.",
-    "authors": [
-      "Noa Hurvitz",
-      "Arnon Haran",
-      "Yakir Moshe",
-      "Miriam Neaman",
-      "Irina Amitai",
-      "Dahlia Greidinger",
-      "Ofir Wolach",
-      "Adi Sherban",
-      "Tzvika Porges",
-      "Yishai Ofran",
-      "Mordechai Goldmunz",
-      "Shlomzion Aumann",
-      "Vladimir Vainstein",
-      "Avraham Frisch",
-      "Boaz Nachmias"
-    ],
-    "journal": "European journal of haematology",
-    "date": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43161193/",
-    "source": "PubMed",
-    "score": 26,
-    "summary": "This study evaluates how Minimal Residual Disease (MRD) monitoring combined with early platelet recovery metrics can better predict outcomes for patients with NPM1-mutated acute myeloid leukemia treated with Venetoclax and Azacitidine. By refining risk stratification, the research helps oncologists make more informed, data-driven decisions regarding long-term therapy and transplant eligibility.",
-    "opportunity": "This research provides a validation framework for developing precision diagnostic software or clinical decision support tools that integrate hematological biomarkers to optimize therapeutic outcomes in AML treatment.",
-    "fields": [
-      "Diagnostics",
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 4,
-        "reason": "This study represents an incremental clinical refinement of existing prognostic markers (MRD and platelet kinetics) for a known therapeutic regimen, rather than a novel scientific breakthrough or platform innovation. It adds value to existing clinical practice by optimizing stratification but does not introduce new mechanistic paradigms or intellectual property-dense technologies."
-      },
-      "commercial_potential": {
-        "score": 7,
-        "reason": "The study offers a clear value proposition for a clinical diagnostic assay or companion diagnostic that refines risk stratification, which is highly actionable for clinical decision support in AML treatment. While it lacks a novel therapeutic modality, its direct application to optimizing high-cost combination therapies like Venetoclax-Azacitidine provides a strong pathway for integration into standard-of-care clinical diagnostics."
-      },
-      "market_size": {
-        "score": 4,
-        "reason": "The market is limited to a niche subset of Acute Myeloid Leukemia (NPM1-mutated) undergoing a specific venetoclax-azacitidine regimen, representing a small patient population rather than a broad diagnostic platform. While clinically relevant, the addressable market size for this specific monitoring biomarker is restricted to a narrow therapeutic segment."
-      },
-      "trl": {
-        "score": 8,
-        "reason": "This study analyzes clinical trial data using established, standardized molecular assays to refine prognostic models for an existing standard-of-care regimen, meaning the findings can be immediately integrated into clinical practice guidelines without further technological development."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The study focuses on clinical methodology and biomarker interpretation rather than a novel composition of matter or proprietary platform technology. Risk stratification algorithms and diagnostic correlations are notoriously difficult to protect via patent law due to subject matter eligibility exclusions (e.g., Mayo/Alice precedents)."
-      }
-    },
-    "pi": "Boaz Nachmias",
-    "pi_full_name": "Boaz Nachmias",
-    "pi_email": "",
-    "pi_affiliation": "Leukemia Service, Department of Hematology, Hadassah Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 3,
-    "hts_reason": "While the paper links a specific mutation (NPM1) to a disease (AML), it describes a clinical monitoring/prognostic study rather than a molecular target validation or a platform suitable for high-throughput screening.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_43153006",
     "title": "Cardiovascular safety of romosozumab versus parathyroid hormone analogs in patients with prior myocardial infarction or stroke.",
     "authors": [
@@ -10205,6 +10139,72 @@
     "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
+    "id": "pubmed_43161193",
+    "title": "Combined MRD Monitoring and Early Platelet Recovery Refine Risk Stratification in NPM1-Mutated AML Treated With Venetoclax-Azacitidine.",
+    "authors": [
+      "Noa Hurvitz",
+      "Arnon Haran",
+      "Yakir Moshe",
+      "Miriam Neaman",
+      "Irina Amitai",
+      "Dahlia Greidinger",
+      "Ofir Wolach",
+      "Adi Sherban",
+      "Tzvika Porges",
+      "Yishai Ofran",
+      "Mordechai Goldmunz",
+      "Shlomzion Aumann",
+      "Vladimir Vainstein",
+      "Avraham Frisch",
+      "Boaz Nachmias"
+    ],
+    "journal": "European journal of haematology",
+    "date": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161193/",
+    "source": "PubMed",
+    "score": 23,
+    "summary": "Researchers found that combining early minimal residual disease (MRD) testing with platelet recovery speed provides a more accurate way to predict relapse in patients with a specific type of leukemia treated with Aza-Ven. This dual approach allows doctors to better identify which patients need more aggressive follow-up care versus those likely to remain in remission.",
+    "opportunity": "Development of integrated diagnostic algorithms or companion diagnostic kits that combine molecular MRD levels with hematological recovery metrics to guide precision oncology treatment paths.",
+    "fields": [
+      "Diagnostics",
+      "Genomics",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The study applies established prognostic indicators (MRD and hematologic recovery) to a known clinical combination (Aza-Ven), providing incremental validation rather than a novel mechanism or technological breakthrough. While clinically useful for risk stratification, it represents an evolutionary refinement of existing monitoring practices rather than a groundbreaking scientific innovation."
+      },
+      "commercial_potential": {
+        "score": 6,
+        "reason": "The study identifies high-value clinical biomarkers for risk stratification, which could drive the adoption of companion diagnostics or specialized monitoring services. However, the findings are observational and descriptive rather than a novel therapeutic or a proprietary technological platform, limiting its direct commercial valuation."
+      },
+      "market_size": {
+        "score": 4,
+        "reason": "The market is highly niche, limited to a specific subset of AML patients (NPM1-mutated) undergoing a specific frontline regimen (Aza-Ven). While clinically valuable for precision medicine, the narrow patient population restricts the total addressable market compared to broader AML diagnostics."
+      },
+      "trl": {
+        "score": 7,
+        "reason": "The study validates clinical biomarkers (MRD and platelet recovery) using retrospective real-world data, moving the concept from theoretical biology toward clinical decision-support implementation. However, it lacks the prospective validation required for immediate integration into standard-of-care clinical guidelines."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The study describes a clinical observation/stratification method based on existing biomarkers (NPM1 MRD and platelet counts) rather than a novel proprietary molecule or technology. While clinically useful for decision support, the findings represent an application of known biological indicators and lack inherent patentable substance or high defensibility."
+      }
+    },
+    "pi": "Boaz Nachmias",
+    "pi_full_name": "Boaz Nachmias",
+    "pi_email": "",
+    "pi_affiliation": "Leukemia Service, Department of Hematology, Hadassah Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 26,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 3,
+    "hts_reason": "While the paper links a specific mutation (NPM1) to a disease (AML), it describes a clinical monitoring/prognostic study rather than a molecular target validation or a platform suitable for high-throughput screening.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43146569",
     "title": "Enhanced Paired-Electron Conduction in Chiral Systems Evidenced by Frequency-Dependent Electrochemical Studies of Oxygen-Related Reactions.",
     "authors": [
@@ -10312,6 +10312,60 @@
     "added_date": "2026-12-15",
     "hts_score": 2,
     "hts_reason": "The paper identifies a cellular phenomenon (multinucleation) rather than a druggable molecular target and lacks an assay suitable for high-throughput chemical screening.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43176656",
+    "title": "Transition-Based Analysis Distinguishes Stage-Associated and Subtype-Specific lncRNA Signatures in Breast Cancer.",
+    "authors": [
+      "Stav Zok",
+      "Michal Linial"
+    ],
+    "journal": "Cells",
+    "date": "2026-12-05",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176656/",
+    "source": "PubMed",
+    "score": 23,
+    "summary": "Researchers identified specific long noncoding RNAs (lncRNAs) that serve as biomarkers for either the clinical progression of breast cancer or its specific molecular subtypes. The study demonstrates that these RNA signatures are highly distinct and can independently predict patient survival rates.",
+    "opportunity": "Development of high-precision liquid biopsy or transcriptomic diagnostic panels for breast cancer staging and subtype classification to enable personalized treatment selection.",
+    "fields": [
+      "Diagnostics",
+      "Genomics",
+      "Clinical",
+      "Drug Discovery"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 5,
+        "reason": "The study applies a robust bioinformatic framework to differentiate lncRNA expression patterns, but it primarily characterizes existing TCGA datasets rather than introducing a fundamentally new biological mechanism or technology. While the identification of stage-specific signatures is clinically interesting, it represents incremental refinement of known cancer transcriptomics rather than a groundbreaking scientific paradigm shift."
+      },
+      "commercial_potential": {
+        "score": 5,
+        "reason": "The study identifies novel lncRNA biomarkers for staging and subtype discrimination, providing a foundation for diagnostic tool development. However, the lack of a clear delivery mechanism or platform strategy and the inherent complexity of lncRNA-based assays limit its immediate commercial readiness."
+      },
+      "market_size": {
+        "score": 6,
+        "reason": "The research identifies novel lncRNA biomarkers for breast cancer staging and subtyping, targeting a massive oncology market, but the findings are currently foundational rather than a specific commercial product or platform. The market potential is high if these signatures translate into diagnostic kits, but the paper focuses on discovery science rather than a defined commercial application."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "The study is in the discovery/bioinformatics stage, utilizing retrospective TCGA and SCAN-B datasets to identify potential biomarkers. While it validates findings across cohorts, it lacks prospective clinical validation, functional assays, or a defined diagnostic/therapeutic product format required for higher TRL."
+      },
+      "ip_strength": {
+        "score": 4,
+        "reason": "The study identifies biomarkers (lncRNAs) through computational analysis of public datasets, which offers limited defensibility as the underlying data is open-access and the biological markers themselves are difficult to patent. While the discovery of stage-specific signatures has diagnostic potential, the lack of a proprietary platform or novel therapeutic modality limits the overall IP strength."
+      }
+    },
+    "pi": "Michal Linial",
+    "pi_full_name": "Michal Linial",
+    "pi_email": "michall@mail.huji.ac.il.",
+    "pi_affiliation": "Department of Biological Chemistry, The Life Science Institute, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 19,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 3,
+    "hts_reason": "The paper focuses on bioinformatic signatures of lncRNAs rather than identifying a single druggable target or an assay suitable for high-throughput chemical screening. While it links lncRNAs to breast cancer, it lacks a specific molecular target and a scalable screening assay.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
@@ -12362,6 +12416,60 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43174968",
+    "title": "Factors Associated with Skin Carotenoid Levels in Israeli Patients with Age-Related Macular Degeneration: A Cross-Sectional Study.",
+    "authors": [
+      "Tzippora Greenberg",
+      "Itay Chowers"
+    ],
+    "journal": "Nutrients",
+    "date": "2026 Nov 28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174968/",
+    "source": "PubMed",
+    "score": 21,
+    "summary": "This study investigates how skin carotenoid levels, measured via reflection spectroscopy, correlate with diet and supplementation in patients with age-related macular degeneration. The findings show that these levels are linked to produce intake and AREDS2 supplement use but do not significantly differ between AMD and control groups.",
+    "opportunity": "The use of non-invasive reflection spectroscopy to monitor nutritional biomarkers offers a pathway for personalized nutrition platforms and diagnostic tools for ocular health management.",
+    "fields": [
+      "Diagnostics",
+      "Medical Device",
+      "FoodTech",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study is a clinical observational assessment of existing biomarkers and dietary factors rather than the development of a new technology or therapeutic paradigm. While it validates the use of reflection spectroscopy in a specific patient cohort, it does not present a groundbreaking scientific discovery or a novel technical method."
+      },
+      "commercial_potential": {
+        "score": 4,
+        "reason": "While the study validates reflection spectroscopy as a proxy for carotenoid levels, the findings show no significant difference in SC scores between AMD and control groups, limiting its immediate utility as a diagnostic or monitoring tool. The commercial path is relegated to a supportive wellness metric rather than a high-value clinical intervention or diagnostic device."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "The target market addresses Age-Related Macular Degeneration, a massive and growing global prevalence driven by aging populations, though the specific application of skin carotenoid monitoring represents a niche diagnostic or monitoring segment within the broader ophthalmic market."
+      },
+      "trl": {
+        "score": 4,
+        "reason": "The study validates the use of reflection spectroscopy as a non-invasive measurement tool in a clinical cohort, moving it beyond pure theory toward clinical utility. However, it remains an observational cross-sectional study rather than a clinical trial for a new therapeutic or a validated diagnostic device ready for market deployment."
+      },
+      "ip_strength": {
+        "score": 3,
+        "reason": "The study is a clinical observation of existing dietary associations rather than a novel device or molecule, offering little inherent IP. While reflection spectroscopy is a tool, the paper describes its application to validate correlations rather than presenting a proprietary, defensible technological advancement."
+      }
+    },
+    "pi": "Itay Chowers",
+    "pi_full_name": "Itay Chowers",
+    "pi_email": "",
+    "pi_affiliation": "Department of Ophthalmology, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, POB 12000, Jerusalem 91120, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 11,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 2,
+    "hts_reason": "The paper is a cross-sectional observational study focusing on nutritional biomarkers (carotenoids) in patients, which lacks a defined molecular target for drug discovery and does not describe a high-throughput screening assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43176067",
     "title": "Dilated Cardiomyopathy in ",
     "authors": [
@@ -14093,60 +14201,6 @@
     "hts_score": 1,
     "hts_reason": "The paper presents a benchmark framework for phenotype prediction from metagenomic data; it does not identify a specific new molecule or target, nor link it to a disease, and it does not describe a testable assay for a particular target.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43176656",
-    "title": "Transition-Based Analysis Distinguishes Stage-Associated and Subtype-Specific lncRNA Signatures in Breast Cancer.",
-    "authors": [
-      "Stav Zok",
-      "Michal Linial"
-    ],
-    "journal": "Cells",
-    "date": "2026-12-05",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43176656/",
-    "source": "PubMed",
-    "score": 19,
-    "summary": "This research develops a transition-based computational method to identify specific long non-coding RNAs (lncRNAs) that act as biomarkers for breast cancer progression and molecular subtyping. By mapping gene expression shifts across clinical stages, the study provides a high-resolution framework for categorizing tumors based on their unique regulatory landscape.",
-    "opportunity": "This methodology can be commercialized as a precision diagnostics software platform that improves patient stratification and clinical decision-making by predicting breast cancer stage and subtype from genomic data.",
-    "fields": [
-      "Diagnostics",
-      "Genomics",
-      "Software/AI",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The paper applies existing transition-based analysis methods to known lncRNA datasets, which represents incremental bioinformatic refinement rather than a fundamental scientific breakthrough or a novel platform technology. It lacks the transformative innovation required to achieve a high score in deep-tech investment terms."
-      },
-      "commercial_potential": {
-        "score": 4,
-        "reason": "While the identification of lncRNA signatures offers a foundation for potential diagnostic biomarkers, the study is purely analytical and lacks the experimental validation or clinical utility data required to demonstrate a clear path to a commercial product. The transition-based methodology remains in the domain of basic computational research rather than an actionable, protectable diagnostic platform."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "The paper addresses the breast cancer diagnostics market, which is massive and high-value, but the research focuses on lncRNA biomarkers that are currently in an early exploratory stage compared to established liquid biopsy or genomics platforms."
-      },
-      "trl": {
-        "score": 2,
-        "reason": "This study represents fundamental computational biology and biomarker discovery at an early, hypothesis-generating stage. It lacks the experimental validation, clinical data, or diagnostic device development required to move toward commercial application."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The paper focuses on bioinformatics-based identification of biomarker signatures, which generally faces high hurdles for patentability due to natural law exclusions and difficulty in establishing non-obviousness. Without a novel experimental platform or unique composition of matter, these diagnostic signatures lack the robust, enforceable IP moat required for deep-tech investment."
-      }
-    },
-    "pi": "Michal Linial",
-    "pi_full_name": "Michal Linial",
-    "pi_email": "michall@mail.huji.ac.il.",
-    "pi_affiliation": "Department of Biological Chemistry, The Life Science Institute, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 3,
-    "hts_reason": "The paper focuses on bioinformatic signatures of lncRNAs rather than identifying a single druggable target or an assay suitable for high-throughput chemical screening. While it links lncRNAs to breast cancer, it lacks a specific molecular target and a scalable screening assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43112335",
@@ -16282,7 +16336,7 @@
     "pi_email": "dekstein@hadassah.org.il.",
     "pi_affiliation": "Department of Neurology, the Agnes Ginges Center for Human Neurogenetics, Hadassah Medical Center, Jerusalem, Israel; Faculty of Medicine, the Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: dekstein@hadassah.org.il.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 17,
+    "prev_score": "17",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 1,
@@ -16346,63 +16400,6 @@
     "hts_score": 1,
     "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it focuses on clinical prediction using lab tests and machine learning, lacking a defined assay for a molecular target.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43150252",
-    "title": "Trends in living kidney donation: a compositional shift toward male predominance associated with altruistic donation in Israel.",
-    "authors": [
-      "Roei Barkai",
-      "Irit Mor Yosef Levi",
-      "Ashraf Imam",
-      "Michael Rivin",
-      "Roy Abel",
-      "Michal Dranitzki Elhalel",
-      "Keren Tzukert"
-    ],
-    "journal": "BMC nephrology",
-    "date": "2026-09-16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43150252/",
-    "source": "PubMed",
-    "score": 16,
-    "summary": "This research identifies a recent shift in Israel where male donors now outnumber female donors for altruistic living kidney donations. The study tracks demographic trends in organ transplantation to better understand the changing societal motivations behind medical donation.",
-    "opportunity": "This data provides critical insights for healthcare providers and non-profits to optimize organ donor recruitment strategies and patient-matching algorithms for transplantation programs.",
-    "fields": [
-      "Clinical",
-      "Other"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This study is an observational epidemiological analysis of historical demographic trends in organ donation, which contributes to public health monitoring rather than introducing groundbreaking scientific or technological innovation. It describes a shift in population behavior without proposing novel clinical interventions, platform technologies, or protectable intellectual property."
-      },
-      "commercial_potential": {
-        "score": 1,
-        "reason": "This paper is a retrospective sociological and epidemiological analysis of kidney donation demographics with no clear pathway to a proprietary product, platform technology, or licensable IP. It offers descriptive insights into public health trends rather than a scalable commercial solution."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "This research analyzes sociodemographic trends in living kidney donation rather than developing a commercial therapeutic, diagnostic, or technological intervention. As a clinical observational study, it lacks a scalable market opportunity or addressable demand for an investable product."
-      },
-      "trl": {
-        "score": 10,
-        "reason": "This is a retrospective clinical study based on established healthcare data, representing a finished, real-world application of medical practice rather than an experimental technology. It evaluates existing clinical trends and altruistic donation programs that are already fully operational and integrated into the national healthcare infrastructure."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper is a retrospective sociological and clinical observational study regarding demographic trends in kidney donation, which contains no novel technical, molecular, or device-based innovations eligible for intellectual property protection."
-      }
-    },
-    "pi": "Keren Tzukert",
-    "pi_full_name": "Keren Tzukert",
-    "pi_email": "Kerentz@hadassah.org.il.",
-    "pi_affiliation": "Department of Nephrology & Hypertension, Hadassah Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, 9112001, Israel. Kerentz@hadassah.org.il.; Department of Nephrology & Hypertension, Hadassah- Hebrew University Medical Center, Kiryat Hadassah, POB 12000, Jerusalem, 91120, Israel. Kerentz@hadassah.org.il.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 1,
-    "hts_reason": "This paper is a demographic/sociological study regarding kidney donation trends and does not identify a molecular target, a disease mechanism for drug intervention, or any screening assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43108092",
@@ -17368,6 +17365,127 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43158209",
+    "title": "The enduring imprint of childhood trauma: divergent trajectories of perinatal dissociation and their impact on maternal-infant bonding.",
+    "authors": [
+      "Sharon Florentin",
+      "Keren Avirame",
+      "Amit Klein",
+      "Moriah Azoulay",
+      "Adi Klein",
+      "Tamuz Weinberger",
+      "Neta Elbaz Hemo",
+      "Noa Yakirevich Amir",
+      "Shiri Ben-David",
+      "Neta Levin",
+      "Atira Bick",
+      "Oren Tene",
+      "Inbal Reuveni"
+    ],
+    "journal": "European journal of psychotraumatology",
+    "date": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158209/",
+    "source": "PubMed",
+    "score": 14,
+    "summary": "This longitudinal study examines how childhood trauma influences dissociation levels during the perinatal period and its subsequent impact on mother-infant bonding. It identifies dissociation as a critical, often overlooked factor in maternal mental health that goes beyond traditional depression and anxiety diagnoses.",
+    "opportunity": "There is a commercial opening for digital mental health platforms or diagnostic screening tools that specifically target dissociation and trauma-informed care to improve maternal-infant health outcomes.",
+    "fields": [
+      "Neuroscience",
+      "Clinical",
+      "Software/AI"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 5,
+        "reason": "The study identifies a significant transdiagnostic link between dissociation and bonding, but it primarily provides longitudinal characterization of known clinical phenomena rather than introducing a novel mechanism or a disruptive technological framework."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The paper is a longitudinal observational study that identifies clinical correlations rather than a novel therapeutic, diagnostic tool, or proprietary technology. While it provides valuable insights for mental health frameworks, it lacks a direct pathway to a protectable product or scalable commercial application."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The paper describes a longitudinal observational study of a specific psychological phenomenon rather than a scalable therapeutic product, diagnostic tool, or platform technology. While the clinical need is present, there is no commercial application or addressable market defined within this academic research."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is a fundamental longitudinal observational study focused on characterising psychological phenomena rather than developing a specific medical device, therapeutic intervention, or diagnostic tool. It provides descriptive academic insights that lack a concrete technical prototype or immediate path to commercial application."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a longitudinal observational study focusing on clinical psychology and behavioral observations, which lacks any proprietary technology, novel biomarkers, or patentable methodologies. The findings are academic and descriptive in nature, providing no basis for intellectual property protection or technical defensibility."
+      }
+    },
+    "pi": "Inbal Reuveni",
+    "pi_full_name": "Inbal Reuveni",
+    "pi_email": "",
+    "pi_affiliation": "Psychiatry Division, Tel Aviv Sourasky University Medical Center, Tel Aviv, Israel.; Gray School of Medicine, Tel Aviv University, Tel Aviv, Israel.; Department of Psychiatry, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 12,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 1,
+    "hts_reason": "This paper is a clinical/psychological study focused on behavioral trajectories and maternal-infant bonding; it lacks a molecular or druggable target, a biochemical disease mechanism, and any assay suitable for high-throughput screening.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43174338",
+    "title": "Comparative Evaluation of Two-Dimensional Axial and Three-Dimensional Multiplanar Reconstruction for Right Mainstem Bronchial Morphometry.",
+    "authors": [
+      "Ruth Shaylor",
+      "Netanel Sharabi",
+      "David E Kozuch",
+      "Jacob Dyckman",
+      "Evgeni Gershman"
+    ],
+    "journal": "Diagnostics (Basel, Switzerland)",
+    "date": "2026 Nov 24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174338/",
+    "source": "PubMed",
+    "score": 14,
+    "summary": "The study compares two different methods of reconstructing 3D images of the right mainstem bronchus to measure its physical dimensions more accurately. It aims to determine whether multiplanar reconstruction provides a more precise way to assess airway morphology compared to standard 2D axial imaging.",
+    "opportunity": "This research supports the development of high-precision volumetric imaging software for pulmonary diagnostics and preoperative planning in bronchoscopic interventions.",
+    "fields": [
+      "Medical Device",
+      "Diagnostics",
+      "Imaging",
+      "Software/AI"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The paper appears to be a comparative methodological study of existing imaging reconstruction techniques rather than the development of a new algorithm or technology. It focuses on evaluating established clinical workflows for morphometry rather than introducing groundbreaking scientific innovation."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The paper appears to be a methodological validation study comparing imaging reconstruction techniques rather than a novel technology or device. While it provides clinical insight, it lacks the characteristics of a scalable product, platform, or licensable intellectual property."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The paper describes a niche technical optimization of imaging reconstruction methods rather than a broad clinical application or new diagnostic platform. The addressable market is limited to specific radiological research or niche pulmonary morphology studies rather than a widespread clinical workflow solution."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "This is a retrospective comparative study evaluating imaging reconstruction techniques, representing fundamental academic research rather than a developed technology or product. It focuses on method validation within a clinical research setting rather than a tool ready for commercial deployment."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The paper appears to be a clinical or methodological comparative study of existing imaging techniques rather than a novel device or software invention. It lacks evidence of a patentable algorithm, proprietary hardware, or a unique technical breakthrough that would constitute defensible IP."
+      }
+    },
+    "pi": "Evgeni Gershman",
+    "pi_full_name": "Evgeni Gershman",
+    "pi_email": "",
+    "pi_affiliation": "Pulmonary Institute, Kaplan Medical Center, Rehovot 7661041, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem 9190500, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 13,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 1,
+    "hts_reason": "This paper is a purely descriptive radiological study focused on imaging techniques for bronchial morphology and lacks a molecular target, a disease-specific biological mechanism, or any biochemical assay relevant to HTS.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43054880",
     "title": "Unusual malignant bradycardia in a patient with left bundle branch block after transcatheter aortic valve replacement.",
     "authors": [
@@ -18096,63 +18214,6 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
-    "id": "pubmed_43174338",
-    "title": "Comparative Evaluation of Two-Dimensional Axial and Three-Dimensional Multiplanar Reconstruction for Right Mainstem Bronchial Morphometry.",
-    "authors": [
-      "Ruth Shaylor",
-      "Netanel Sharabi",
-      "David E Kozuch",
-      "Jacob Dyckman",
-      "Evgeni Gershman"
-    ],
-    "journal": "Diagnostics (Basel, Switzerland)",
-    "date": "2026 Nov 24",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43174338/",
-    "source": "PubMed",
-    "score": 13,
-    "summary": "This study evaluates the precision of different imaging reconstruction techniques, comparing 2D axial views against 3D multiplanar reconstruction for measuring the right mainstem bronchus. The research aims to determine which radiographic processing method provides more accurate anatomical data for clinical assessment of the airways.",
-    "opportunity": "The findings can be integrated into clinical decision support software or automated surgical planning tools to standardize airway measurements for bronchoscopy and thoracic interventions.",
-    "fields": [
-      "Medical Device",
-      "Imaging",
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This study performs a routine comparative analysis of existing imaging reconstruction techniques (2D vs. 3D) for anatomical measurement, representing incremental validation rather than original technical innovation. It lacks the novel methodology or platform-level breakthrough required to disrupt current clinical imaging standards."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "This study focuses on a narrow methodological comparison of imaging techniques for anatomical measurement, which lacks the novelty or transformative capability required to form a proprietary product or scalable clinical tool. It represents a incremental clinical observation rather than a platform-enabling technology or an intellectual property-generating innovation."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "This study focuses on a narrow technical comparison of imaging reconstruction methods for specific bronchial measurements, which lacks broad commercial scalability or significant market-making potential. It serves as a niche clinical utility study rather than a platform technology or high-demand medical product."
-      },
-      "trl": {
-        "score": 6,
-        "reason": "The study focuses on comparing existing imaging reconstruction techniques in a clinical diagnostic context rather than developing new, protectable, or novel platform technologies. While it has clear clinical relevance, it represents an incremental methodological validation rather than a leap toward commercial product innovation."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "The paper describes a comparative clinical evaluation of standard imaging modalities (2D vs 3D reconstruction) for anatomical measurement, which constitutes clinical observation rather than novel, patentable technological innovation. There is no underlying proprietary software, unique algorithm, or device methodology described that would meet the threshold for intellectual property protection."
-      }
-    },
-    "pi": "Evgeni Gershman",
-    "pi_full_name": "Evgeni Gershman",
-    "pi_email": "",
-    "pi_affiliation": "Pulmonary Institute, Kaplan Medical Center, Rehovot 7661041, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem 9190500, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 1,
-    "hts_reason": "This paper is a purely descriptive radiological study focused on imaging techniques for bronchial morphology and lacks a molecular target, a disease-specific biological mechanism, or any biochemical assay relevant to HTS.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_42980509",
     "title": "Negative Affect, but Not Inhibitory Control, Predicts Real-World Smoking: A Prospective Ecological Momentary Assessment Study.",
     "authors": [
@@ -18485,70 +18546,6 @@
     "hts_score": 2,
     "hts_reason": "The paper describes an epidemiological association between nicotine dependence and age-related macular degeneration using electronic health records, which lacks a specific molecular target and a testable biochemical or cellular assay for high-throughput screening.",
     "hts_eval_model": "gemma-4-26b-a4b-it"
-  },
-  {
-    "id": "pubmed_43158209",
-    "title": "The enduring imprint of childhood trauma: divergent trajectories of perinatal dissociation and their impact on maternal-infant bonding.",
-    "authors": [
-      "Sharon Florentin",
-      "Keren Avirame",
-      "Amit Klein",
-      "Moriah Azoulay",
-      "Adi Klein",
-      "Tamuz Weinberger",
-      "Neta Elbaz Hemo",
-      "Noa Yakirevich Amir",
-      "Shiri Ben-David",
-      "Neta Levin",
-      "Atira Bick",
-      "Oren Tene",
-      "Inbal Reuveni"
-    ],
-    "journal": "European journal of psychotraumatology",
-    "date": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43158209/",
-    "source": "PubMed",
-    "score": 12,
-    "summary": "This research investigates how childhood trauma impacts perinatal dissociation and subsequent maternal-infant bonding dynamics. It provides insights into the psychological mechanisms that link early-life adversity to long-term caregiving behaviors and developmental health.",
-    "opportunity": "This data could inform the development of AI-driven digital health screening tools or personalized mental health interventions designed to predict and improve maternal-infant attachment outcomes.",
-    "fields": [
-      "Clinical",
-      "Neuroscience",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "This research addresses a well-established area of developmental psychology and clinical psychiatry, likely representing an incremental contribution to existing literature rather than a disruptive or paradigm-shifting scientific breakthrough. It lacks the technical or platform-based innovation typically required for high scores in deep-tech investment contexts."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "This research is focused on clinical psychology and longitudinal observational outcomes, which lacks the clear path to a patentable product, diagnostic device, or scalable therapeutic intervention required for high commercial potential. While it identifies a population for future intervention, the work itself is theoretical and descriptive rather than a tangible technology."
-      },
-      "market_size": {
-        "score": 4,
-        "reason": "While childhood trauma and maternal mental health represent significant public health concerns, the research focus on perinatal dissociation is highly specialized and lacks a clear path to a high-value commercial application or mass-market therapeutic intervention. The addressable demand is constrained to niche clinical diagnostics or therapy support rather than a scalable platform or high-growth market opportunity."
-      },
-      "trl": {
-        "score": 2,
-        "reason": "This is a foundational behavioral science study focused on clinical observations and psychological mechanisms rather than a deployable technology or therapeutic product. It remains in the exploratory/diagnostic research phase with no clear path to commercialization or technological application."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper presents observational clinical research in psychology, which is not eligible for patent protection as it describes natural phenomena and mental processes. It lacks the technical or industrial utility required to establish defensible intellectual property."
-      }
-    },
-    "pi": "Inbal Reuveni",
-    "pi_full_name": "Inbal Reuveni",
-    "pi_email": "",
-    "pi_affiliation": "Psychiatry Division, Tel Aviv Sourasky University Medical Center, Tel Aviv, Israel.; Gray School of Medicine, Tel Aviv University, Tel Aviv, Israel.; Department of Psychiatry, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 1,
-    "hts_reason": "This paper is a clinical/psychological study focused on behavioral trajectories and maternal-infant bonding; it lacks a molecular or druggable target, a biochemical disease mechanism, and any assay suitable for high-throughput screening.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43175030",
@@ -19506,58 +19503,6 @@
     "hts_score": 2,
     "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it merely describes clinical entities and complications associated with facial nerve palsy, with no assay or method presented.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43174968",
-    "title": "Factors Associated with Skin Carotenoid Levels in Israeli Patients with Age-Related Macular Degeneration: A Cross-Sectional Study.",
-    "authors": [
-      "Tzippora Greenberg",
-      "Itay Chowers"
-    ],
-    "journal": "Nutrients",
-    "date": "2026 Nov 28",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43174968/",
-    "source": "PubMed",
-    "score": 11,
-    "summary": "This study investigates the correlation between skin carotenoid levels and Age-Related Macular Degeneration (AMD) in an Israeli patient cohort. By identifying biomarkers for eye health, the researchers seek to better understand the nutritional and systemic factors influencing degenerative retinal conditions.",
-    "opportunity": "The findings support the development of non-invasive, point-of-care diagnostic tools that use skin carotenoid monitoring to assess ocular health and risk for age-related vision loss.",
-    "fields": [
-      "Diagnostics",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This study is a descriptive, cross-sectional observational analysis that adds incremental data to the established field of nutritional biomarkers, lacking the transformative mechanism, novel therapeutic modality, or disruptive technology required for a higher novelty score."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "This study is purely observational and epidemiological, lacking the invention of a novel diagnostic tool, therapeutic agent, or proprietary platform. It describes clinical correlations rather than establishing a defendable intellectual property position or a clear path to commercialization."
-      },
-      "market_size": {
-        "score": 4,
-        "reason": "While Age-Related Macular Degeneration (AMD) represents a significant global clinical market, this paper is a narrow, observational cross-sectional study of skin carotenoid levels in a specific regional cohort, lacking a direct therapeutic or diagnostic commercial application. It contributes to nutritional science rather than addressing a scalable market opportunity for a new technology or intervention."
-      },
-      "trl": {
-        "score": 2,
-        "reason": "This is a clinical observational study evaluating existing correlations in a patient cohort, representing foundational research rather than the development of a commercial technology, device, or therapeutic. It does not involve the engineering or validation of a new tool or intervention."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This study is an observational analysis of clinical correlations rather than an invention, discovery of a novel molecule, or development of a proprietary technology. As a cross-sectional study, it lacks the novelty, inventive step, and industrial application required for patentability or defensible intellectual property."
-      }
-    },
-    "pi": "Itay Chowers",
-    "pi_full_name": "Itay Chowers",
-    "pi_email": "",
-    "pi_affiliation": "Department of Ophthalmology, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, POB 12000, Jerusalem 91120, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 2,
-    "hts_reason": "The paper is a cross-sectional observational study focusing on nutritional biomarkers (carotenoids) in patients, which lacks a defined molecular target for drug discovery and does not describe a high-throughput screening assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43071348",
@@ -21306,7 +21251,7 @@
     "pi_email": "",
     "pi_affiliation": "Department of Ophthalmology, Hadassah Medical Center, Jerusalem 9112001, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem 9112102, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 8,
+    "prev_score": "8",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 1,
@@ -21805,6 +21750,63 @@
     "hts_score": 1,
     "hts_reason": "The paper describes an epidemiological or comparative clinical study and does not identify a specific molecular target, a specific molecule, or a laboratory assay suitable for high-throughput screening.",
     "hts_eval_model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "id": "pubmed_43150252",
+    "title": "Trends in living kidney donation: a compositional shift toward male predominance associated with altruistic donation in Israel.",
+    "authors": [
+      "Roei Barkai",
+      "Irit Mor Yosef Levi",
+      "Ashraf Imam",
+      "Michael Rivin",
+      "Roy Abel",
+      "Michal Dranitzki Elhalel",
+      "Keren Tzukert"
+    ],
+    "journal": "BMC nephrology",
+    "date": "2026-09-16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150252/",
+    "source": "PubMed",
+    "score": 7,
+    "summary": "The study analyzes a significant shift in kidney donor demographics in Israel, noting that the rise of altruistic donation has increased the proportion of male donors. This longitudinal data highlights how organized donation programs can fundamentally change the socio-demographic profile of organ procurement.",
+    "opportunity": "The data suggests a growing market for non-directed donor screening platforms and specialized clinical management tools tailored to the unique physiological and demographic profiles of altruistic donors.",
+    "fields": [
+      "Clinical",
+      "Software/AI"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 2,
+        "reason": "The study is a retrospective epidemiological observation of demographic shifts rather than a novel scientific discovery or technological innovation. It provides localized clinical insight into donation trends but lacks the groundbreaking methodology or transformative scientific principles required for high novelty."
+      },
+      "commercial_potential": {
+        "score": 1,
+        "reason": "This is an epidemiological observational study describing demographic shifts in kidney donation patterns and does not present a new medical device, therapeutic, or biotechnological platform. It provides social and clinical insights but lacks a direct pathway to a licensable product or proprietary technology."
+      },
+      "market_size": {
+        "score": 2,
+        "reason": "The paper is a retrospective clinical observational study of donor demographics and does not describe a commercial product, technology, or therapeutic intervention with an addressable market. It lacks any direct implications for market size or economic value creation."
+      },
+      "trl": {
+        "score": 1,
+        "reason": "This is a retrospective epidemiological study analyzing population trends rather than the development of a new medical technology or therapeutic intervention. It offers clinical insight but does not represent a technology progressing through readiness levels toward commercialization."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a retrospective epidemiological study of sociological and demographic trends in kidney donation; it contains no novel technology, molecular entities, or proprietary methods that are subject to patent protection or technical defensibility."
+      }
+    },
+    "pi": "Keren Tzukert",
+    "pi_full_name": "Keren Tzukert",
+    "pi_email": "Kerentz@hadassah.org.il.",
+    "pi_affiliation": "Department of Nephrology & Hypertension, Hadassah Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, 9112001, Israel. Kerentz@hadassah.org.il.; Department of Nephrology & Hypertension, Hadassah- Hebrew University Medical Center, Kiryat Hadassah, POB 12000, Jerusalem, 91120, Israel. Kerentz@hadassah.org.il.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 16,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 1,
+    "hts_reason": "This paper is a demographic/sociological study regarding kidney donation trends and does not identify a molecular target, a disease mechanism for drug intervention, or any screening assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_42947254",
@@ -22587,8 +22589,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43158772/",
     "source": "PubMed",
     "score": 5,
-    "summary": "This paper discusses a clinical case of pneumobilia, a condition characterized by the presence of gas within the biliary tree. It serves primarily as a medical report on the diagnostic presentation and underlying causes of this specific radiological finding.",
-    "opportunity": "The case report holds no direct commercial investment value, as it describes a standard clinical observation rather than a novel technology, drug, or diagnostic tool.",
+    "summary": "This paper appears to be a clinical case report describing an unusual presentation of air within the biliary ducts. It likely focuses on the radiographic or pathological identification of pneumobilia in a specific patient context.",
+    "opportunity": "There is no significant commercial opportunity as this is a single clinical case study rather than a scalable technology or discovery.",
     "fields": [
       "Clinical",
       "Imaging"
@@ -22596,32 +22598,32 @@
     "score_breakdown": {
       "novelty": {
         "score": 1,
-        "reason": "This paper represents a standard clinical case report documenting a known medical phenomenon (pneumobilia), which offers no new scientific methodology, technological innovation, or groundbreaking discovery."
+        "reason": "The title refers to a clinical observation of a known medical phenomenon rather than a novel scientific discovery or technological innovation. Without an abstract, the title suggests a descriptive case report which lacks the transformative potential required for a high novelty score."
       },
       "commercial_potential": {
         "score": 1,
-        "reason": "This is a clinical case report of a medical anomaly ('unusual pneumobilia'), which describes a specific patient observation rather than a novel technology, drug, or scalable product."
+        "reason": "The title suggests a clinical case report regarding a medical symptom rather than a novel technology, therapeutic, or platform. Without an abstract or technical substance, there is no evidence of a translatable product or intellectual property."
       },
       "market_size": {
         "score": 1,
-        "reason": "This is a single clinical case report of an unusual medical presentation, which possesses no commercial scalability or targetable market segment."
+        "reason": "The title refers to a specific clinical finding (pneumobilia) rather than a therapeutic intervention, diagnostic tool, or technology, making it impossible to define a market size or addressable demand."
       },
       "trl": {
         "score": 1,
-        "reason": "This is a single-patient case report describing a clinical observation of pneumobilia, which constitutes descriptive medical literature rather than a technological development, invention, or investable asset."
+        "reason": "The title indicates a clinical case report describing a specific medical finding rather than a development of a new technology, tool, or therapeutic intervention."
       },
       "ip_strength": {
         "score": 1,
-        "reason": "This paper is a clinical case report describing a medical observation (pneumobilia) rather than a novel invention, technology, or composition of matter. It lacks any proprietary technical advancement, method, or platform that could be subject to intellectual property protection."
+        "reason": "The title refers to a clinical observation of a medical condition rather than a novel technology, product, or invention. There is no evidence of patentable subject matter or proprietary technical innovation provided."
       }
     },
     "pi": "Ami Schattner",
     "pi_full_name": "Ami Schattner",
     "pi_email": "amischatt@gmail.com.",
     "pi_affiliation": "Department of Medicine, Sanz Medical Centre, Laniado University Hospital, Netanya, Israel. amischatt@gmail.com.; Faculty of Medicine, Hebrew University Hadassah Medical School, Jerusalem, Israel. amischatt@gmail.com.; Adelson School of Medicine, Ariel University, Ariel, Israel. amischatt@gmail.com.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 5,
+    "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 1,
     "hts_reason": "This is a clinical case report describing a radiological finding (pneumobilia) rather than a molecular target, disease mechanism, or HTS-compatible assay.",
