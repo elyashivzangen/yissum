@@ -9339,6 +9339,61 @@
     "hts_eval_model": "groq:llama-3.1-8b-instant"
   },
   {
+    "id": "pubmed_43149853",
+    "title": "Stage-specific multinucleation in cleavage-stage embryos is differentially associated with embryo aneuploidy.",
+    "authors": [
+      "Rona Halevy Amiran",
+      "Yael Harir",
+      "Yuval Or"
+    ],
+    "journal": "In vitro cellular & developmental biology. Animal",
+    "date": "2026-12-07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149853/",
+    "source": "PubMed",
+    "score": 24,
+    "summary": "This study identifies that multinucleation in embryos at the four-cell stage is a strong indicator of chromosomal abnormalities, whereas at the two-cell stage it is not. These findings suggest that timing the observation of cell nuclei can improve the accuracy of non-invasive embryo screening.",
+    "opportunity": "Developing time-lapse imaging algorithms and automated diagnostic software for IVF clinics to non-invasively predict embryo aneuploidy using stage-specific morphological markers.",
+    "fields": [
+      "Diagnostics",
+      "Imaging",
+      "Software/AI",
+      "Genomics"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The study provides incremental clinical insight by refining the timing of a known morphological marker, but it does not introduce a new biological mechanism or a transformative diagnostic technology. It validates existing observation parameters (multinucleation) rather than establishing a novel predictive platform."
+      },
+      "commercial_potential": {
+        "score": 6,
+        "reason": "The finding provides a high-value biomarker for non-invasive embryo selection that can be integrated into existing time-lapse imaging software, though its commercial value is limited by being a diagnostic refinement rather than a standalone platform."
+      },
+      "market_size": {
+        "score": 5,
+        "reason": "The research addresses a specific diagnostic niche within the existing IVF market, but the total addressable market is limited to a subset of clinical fertility patients undergoing PGT-A. While it offers incremental value for embryo selection, it is an optimization of a current workflow rather than a massive, standalone market expansion."
+      },
+      "trl": {
+        "score": 6,
+        "reason": "The study utilizes existing clinical technology (time-lapse imaging and PGT-A) to identify a new diagnostic biomarker, moving it toward clinical implementation. However, it remains a retrospective observational study that requires prospective clinical validation before being integrated into standard IVF protocols."
+      },
+      "ip_strength": {
+        "score": 3,
+        "reason": "The innovation is an observational clinical correlation using existing time-lapse imaging technology, which lacks novel hardware or proprietary algorithms that would be highly patentable. Defensibility is low as the finding constitutes a clinical diagnostic observation rather than a protected technological platform."
+      }
+    },
+    "pi": "Yuval Or",
+    "pi_full_name": "Rona Halevy Amiran",
+    "pi_email": "ronaha@clalit.org.il.",
+    "pi_affiliation": "IVF Unit, Department of Obstetrics and Gynecology, Kaplan Medical Center, Affiliated with the Faculty of Medicine, The Hebrew University of Jerusalem, Rehovot, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 23,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 2,
+    "hts_reason": "The paper identifies a cellular phenomenon (multinucleation) rather than a druggable molecular target and lacks an assay suitable for high-throughput chemical screening.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43148908",
     "title": "FIB-4 Index and Risk of Incident Chronic Kidney Disease: A Large Population-Based Cohort Study.",
     "authors": [
@@ -10197,7 +10252,7 @@
     "pi_email": "",
     "pi_affiliation": "Leukemia Service, Department of Hematology, Hadassah Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 26,
+    "prev_score": "26",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 3,
@@ -10260,61 +10315,6 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
-    "id": "pubmed_43149853",
-    "title": "Stage-specific multinucleation in cleavage-stage embryos is differentially associated with embryo aneuploidy.",
-    "authors": [
-      "Rona Halevy Amiran",
-      "Yael Harir",
-      "Yuval Or"
-    ],
-    "journal": "In vitro cellular & developmental biology. Animal",
-    "date": "2026-12-07",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43149853/",
-    "source": "PubMed",
-    "score": 23,
-    "summary": "This research analyzes how the presence of multiple nuclei in early-stage embryos correlates with chromosomal abnormalities, known as aneuploidy. By identifying specific developmental stages where multinucleation serves as a reliable marker, the study provides a new framework for evaluating embryo viability in fertility treatments.",
-    "opportunity": "This discovery enables the development of AI-driven, automated imaging software for IVF clinics to improve embryo selection success rates by non-invasively predicting chromosomal health.",
-    "fields": [
-      "Diagnostics",
-      "Software/AI",
-      "Clinical",
-      "Imaging"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The study addresses an established phenomenon (multinucleation) within a well-characterized clinical field (IVF/embryology), representing an incremental refinement of existing diagnostic criteria rather than a groundbreaking technological or biological discovery. While clinically useful for morphokinetic grading, it does not introduce a novel platform or paradigm-shifting scientific innovation."
-      },
-      "commercial_potential": {
-        "score": 7,
-        "reason": "This research provides a clear diagnostic biomarker for preimplantation genetic testing, offering a direct pathway to improve IVF success rates and clinical embryology workflows. While highly actionable for clinical integration, its commercial potential is somewhat constrained by the current dominance of genetic screening methods and the procedural nature of the finding."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "The study addresses the multi-billion dollar IVF market, specifically targeting diagnostic improvements for preimplantation genetic testing, which is a high-value clinical niche. While technically significant, it is a incremental diagnostic refinement rather than a transformative platform, limiting its broader industrial scalability."
-      },
-      "trl": {
-        "score": 3,
-        "reason": "This is a fundamental academic study focused on observational developmental biology and embryo morphology, which serves as a necessary baseline for future diagnostic tools but lacks the translational validation or clinical implementation required for higher TRL scores."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "This paper reports an observational clinical finding regarding developmental biology patterns rather than a novel, protectable therapeutic or diagnostic method. The association between multinucleation and aneuploidy is a characterization of natural biological phenomena, which generally lacks the novelty and inventive step required for strong IP protection."
-      }
-    },
-    "pi": "Yuval Or",
-    "pi_full_name": "Rona Halevy Amiran",
-    "pi_email": "ronaha@clalit.org.il.",
-    "pi_affiliation": "IVF Unit, Department of Obstetrics and Gynecology, Kaplan Medical Center, Affiliated with the Faculty of Medicine, The Hebrew University of Jerusalem, Rehovot, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 2,
-    "hts_reason": "The paper identifies a cellular phenomenon (multinucleation) rather than a druggable molecular target and lacks an assay suitable for high-throughput chemical screening.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_43176656",
     "title": "Transition-Based Analysis Distinguishes Stage-Associated and Subtype-Specific lncRNA Signatures in Breast Cancer.",
     "authors": [
@@ -10361,7 +10361,7 @@
     "pi_email": "michall@mail.huji.ac.il.",
     "pi_affiliation": "Department of Biological Chemistry, The Life Science Institute, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 19,
+    "prev_score": "19",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 3,
@@ -11201,60 +11201,6 @@
     "hts_score": 1,
     "hts_reason": "The title and abstract are incomplete, providing no information regarding a specific target, disease link, or testable assay.",
     "hts_eval_model": "gemma-4-26b-a4b-it"
-  },
-  {
-    "id": "pubmed_43158187",
-    "title": "Perioperative decision-making and consent: shared, supported, substituted or doctor knows best?",
-    "authors": [
-      "Shiri Zarour",
-      "Stéphane Ledot",
-      "Yotam Weiss"
-    ],
-    "journal": "Current opinion in anaesthesiology",
-    "date": "2026-12-09",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43158187/",
-    "source": "PubMed",
-    "score": 22,
-    "summary": "This paper examines the evolution of perioperative decision-making models, shifting from traditional paternalism toward shared and supported decision-making frameworks. It analyzes the ethical and legal complexities of how surgical consent is obtained when patients require varying levels of autonomy or assistance.",
-    "opportunity": "There is a significant opportunity to develop AI-driven clinical decision support tools that standardize the consent process and ensure personalized, patient-centric communication in perioperative environments.",
-    "fields": [
-      "Software/AI",
-      "Clinical",
-      "Other"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This topic addresses well-established bioethical frameworks and clinical communication standards that have been extensively studied and debated for decades, offering no novel technical or scientific innovation. It represents a synthesis of existing procedural norms rather than a groundbreaking discovery or proprietary advancement."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "This paper addresses clinical ethics and decision-making frameworks, which lack clear intellectual property, proprietary technology, or scalable product potential. It provides qualitative guidance for medical practice rather than a protectable tool or platform for commercialization."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "Perioperative care is a massive, high-acuity segment of the global healthcare market involving virtually all surgical procedures, representing a significant volume of clinical activity. While the paper focuses on the qualitative process of informed consent rather than a specific commercial product, the underlying problem space addresses critical administrative and clinical bottlenecks in an essential multi-billion dollar market."
-      },
-      "trl": {
-        "score": 10,
-        "reason": "This is a scholarly analysis of clinical decision-making protocols that are already standard, widespread practice in hospital settings, representing a fully mature, operational workflow in healthcare."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper discusses medical ethics and clinical communication processes, which constitute non-patentable methodologies and subjective frameworks rather than technical inventions. There is no underlying intellectual property or proprietary technology that could establish a defensible market moat."
-      }
-    },
-    "pi": "Stéphane Ledot",
-    "pi_full_name": "Stéphane Ledot",
-    "pi_email": "",
-    "pi_affiliation": "Department of Anesthesiology, Critical Care and Pain Medicine, Hadassah Medical Organization and Hebrew University of Jerusalem, Faculty of Medicine, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 1,
-    "hts_reason": "This paper is a discussion on clinical decision-making and ethical consent in a perioperative setting; it does not identify a molecular target, link a target to a disease, or describe a biological assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43113264",
@@ -12462,7 +12408,7 @@
     "pi_email": "",
     "pi_affiliation": "Department of Ophthalmology, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, POB 12000, Jerusalem 91120, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 11,
+    "prev_score": "11",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 2,
@@ -17421,7 +17367,7 @@
     "pi_email": "",
     "pi_affiliation": "Psychiatry Division, Tel Aviv Sourasky University Medical Center, Tel Aviv, Israel.; Gray School of Medicine, Tel Aviv University, Tel Aviv, Israel.; Department of Psychiatry, The Hebrew University of Jerusalem, Jerusalem, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 12,
+    "prev_score": "12",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 1,
@@ -17478,7 +17424,7 @@
     "pi_email": "",
     "pi_affiliation": "Pulmonary Institute, Kaplan Medical Center, Rehovot 7661041, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem 9190500, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 13,
+    "prev_score": "13",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 1,
@@ -20706,6 +20652,59 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
+    "id": "pubmed_43158187",
+    "title": "Perioperative decision-making and consent: shared, supported, substituted or doctor knows best?",
+    "authors": [
+      "Shiri Zarour",
+      "Stéphane Ledot",
+      "Yotam Weiss"
+    ],
+    "journal": "Current opinion in anaesthesiology",
+    "date": "2026-12-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158187/",
+    "source": "PubMed",
+    "score": 9,
+    "summary": "This paper reviews different models of perioperative decision-making, focusing on how patients, clinicians, and surrogates navigate consent and clinical values before surgery. It identifies significant gaps in patient understanding and the practical implementation of patient-centered surgical care models.",
+    "opportunity": "Developing AI-driven patient communication tools or clinical decision support systems that standardize risk disclosure and capture patient values to improve surgical consent quality and outcomes.",
+    "fields": [
+      "Clinical",
+      "Software/AI"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 2,
+        "reason": "This is a qualitative literature review summarizing existing ethical frameworks and clinical guidelines rather than presenting new experimental data, novel methodologies, or technical breakthroughs. It synthesizes well-established concepts in bioethics without introducing a groundbreaking paradigm shift or protectable innovation."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a qualitative literature review focusing on ethical frameworks and clinical processes rather than a tangible technology, product, or proprietary platform. It provides conceptual guidance for clinical practice but lacks a clear pathway to a licensable or scalable commercial asset."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The paper is a qualitative clinical review of decision-making frameworks and ethical processes rather than a product or technology targeting a specific commercial market. While the problem of perioperative consent is universal, this work lacks a scalable, high-value solution or tool that would constitute a measurable addressable market."
+      },
+      "trl": {
+        "score": 1,
+        "reason": "This is a qualitative literature review discussing clinical ethics and decision-making frameworks rather than a technical development or a novel medical device/drug. It lacks a tangible technology or product to advance through a readiness scale."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a qualitative literature review focusing on clinical ethics and decision-making frameworks rather than a technical innovation or proprietary technology. It contains no patentable subject matter, novel algorithms, or hardware that could provide defensive intellectual property."
+      }
+    },
+    "pi": "Stéphane Ledot",
+    "pi_full_name": "Stéphane Ledot",
+    "pi_email": "",
+    "pi_affiliation": "Department of Anesthesiology, Critical Care and Pain Medicine, Hadassah Medical Organization and Hebrew University of Jerusalem, Faculty of Medicine, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 22,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 1,
+    "hts_reason": "This paper is a discussion on clinical decision-making and ethical consent in a perioperative setting; it does not identify a molecular target, link a target to a disease, or describe a biological assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43068369",
     "title": "[Direct percutaneous endoscopic jejunostomy using double-balloon enteroscopy in a patient with Roux-en-Y gastric bypass (RYGB): challenges in feeding tube insertion and management in complex anatomy].",
     "authors": [
@@ -21801,7 +21800,7 @@
     "pi_email": "Kerentz@hadassah.org.il.",
     "pi_affiliation": "Department of Nephrology & Hypertension, Hadassah Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, 9112001, Israel. Kerentz@hadassah.org.il.; Department of Nephrology & Hypertension, Hadassah- Hebrew University Medical Center, Kiryat Hadassah, POB 12000, Jerusalem, 91120, Israel. Kerentz@hadassah.org.il.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 16,
+    "prev_score": "16",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 1,
@@ -22622,7 +22621,7 @@
     "pi_email": "amischatt@gmail.com.",
     "pi_affiliation": "Department of Medicine, Sanz Medical Centre, Laniado University Hospital, Netanya, Israel. amischatt@gmail.com.; Faculty of Medicine, Hebrew University Hadassah Medical School, Jerusalem, Israel. amischatt@gmail.com.; Adelson School of Medicine, Ariel University, Ariel, Israel. amischatt@gmail.com.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 5,
+    "prev_score": "5",
     "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-15",
     "hts_score": 1,
