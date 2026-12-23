@@ -13,44 +13,45 @@
   "date": "2026-12-19",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43213820/",
   "source": "PubMed",
-  "score": 30,
-  "summary": "Researchers at Hebrew University of Jerusalem discovered that mycoviruses—viruses infecting fungi—can modulate the virulence of fungal pathogens affecting humans and animals. This suggests that manipulating these viral-fungal interactions could influence disease outcomes and fungal behavior.",
-  "opportunity": "Targeting mycovirus–fungus interactions offers a novel therapeutic strategy to reduce fungal virulence, opening avenues for antifungal drug development and adjunctive treatments.",
+  "score": 22,
+  "summary": "The paper explores how viruses living inside fungi (mycoviruses) can change how dangerous a fungus is to humans and animals. These hidden viral passengers can either weaken or strengthen fungal infections and change how they respond to existing antifungal drugs.",
+  "opportunity": "Developing mycovirus-based therapies or diagnostic tools to manipulate fungal virulence and overcome antifungal resistance in clinical settings.",
   "fields": [
    "Drug Discovery",
-   "Immunology",
-   "Clinical"
+   "Genomics",
+   "Synthetic Biology",
+   "Immunology"
   ],
   "added_date": "2026-12-21",
   "score_breakdown": {
    "novelty": {
-    "score": 7,
-    "reason": "The concept of mycoviruses influencing fungal virulence is emerging and offers a novel biological insight, but it builds on existing knowledge of viral modulation in other systems and has not yet demonstrated a transformative platform or near-market application."
+    "score": 5,
+    "reason": "The paper serves as a high-level conceptual review or perspective piece summarizing an emerging field rather than presenting a novel experimental discovery or a new technological platform. While it highlights a transformative biological paradigm, the work itself synthesizes existing knowledge of mycovirus-host interactions."
    },
    "commercial_potential": {
-    "score": 7,
-    "reason": "The study uncovers a novel regulatory role for mycoviruses in fungal virulence, indicating a promising platform for antifungal therapeutics or biocontrol agents, but the work is still at a basic discovery stage with no immediate product or licensing pathway defined."
+    "score": 4,
+    "reason": "While the concept identifies a novel biological mechanism for modulating virulence, the paper is a conceptual review rather than a demonstration of a specific, scalable platform or therapeutic lead. The commercial path from 'understanding mycoviral modulation' to a controlled, stable, and deliverable product remains highly speculative and technically unproven."
    },
    "market_size": {
-    "score": 8,
-    "reason": "The field targets a broad and growing market encompassing human and animal fungal infections and agricultural crop protection, offering significant commercial potential for novel antiviral and antifungal strategies."
+    "score": 7,
+    "reason": "The target market includes the massive global antifungal therapeutics and agricultural fungicide sectors, though specific commercial applications for mycovirus modulation are currently in the early discovery phase. While the addressable demand for treating fungal morbidity is vast, the technology is a novel modality that requires significant validation to capture high-value market segments."
    },
    "trl": {
     "score": 2,
-    "reason": "The title indicates a basic mechanistic study on how mycoviruses modulate virulence, suggesting early-stage fundamental research rather than a developed product or clinical application."
+    "reason": "This is a theoretical or review-style paper that identifies biological mechanisms rather than presenting a developed technology or therapeutic platform. It describes fundamental scientific concepts with 'emerging' potential, placing it at the earliest stages of basic research (TRL 1-2)."
    },
    "ip_strength": {
-    "score": 6,
-    "reason": "The concept of mycoviruses influencing fungal virulence is novel and could be patentable, but the lack of detailed methodology or specific therapeutic applications limits the defensibility and immediate commercial relevance."
+    "score": 4,
+    "reason": "The paper is a review of biological phenomena rather than a disclosure of a specific, novel composition of matter or engineered platform. While the biological mechanism holds significant therapeutic potential, the abstract lacks a proprietary method or specific viral construct that would constitute a defensible IP asset."
    }
   },
   "pi": "Neta Shlezinger",
   "pi_full_name": "Neta Shlezinger",
   "pi_email": "",
   "pi_affiliation": "Koret School of Veterinary Medicine, The RH Smith Faculty of Agriculture, Food and Environmental Sciences, The Hebrew University of Jerusalem, Rehovot, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "30",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The title suggests a broad review of mycoviruses as modulators of virulence rather than a specific molecular target. No specific molecule, disease link, or assay is identified.",
   "hts_eval_model": "gemma-4-31b-it"
@@ -737,7 +738,7 @@
   "pi_email": "",
   "pi_affiliation": "Department of Medicine (AS), Laniado University Hospital, Netanya; Adelson School of Medicine, Ariel University, Ariel, and the Faculty of Medicine, Hebrew University and Hadassah Medical School, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 16,
+  "prev_score": "16",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to osteoporosis; it also lacks any described assay or method for testing a target's effect.",
@@ -1515,7 +1516,7 @@
   "pi_email": "",
   "pi_affiliation": "The Hebrew University of Jerusalem, Rehovot, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 17,
+  "prev_score": "17",
   "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper reports detection of Leishmania infantum DNA in a sandfly species, but does not identify a specific new molecule or target, nor does it link a novel target to a disease beyond the known association of L. infantum with leishmaniasis, and it offers no new assay or method beyond standard DNA detection.",
@@ -1862,7 +1863,7 @@
   "pi_email": "",
   "pi_affiliation": "Department of Orthopedic Surgery, Hadassah Medical Organization, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.; Hebrew University of Jerusalem, School of Medicine, Jerusalem, Israel.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 21,
+  "prev_score": "21",
   "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The paper focuses on a clinical care intervention (geriatric nurse practitioner) rather than a molecular target, disease-linked molecule, or an HTS-compatible biological assay.",
@@ -2842,7 +2843,7 @@
   "pi_email": "",
   "pi_affiliation": "Braun School of Public Health and Community Medicine, Faculty of Medicine, Hebrew University of Jerusalem, PO BOX 12272, Jerusalem, 9112102, Israel, 972 58-6878941.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 20,
+  "prev_score": "20",
   "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The paper focuses on a digital behavioral intervention rather than a biological target or small molecule; it lacks a molecular target, disease-linked protein, or biochemical assay.",
@@ -3176,7 +3177,7 @@
   "pi_email": "galrefa.chen@mail.huji.ac.il.",
   "pi_affiliation": "Department of Psychology, The Hebrew University of Jerusalem, Israel; Department of Psychiatry, Columbia University Medical Center, New York, NY, USA.",
   "eval_model": "gemma-4-26b-a4b-it",
-  "prev_score": 7,
+  "prev_score": "7",
   "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "This paper focuses on cognitive psychology and electrophysiological brain responses during the Stroop task, failing to identify a molecular target, a specific disease, or a biochemical assay suitable for HTS.",

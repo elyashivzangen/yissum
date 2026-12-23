@@ -19953,7 +19953,7 @@
     "pi_full_name": "Tamar Harel",
     "pi_email": "tamarhe@hadassah.org.il.",
     "pi_affiliation": "Department of Genetics, Hadassah Medical Center, Jerusalem, Israel.; Faculty of Medicine, Hebrew University of Jerusalem, Israel.",
-    "avg_score": 17.5,
+    "avg_score": 17.1,
     "max_hts_score": 7,
     "paper_count": 13,
     "description": "This researcher specializes in human genetics and genomics, focusing on the identification and functional characterization of rare genetic variants linked to developmental and neurological disorders. Their work integrates clinical diagnostics, CRISPR-based disease modeling in model organisms, and bioinformatic algorithms to better understand the mechanisms of gene expression, splicing, and inheritance patterns. By bridging the gap between genotype and phenotype, they aim to improve the precision of diagnostic pipelines for complex genetic diseases.",
@@ -20540,40 +20540,41 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43212030/",
         "journal": "Clinical genetics",
-        "score": 18,
-        "summary": "The study reports that a deletion at chromosome 8p12 in a child with autism spectrum disorder produces an out‑of‑frame fusion transcript between NRG1 and UNC5D. This finding highlights a novel genetic mechanism that may contribute to neurodevelopmental disorders.",
-        "opportunity": "Develop a diagnostic assay to detect the NRG1::UNC5D fusion in patients with autism spectrum disorder, enabling precision genetic counseling and potential targeted therapies.",
+        "score": 13,
+        "summary": "Researchers identified a novel genetic fusion event in a child with autism caused by a specific chromosomal deletion on 8p12. Although the fusion transcript is predicted to degrade, the study highlights how long-read sequencing can uncover previously hidden structural variants linked to neurodevelopmental disorders.",
+        "opportunity": "The discovery underscores the commercial value of long-read sequencing platforms and specialized bioinformatics pipelines in identifying rare, non-coding, or structural genomic drivers for precision neurodevelopmental diagnostics.",
         "abstract": "Autism spectrum disorder (ASD) has a strong genetic component, yet a substantial proportion of its heritability remains unexplained. Although copy number variants (CNVs) are important contributors to ASD risk, incomplete penetrance and variable phenotypic expressivity complicate candidate gene identification. Here, we report a child with ASD harboring a de novo interstitial deletion in 8p12, a region proposed as a genomic hub for neuropsychiatric disorders. Long-read whole genome sequencing refined the breakpoints to intron 8 of NRG1 and intron 4 of UNC5D. Although neither gene is currently established as disease-associated in curated databases, both are plausible candidates for the proband's neurodevelopmental phenotype, given their neuro-biological roles. Reverse-transcriptase polymerase chain reaction followed by Sanger sequencing confirmed an NRG1::UNC5D transcript, a molecular event rarely discussed in the context of neurodevelopmental conditions. The fusion transcript is out of frame, introducing a premature stop codon and therefore predicted to undergo nonsense-mediated decay rather than to encode a chimeric protein. With loss of the UNC5D promoter, the net predicted effect is heterozygous loss of function of both genes. This case expands the molecular spectrum of proximal 8p deletions and underscores the need for careful breakpoint characterization and vigilance for the potential formation of fusion transcripts.",
         "fields": [
           "Genomics",
+          "Neuroscience",
           "Diagnostics",
-          "Neuroscience"
+          "Software/AI"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 6,
-            "reason": "The discovery of a specific interstitial deletion producing an out-of-frame NRG1::UNC5D fusion transcript in an autistic child is a novel observation within neurogenetics, but it represents a single case report rather than a broadly applicable platform or therapeutic strategy."
+            "score": 4,
+            "reason": "The paper identifies a rare, patient-specific de novo structural variant using long-read sequencing, but the finding is a single case report describing a likely non-functional out-of-frame fusion. While it expands the known genomic landscape of ASD, it does not introduce a new biological mechanism or a transformative technological platform."
           },
           "commercial_potential": {
             "score": 2,
-            "reason": "The study reports a rare genetic fusion in a single patient, offering limited immediate translational or commercial value; it lacks clear product or licensing prospects."
+            "reason": "The finding describes a rare, de novo out-of-frame fusion transcript that undergoes nonsense-mediated decay, suggesting a loss-of-function mechanism rather than a druggable target or a novel therapeutic protein. While it advances biological understanding, it lacks a clear pathway to a product, service, or licensable technology."
           },
           "market_size": {
-            "score": 2,
-            "reason": "The study focuses on a single, rare genetic event in one child, indicating a very small addressable market with limited commercial potential."
+            "score": 3,
+            "reason": "The paper describes an extremely rare, N-of-1 de novo genetic event, which limits the immediate addressable patient population for a direct therapeutic targeting this specific fusion. While the underlying mechanism could theoretically inform broader neuropsychiatric research, the market for a treatment for this specific molecular lesion is negligibly small."
           },
           "trl": {
-            "score": 3,
-            "reason": "The study reports a novel genetic fusion in a single patient, representing basic discovery work with no demonstrated functional validation or therapeutic development, placing it at an early laboratory stage (TRL 3)."
+            "score": 2,
+            "reason": "This is a fundamental discovery of a novel genetic variant in a single patient, representing the earliest stage of mechanistic research. There is no evidence of therapeutic development, diagnostic assay validation, or clinical application beyond identifying a potential biological driver."
           },
           "ip_strength": {
-            "score": 5,
-            "reason": "The discovery of a novel NRG1::UNC5D fusion transcript is scientifically interesting and could be patentable, but the work is descriptive and lacks a clear therapeutic or industrial application, limiting its defensibility and commercial potential."
+            "score": 2,
+            "reason": "The finding describes a single, de novo clinical case study of a non-coding/out-of-frame fusion event that likely leads to nonsense-mediated decay, offering little to no platform utility or proprietary therapeutic targetability. The discovery is observational rather than a protected technological invention or a novel druggable mechanism."
           }
         },
-        "eval_model": "groq:openai/gpt-oss-20b",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 18,
+        "prev_eval_model": "groq:openai/gpt-oss-20b",
         "pi_affiliation": "Department of Genetics, Hadassah Medical Center, Jerusalem, Israel.; Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
         "pi_email": "",
         "hts_score": 5,
