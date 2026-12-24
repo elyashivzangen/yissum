@@ -124,6 +124,75 @@
     "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
+    "id": "pubmed_43212310",
+    "title": "CD62L enrichment generates an early-memory CAR-T product with superior persistence and antimyeloma activity.",
+    "authors": [
+      "Nathalie Asherie",
+      "Aseel Ishtay",
+      "Elina Zorde",
+      "Alaa Shehadeh",
+      "Miriam Schlossberg",
+      "Miri Assayag",
+      "Sharona Elgavish",
+      "Shmuel Ruppo",
+      "Sigal Grisariu",
+      "Batia Avni",
+      "Shlomo Elias",
+      "Eran Zimran",
+      "Eyal Lebel",
+      "Moshe E Gatt",
+      "Cyrille J Cohen",
+      "Polina Stepensky",
+      "Shlomit Kfir-Erenfeld"
+    ],
+    "journal": "Nature communications",
+    "date": "2026-12-18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212310/",
+    "source": "PubMed",
+    "score": 38,
+    "summary": "Researchers have developed a manufacturing process that enriches CD62L+ T cells to create more durable CAR-T therapies for multiple myeloma. This method helps overcome the problem of cell exhaustion and short persistence typically seen in heavily treated cancer patients.",
+    "opportunity": "The platform offers a high-value manufacturing optimization strategy to improve the efficacy and durability of cell therapies, potentially increasing the market value of existing CAR-T pipelines.",
+    "fields": [
+      "Immunology",
+      "Clinical",
+      "Synthetic Biology",
+      "Proteomics"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 7,
+        "reason": "The research applies a known biological marker (CD62L) as a selection tool to solve a major clinical hurdle in CAR-T cell therapy, representing an incremental but highly relevant engineering optimization rather than a fundamentally new biological discovery. While the platform is clinically translatable and addresses a high-value unmet need, the core concept of selecting for memory phenotypes is an established paradigm in cell therapy manufacturing."
+      },
+      "commercial_potential": {
+        "score": 9,
+        "reason": "The technology addresses a major clinical bottleneck in CAR-T therapy—limited persistence in heavily pretreated patients—via a GMP-compatible enrichment platform that enhances existing cell therapies. It acts as a high-value manufacturing optimization/platform technology that can be licensed to or integrated into existing BCMA CAR-T programs."
+      },
+      "market_size": {
+        "score": 9,
+        "reason": "The technology targets the massive relapsed/refractory multiple myeloma market and serves as a platform-enabling solution to the critical industry problem of CAR-T cell exhaustion and relapse. By improving the efficacy of existing BCMA-targeting therapies, it addresses a high-value, multi-billion dollar clinical need across various hematological malignancies."
+      },
+      "trl": {
+        "score": 6,
+        "reason": "The platform is described as GMP-compatible and validated in xenograft models, suggesting it has moved beyond basic discovery toward preclinical development, but it still lacks human clinical data."
+      },
+      "ip_strength": {
+        "score": 7,
+        "reason": "The innovation involves a specific manufacturing process (CD62L enrichment) that is highly relevant to improving CAR-T durability, making it a strong candidate for process patents. However, the reliance on a known cell-surface marker for enrichment may face challenges regarding non-obviousness and potential freedom-to-operate issues in a crowded cell-selection landscape."
+      }
+    },
+    "pi": "Shlomit Kfir-Erenfeld",
+    "pi_full_name": "Nathalie Asherie",
+    "pi_email": "nathaliea@hadassah.org.il.",
+    "pi_affiliation": "Department of Bone Marrow Transplantation and Cancer Immunotherapy, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 34,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 9,
+    "hts_reason": "The paper identifies CD62L as a specific target, links it to multiple myeloma therapy, and describes a CAR‑T enrichment assay that can be used to test its effect on persistence and antimyeloma activity.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
     "id": "pubmed_42719963",
     "title": "Teclistamab for BCMA-positive relapsed/refractory B acute lymphoblastic leukemia.",
     "authors": [
@@ -805,74 +874,6 @@
     "hts_score": 4,
     "hts_reason": "The paper links a disease (drug-resistant lung cancer) to broad cellular programs (migration, sterol synthesis) but fails to identify a specific molecular target for inhibition, providing only a methodology for transcriptomic profiling.",
     "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43212310",
-    "title": "CD62L enrichment generates an early-memory CAR-T product with superior persistence and antimyeloma activity.",
-    "authors": [
-      "Nathalie Asherie",
-      "Aseel Ishtay",
-      "Elina Zorde",
-      "Alaa Shehadeh",
-      "Miriam Schlossberg",
-      "Miri Assayag",
-      "Sharona Elgavish",
-      "Shmuel Ruppo",
-      "Sigal Grisariu",
-      "Batia Avni",
-      "Shlomo Elias",
-      "Eran Zimran",
-      "Eyal Lebel",
-      "Moshe E Gatt",
-      "Cyrille J Cohen",
-      "Polina Stepensky",
-      "Shlomit Kfir-Erenfeld"
-    ],
-    "journal": "Nature communications",
-    "date": "2026-12-18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212310/",
-    "source": "PubMed",
-    "score": 34,
-    "summary": "Researchers from Hebrew University of Jerusalem have engineered a CAR‑T cell product enriched for the CD62L marker, which biases the cells toward an early‑memory phenotype. This modification yields CAR‑T cells with enhanced persistence and superior anti‑myeloma activity compared to conventional products.",
-    "opportunity": "The CD62L‑enriched CAR‑T platform offers a next‑generation, more durable immunotherapy for multiple myeloma that could be commercialized as a high‑value cell‑therapy product.",
-    "fields": [
-      "Immunology",
-      "Clinical",
-      "Drug Discovery"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 6,
-        "reason": "The approach of selecting CD62L+ T cells to enhance CAR‑T persistence is a logical extension of existing memory‑cell enrichment strategies, offering incremental but not groundbreaking novelty in the field."
-      },
-      "commercial_potential": {
-        "score": 8,
-        "reason": "The study presents a novel CAR‑T manufacturing approach that could yield a more durable, effective product for multiple myeloma, indicating strong translational and commercial potential for a next‑generation immunotherapy platform."
-      },
-      "market_size": {
-        "score": 9,
-        "reason": "The paper targets multiple myeloma, a disease with a sizable patient population and high unmet need, and proposes a CAR‑T platform that could be applied to other cancers, indicating a large, valuable addressable market."
-      },
-      "trl": {
-        "score": 5,
-        "reason": "The study reports preclinical development of a CAR‑T product enriched for CD62L, demonstrating improved persistence and anti‑myeloma activity in laboratory models; it has not yet progressed to clinical trials or market readiness, placing it around TRL 5 (advanced lab stage)."
-      },
-      "ip_strength": {
-        "score": 6,
-        "reason": "The approach of using CD62L enrichment to generate an early-memory CAR‑T product is a novel biological strategy that could be patentable, but the concept of selecting memory T cells for CAR‑T therapy is not entirely new, and the paper does not provide detailed claims or evidence of a unique, defensible platform."
-      }
-    },
-    "pi": "Shlomit Kfir-Erenfeld",
-    "pi_full_name": "Nathalie Asherie",
-    "pi_email": "nathaliea@hadassah.org.il.",
-    "pi_affiliation": "Department of Bone Marrow Transplantation and Cancer Immunotherapy, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 9,
-    "hts_reason": "The paper identifies CD62L as a specific target, links it to multiple myeloma therapy, and describes a CAR‑T enrichment assay that can be used to test its effect on persistence and antimyeloma activity.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_43182709",
