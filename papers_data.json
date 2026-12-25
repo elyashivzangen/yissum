@@ -185,7 +185,7 @@
     "pi_email": "nathaliea@hadassah.org.il.",
     "pi_affiliation": "Department of Bone Marrow Transplantation and Cancer Immunotherapy, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
     "eval_model": "gemma-4-26b-a4b-it",
-    "prev_score": 34,
+    "prev_score": "34",
     "prev_eval_model": "groq:openai/gpt-oss-20b",
     "added_date": "2026-12-21",
     "hts_score": 9,
@@ -10551,6 +10551,68 @@
     "hts_eval_model": "gemma-4-31b-it"
   },
   {
+    "id": "pubmed_43204783",
+    "title": "Association of mitral annular calcification with mitral transcatheter edge-to-edge repair outcomes.",
+    "authors": [
+      "Gefen Kalman Berkowitz",
+      "Itshak Amsalem",
+      "Elad Asher",
+      "Amjad Abu-Salman",
+      "Mohammad Karmi",
+      "Hodaya Denekamp",
+      "Yahel Postell",
+      "Michael Glikson",
+      "Shemy Carasso",
+      "Mony Shuvy"
+    ],
+    "journal": "ESC heart failure",
+    "date": "2026 Nov 6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204783/",
+    "source": "PubMed",
+    "score": 23,
+    "summary": "This study investigates how mitral annular calcification (MAC) affects clinical outcomes for patients undergoing transcatheter edge-to-edge repair (TEER). While the procedure successfully reduces mitral regurgitation regardless of MAC, patients with severe calcification face a significantly higher risk of mortality over two years.",
+    "opportunity": "The findings highlight a critical need for advanced predictive diagnostics or specialized surgical tools to better manage high-risk patients with significant mitral annular calcification during TEER procedures.",
+    "fields": [
+      "Medical Device",
+      "Diagnostics",
+      "Clinical",
+      "Imaging"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study is a retrospective clinical association analysis rather than a novel technological or methodological innovation. While clinically relevant for patient stratification, it builds upon established knowledge of MAC's impact on cardiac pathology rather than introducing a groundbreaking new concept or platform."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "This is an observational clinical study identifying a prognostic risk factor (MAC) rather than a new device, drug, or platform. It offers clinical guidance for patient selection but does not present a protectable or licensable technology."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "The target market is the significant population of heart failure patients requiring TEER, a growing structural heart intervention. The paper identifies MAC as a critical prognostic factor affecting ~50% of these patients, indicating a large addressable need for improved patient selection or modified device strategies."
+      },
+      "trl": {
+        "score": 9,
+        "reason": "The study evaluates the clinical outcomes of an existing, FDA-approved medical device (TEER) in a real-world patient population, representing the highest level of technology readiness. It is not developing new tech but optimizing the application of a mature, commercialized technology."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a clinical observational study identifying a statistical correlation between a pre-existing anatomical condition (MAC) and surgical outcomes; it does not introduce a new device, composition, or proprietary method capable of patent protection."
+      }
+    },
+    "pi": "Mony Shuvy",
+    "pi_full_name": "Mony Shuvy",
+    "pi_email": "monysh@gmail.com.",
+    "pi_affiliation": "Jesselson Integrated Heart Center, The Eisenberg R&D Authority, Shaare Zedek Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, 12 Shmuel Beit Street, Jerusalem 9103102, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "19",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 1,
+    "hts_reason": "The paper reports a clinical association between mitral annular calcification and transcatheter edge-to-edge repair outcomes; it does not identify a specific new molecule or target, link it to a disease beyond the clinical context, nor describe a testable assay or method for screening.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
     "id": "pubmed_43104428",
     "title": "Systematic discovery of potential regulators of transcriptional variability reveals NAP1L1 as a transcriptional stabilizer in mouse ESCs.",
     "authors": [
@@ -11447,66 +11509,6 @@
     "hts_score": 1,
     "hts_reason": "The title suggests a broad review of mycoviruses as modulators of virulence rather than a specific molecular target. No specific molecule, disease link, or assay is identified.",
     "hts_eval_model": "gemma-4-31b-it"
-  },
-  {
-    "id": "pubmed_43211724",
-    "title": "Quercetin Confers Sustained Seizure Suppression via Nrf2- Associated Redox Modulation in Rodent Models of Acute Seizure and Epilepsy.",
-    "authors": [
-      "Rhoda Olowe Taiwo",
-      "Mariam Gabarin",
-      "Larin Deeb",
-      "Sereen Sandouka",
-      "Prince Kumar Singh",
-      "Aseel Saadi",
-      "Yara Sheeni",
-      "Andreas Lieb",
-      "Tawfeeq Shekh-Ahmad"
-    ],
-    "journal": "Neuropharmacology",
-    "date": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43211724/",
-    "source": "PubMed",
-    "score": 22,
-    "summary": "The study investigates quercetin, a natural flavonoid, as a potential anticonvulsant by modulating the Nrf2-mediated antioxidant pathway in rodent seizure models. Results suggest sustained seizure suppression, indicating a possible therapeutic avenue for epilepsy treatment.",
-    "opportunity": "Develop a quercetin-based oral or injectable drug candidate for epilepsy, leveraging its antioxidant mechanism to address drug-resistant seizures.",
-    "fields": [
-      "Drug Discovery",
-      "Neuroscience",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 5,
-        "reason": "The study applies a well-known natural compound, quercetin, to seizure suppression via the Nrf2 pathway—a mechanism already explored in other neuroprotective contexts—offering incremental rather than groundbreaking insight."
-      },
-      "commercial_potential": {
-        "score": 5,
-        "reason": "The study demonstrates a biologically plausible mechanism for quercetin's anticonvulsant effects, suggesting a potential repurposing opportunity, but it lacks evidence of a novel formulation, delivery system, or clear pathway to a marketable product, yielding moderate commercial potential."
-      },
-      "market_size": {
-        "score": 5,
-        "reason": "The study targets epilepsy, a disease with a sizable global market (~$10 B), but quercetin is a dietary supplement with limited proven clinical efficacy; thus the addressable market is moderate and not yet clearly protected or near-market."
-      },
-      "trl": {
-        "score": 4,
-        "reason": "The study demonstrates efficacy in rodent models, indicating early preclinical proof of concept (TRL 3). However, it remains at the laboratory stage with no evidence of translation to human trials or commercialization readiness."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The study investigates a known natural compound (quercetin) for seizure suppression, offering limited novelty and low likelihood of patentable claims; the underlying mechanism is not sufficiently unique to warrant strong IP defensibility."
-      }
-    },
-    "pi": "Tawfeeq Shekh-Ahmad",
-    "pi_full_name": "Tawfeeq Shekh-Ahmad",
-    "pi_email": "Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
-    "pi_affiliation": "The Institute for Drug Research, School of Pharmacy, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel-91120. Electronic address: Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 9,
-    "hts_reason": "The paper identifies the specific molecule quercetin and its target Nrf2, links them to the disease condition of seizures/epilepsy, and describes a seizure suppression assay in rodent models that can be used to test the molecule's effect.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_43113264",
@@ -12612,6 +12614,67 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43210881",
+    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
+    "authors": [
+      "Lamia Halaseh",
+      "Rachel Rapoport",
+      "Fernando M Castellani",
+      "Hagit Masika",
+      "David Gomes",
+      "Ellice Wang",
+      "Alon Goren",
+      "Itamar Simon",
+      "Howard Cedar",
+      "Yehudit Bergman"
+    ],
+    "journal": "Science advances",
+    "date": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210881/",
+    "source": "PubMed",
+    "score": 21,
+    "summary": "Researchers discovered that the timing of DNA replication during early development determines which parent's version of a gene is activated. This mechanism creates two distinct, mirror-image cell populations based on how chromosomes are replicated.",
+    "opportunity": "Development of precision diagnostics or synthetic biology tools to manipulate allele-specific expression for treating genetic diseases where only one healthy copy of a gene is is required.",
+    "fields": [
+      "Genomics",
+      "Synthetic Biology",
+      "Immunology"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 9,
+        "reason": "The paper proposes a paradigm-shifting mechanism for allelic exclusion, moving from stochastic models to a deterministic, developmental 'switching' model based on asynchronous replication timing. This introduces a fundamentally new organizational principle for epigenetic inheritance and cellular identity."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The paper describes a fundamental biological mechanism regarding epigenetic inheritance and allelic exclusion, but it lacks a direct application to a specific therapeutic, diagnostic, or industrial product. While it provides deep mechanistic insight, it remains in the realm of basic discovery science rather than a platform-enabling technology with a clear commercial path."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The paper describes a fundamental biological mechanism regarding epigenetic regulation and replication timing, which is high-impact for basic science but lacks a direct commercial application or defined therapeutic target. While it may eventually inform drug discovery platforms, the current work is basic mechanistic research with no immediate addressable market size."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is fundamental basic research establishing a new biological principle of genomic organization; it lacks a specific therapeutic application, device, or commercial prototype."
+      },
+      "ip_strength": {
+        "score": 4,
+        "reason": "The paper describes a fundamental biological discovery regarding developmental programming and epigenetics, which is excellent for scientific impact but lacks a clear, tangible application or industrial mechanism for patenting. While the 'organizational principle' is novel, it is a mechanistic observation of natural processes rather than a proprietary tool, molecule, or platform technology."
+      }
+    },
+    "pi": "Yehudit Bergman",
+    "pi_full_name": "Yehudit Bergman",
+    "pi_email": "",
+    "pi_affiliation": "Department of Developmental Biology and Cancer Research, Hebrew University Medical School, P.O.B. 12272, Jerusalem 9112102, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "20",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 1,
+    "hts_reason": "The title and lack of abstract suggest a descriptive, mechanistic study of replication timing and monoallelic expression without naming a specific molecule, linking it to a disease, or proposing a testable assay.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
     "id": "pubmed_43051623",
     "title": "Integrating gene drives with established pest controls to mitigate spillover risk.",
     "authors": [
@@ -13664,67 +13727,6 @@
     "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
-    "id": "pubmed_43210881",
-    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
-    "authors": [
-      "Lamia Halaseh",
-      "Rachel Rapoport",
-      "Fernando M Castellani",
-      "Hagit Masika",
-      "David Gomes",
-      "Ellice Wang",
-      "Alon Goren",
-      "Itamar Simon",
-      "Howard Cedar",
-      "Yehudit Bergman"
-    ],
-    "journal": "Science advances",
-    "date": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43210881/",
-    "source": "PubMed",
-    "score": 20,
-    "summary": "The study investigates how the timing of DNA replication during development influences which allele of a gene is expressed, revealing a mechanism that controls monoallelic gene expression across autosomes. It shows that asynchronous replication timing can program allele-specific expression patterns, offering insights into epigenetic regulation and cellular differentiation.",
-    "opportunity": "Targeting replication timing pathways could enable novel epigenetic therapies or diagnostic tools that modulate allele-specific gene expression in disease.",
-    "fields": [
-      "Genomics",
-      "Diagnostics",
-      "Drug Discovery"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 8,
-        "reason": "The study proposes a novel mechanistic link between developmental programming of replication timing and autosomal monoallelic expression, offering a platform-enabling insight that could impact epigenetic regulation and disease modeling."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The paper appears to be basic mechanistic research on replication timing and monoallelic expression with no clear immediate product or service application, limiting its commercial potential."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "The study focuses on fundamental mechanisms of replication timing and monoallelic expression, with no clear indication of a direct commercial application or a defined target market, resulting in a very limited addressable demand."
-      },
-      "trl": {
-        "score": 4,
-        "reason": "The study appears to be fundamental research on replication timing and monoallelic expression, primarily at the laboratory or preclinical stage, with no immediate evidence of translational or commercial application."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The study appears to describe fundamental biological mechanisms of replication timing and monoallelic expression, which are basic science findings with limited immediate patentability or defensibility. While the insights could inform future therapeutic strategies, the work itself lacks clear, novel, or protectable technology that would support strong IP claims."
-      }
-    },
-    "pi": "Yehudit Bergman",
-    "pi_full_name": "Yehudit Bergman",
-    "pi_email": "",
-    "pi_affiliation": "Department of Developmental Biology and Cancer Research, Hebrew University Medical School, P.O.B. 12272, Jerusalem 9112102, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 1,
-    "hts_reason": "The title and lack of abstract suggest a descriptive, mechanistic study of replication timing and monoallelic expression without naming a specific molecule, linking it to a disease, or proposing a testable assay.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
     "id": "pubmed_43207566",
     "title": "Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 1 Diabetes: A Real-World Cohort Study.",
     "authors": [
@@ -14565,67 +14567,6 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
-    "id": "pubmed_43204783",
-    "title": "Association of mitral annular calcification with mitral transcatheter edge-to-edge repair outcomes.",
-    "authors": [
-      "Gefen Kalman Berkowitz",
-      "Itshak Amsalem",
-      "Elad Asher",
-      "Amjad Abu-Salman",
-      "Mohammad Karmi",
-      "Hodaya Denekamp",
-      "Yahel Postell",
-      "Michael Glikson",
-      "Shemy Carasso",
-      "Mony Shuvy"
-    ],
-    "journal": "ESC heart failure",
-    "date": "2026 Nov 6",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204783/",
-    "source": "PubMed",
-    "score": 19,
-    "summary": "The study investigates how mitral annular calcification affects the success of transcatheter edge‑to‑edge repair procedures for mitral valve disease. Findings suggest that calcification may predict poorer outcomes, highlighting the need for better patient selection or device adaptation.",
-    "opportunity": "Develop a pre‑procedure imaging‑based diagnostic tool or a modified repair device that accounts for annular calcification to improve procedural success rates.",
-    "fields": [
-      "Medical Device",
-      "Clinical",
-      "Diagnostics"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The study investigates a clinical association between mitral annular calcification and outcomes of a known transcatheter procedure, which is incremental rather than groundbreaking; it does not introduce a new technology or fundamental insight."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "This is a clinical association study focusing on patient selection and outcomes, which provides medical insight but does not describe a new product, device, or protectable technology."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "The study addresses a significant subset of mitral valve disease patients undergoing transcatheter edge‑to‑edge repair, a growing field with a sizable and expanding market, but it focuses on a specific complication rather than a broad platform or product."
-      },
-      "trl": {
-        "score": 4,
-        "reason": "The study is a clinical observational analysis of an existing transcatheter edge‑to‑edge repair procedure, providing insights that could inform practice but not introducing a new technology or moving it toward commercialization."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study is an observational clinical association analysis and does not describe a novel device, method, or compound that could be patented; thus its IP defensibility is minimal."
-      }
-    },
-    "pi": "Mony Shuvy",
-    "pi_full_name": "Mony Shuvy",
-    "pi_email": "monysh@gmail.com.",
-    "pi_affiliation": "Jesselson Integrated Heart Center, The Eisenberg R&D Authority, Shaare Zedek Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, 12 Shmuel Beit Street, Jerusalem 9103102, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 1,
-    "hts_reason": "The paper reports a clinical association between mitral annular calcification and transcatheter edge-to-edge repair outcomes; it does not identify a specific new molecule or target, link it to a disease beyond the clinical context, nor describe a testable assay or method for screening.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
     "id": "pubmed_43052073",
     "title": "Immature platelet fraction and long-term mortality in acute coronary syndrome across the body mass index spectrum.",
     "authors": [
@@ -15430,60 +15371,124 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
-    "id": "pubmed_43212030",
-    "title": "Interstitial 8p12 Deletion Generates an Out of Frame NRG1::UNC5D Fusion Transcript in a Child With Autism Spectrum Disorder.",
+    "id": "pubmed_43172574",
+    "title": "Cellular target of GABAergic general anesthetics in the mesopontine tegmentum (MPTA).",
     "authors": [
-      "Hadar Flor-Hirsch",
-      "Shira Gross",
-      "Muhannad Daana",
-      "Terry Scher",
-      "Rivka Birnbaum",
-      "Tamar Harel"
+      "Kristina Vaso",
+      "Anne Minert",
+      "Mark Baron",
+      "Yael Friedmann",
+      "Roza Morein",
+      "Yelena Fishman",
+      "Eitan Moses",
+      "Roman Franek",
+      "Itamar Harel",
+      "Marshall Devor"
     ],
-    "journal": "Clinical genetics",
-    "date": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212030/",
+    "journal": "Neuroscience",
+    "date": "2026 Dec 11",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172574/",
     "source": "PubMed",
-    "score": 18,
-    "summary": "The study reports that a deletion at chromosome 8p12 in a child with autism spectrum disorder produces an out‑of‑frame fusion transcript between NRG1 and UNC5D. This finding highlights a novel genetic mechanism that may contribute to neurodevelopmental disorders.",
-    "opportunity": "Develop a diagnostic assay to detect the NRG1::UNC5D fusion in patients with autism spectrum disorder, enabling precision genetic counseling and potential targeted therapies.",
+    "score": 19,
+    "summary": "Researchers have identified a specific brainstem region, the MPTA, that acts as a critical control center for the transition between consciousness and unconsciousness during anesthesia. The study pinpoints the exact cellular targets through which GABAergic anesthetics exert their effects on this neural circuit.",
+    "opportunity": "This discovery enables the development of next-generation anesthetics with higher precision, potentially reducing side effects and improving recovery times by targeting specific neural nodes.",
     "fields": [
-      "Genomics",
-      "Diagnostics",
-      "Neuroscience"
+      "Drug Discovery",
+      "Neuroscience",
+      "Clinical"
     ],
     "score_breakdown": {
       "novelty": {
-        "score": 6,
-        "reason": "The discovery of a specific interstitial deletion producing an out-of-frame NRG1::UNC5D fusion transcript in an autistic child is a novel observation within neurogenetics, but it represents a single case report rather than a broadly applicable platform or therapeutic strategy."
+        "score": 7,
+        "reason": "The research identifies a specific, high-value neuroanatomical locus (MPTA) for anesthetic action, moving beyond general GABA receptor studies toward circuit-specific targeting. While highly significant for mechanistic understanding and potential drug discovery, it represents an incremental advancement in systems neuroscience rather than a paradigm-shifting platform technology."
       },
       "commercial_potential": {
-        "score": 2,
-        "reason": "The study reports a rare genetic fusion in a single patient, offering limited immediate translational or commercial value; it lacks clear product or licensing prospects."
+        "score": 3,
+        "reason": "This is fundamental basic neuroscience research focused on mapping circuit mechanisms rather than developing a specific therapeutic agent or device. While identifying new targets can eventually lead to drug discovery, the paper itself lacks a direct pathway to a product, service, or proprietary platform."
       },
       "market_size": {
+        "score": 4,
+        "reason": "The paper describes fundamental basic neuroscience research into anesthetic mechanisms, which lacks direct commercial application or a defined market size. While potentially foundational for future drug discovery, it is currently a mechanistic study rather than a product or platform targeting a specific market segment."
+      },
+      "trl": {
         "score": 2,
-        "reason": "The study focuses on a single, rare genetic event in one child, indicating a very small addressable market with limited commercial potential."
+        "reason": "This is fundamental mechanistic research focused on identifying cellular targets and circuit nodes in animal models. It provides basic scientific understanding rather than a developed therapeutic candidate or clinical tool."
+      },
+      "ip_strength": {
+        "score": 3,
+        "reason": "The paper describes basic physiological discovery and mechanistic mapping of brain circuitry, which is fundamental science rather than a proprietary technology or composition of matter. While this knowledge can inform future drug development, the findings themselves are natural phenomena and lack direct patentability or inherent defensibility."
+      }
+    },
+    "pi": "Marshall Devor",
+    "pi_full_name": "Marshall Devor",
+    "pi_email": "marshlu@mail.huji.ac.il.",
+    "pi_affiliation": "Department of Cell and Developmental Biology, Institute of Life Sciences, Jerusalem 9190401, Israel; Center for Research on Pain, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel. Electronic address: marshlu@mail.huji.ac.il.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "14",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 4,
+    "hts_reason": "The paper identifies a target region (mesopontine tegmentum) and a broad pharmacological class (GABAergic anesthetics) but lacks a specific molecular target or a clear disease-modifying therapeutic link. While the site of action implies an assay, the lack of a defined molecular receptor candidate limits its immediate HTS potential.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43211724",
+    "title": "Quercetin Confers Sustained Seizure Suppression via Nrf2- Associated Redox Modulation in Rodent Models of Acute Seizure and Epilepsy.",
+    "authors": [
+      "Rhoda Olowe Taiwo",
+      "Mariam Gabarin",
+      "Larin Deeb",
+      "Sereen Sandouka",
+      "Prince Kumar Singh",
+      "Aseel Saadi",
+      "Yara Sheeni",
+      "Andreas Lieb",
+      "Tawfeeq Shekh-Ahmad"
+    ],
+    "journal": "Neuropharmacology",
+    "date": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211724/",
+    "source": "PubMed",
+    "score": 18,
+    "summary": "Researchers found that the natural flavonoid quercetin can suppress both acute and chronic seizures in rats by activating the Nrf2 antioxidant pathway. The study suggests that this treatment provides lasting neuroprotection and can maintain seizure suppression even after the substance is discontinued.",
+    "opportunity": "Development of a novel, non-traditional therapeutic or nutraceutical intervention targeting the Nrf2 pathway to manage drug-resistant epilepsy.",
+    "fields": [
+      "Drug Discovery",
+      "Neuroscience",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study explores the well-documented antioxidant properties of quercetin and the Nrf2 pathway, which are extensively researched in neuroprotection. While the longitudinal evaluation of sustained seizure suppression is a useful incremental validation, it lacks a novel mechanism of action or a breakthrough discovery that departs significantly from existing literature."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "While the study demonstrates a biological effect, quercetin is a well-known, non-patentable dietary flavonoid, offering extremely low barriers to entry and little to no defensible intellectual property for a pharmaceutical product. The therapeutic window and pharmacokinetic challenges of using a natural nutraceutical to manage chronic epilepsy further limit its commercial viability as a high-value drug candidate."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "The target market is the significant epilepsy patient population, specifically the 30% who are pharmacoresistant, representing a high-value unmet medical need. However, the reliance on a naturally occurring flavonoid (quercetin) may limit market exclusivity and premium pricing compared to novel synthetic entities."
       },
       "trl": {
         "score": 3,
-        "reason": "The study reports a novel genetic fusion in a single patient, representing basic discovery work with no demonstrated functional validation or therapeutic development, placing it at an early laboratory stage (TRL 3)."
+        "reason": "The research is currently at the preclinical stage, demonstrating efficacy in rodent models (PTZ and kainic acid) but lacking in vitro human cell validation or clinical trial data. While the mechanism is well-defined, it remains in the early fundamental research phase prior to IND-enabling studies."
       },
       "ip_strength": {
-        "score": 5,
-        "reason": "The discovery of a novel NRG1::UNC5D fusion transcript is scientifically interesting and could be patentable, but the work is descriptive and lacks a clear therapeutic or industrial application, limiting its defensibility and commercial potential."
+        "score": 2,
+        "reason": "The core innovation is based on quercetin, a well-known, naturally occurring flavonoid that is likely impossible to patent in its native form. The mechanism of action (Nrf2 pathway) is also highly documented in existing literature, offering very low defensibility against generic competition."
       }
     },
-    "pi": "Tamar Harel",
-    "pi_full_name": "Tamar Harel",
-    "pi_email": "tamarhe@hadassah.org.il.",
-    "pi_affiliation": "Department of Genetics, Hadassah Medical Center, Jerusalem, Israel.; Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
+    "pi": "Tawfeeq Shekh-Ahmad",
+    "pi_full_name": "Tawfeeq Shekh-Ahmad",
+    "pi_email": "Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
+    "pi_affiliation": "The Institute for Drug Research, School of Pharmacy, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel-91120. Electronic address: Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "22",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
     "added_date": "2026-12-21",
-    "hts_score": 5,
-    "hts_reason": "The paper identifies a specific fusion transcript (NRG1::UNC5D) linked to autism spectrum disorder, but does not describe an assay or method to test its effect, leaving only two of the three required elements present.",
+    "hts_score": 9,
+    "hts_reason": "The paper identifies the specific molecule quercetin and its target Nrf2, links them to the disease condition of seizures/epilepsy, and describes a seizure suppression assay in rodent models that can be used to test the molecule's effect.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
@@ -16327,6 +16332,82 @@
     "hts_score": 1,
     "hts_reason": "The paper focuses on materials science (ice composites) rather than biological targets, diseases, or biochemical assays suitable for HTS.",
     "hts_eval_model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "id": "pubmed_43198566",
+    "title": "Evidence for treatment targets in Crohn's disease: a systematic review and evidence map informing STRIDE-III.",
+    "authors": [
+      "Amanda Ricciuto",
+      "Shira Yuval Bar-Asher",
+      "Virginia Solitano",
+      "Sudheer K Vuyyuru",
+      "Maria Manuela Estevinho",
+      "Nadine Bock",
+      "Yuhong Yuan",
+      "Silvio Danese",
+      "Marla Dubinsky",
+      "Iris Dotan",
+      "Marietta Iacucci",
+      "Vipul Jairath",
+      "Rupert W Leong",
+      "Edward V Loftus",
+      "Fernando Magro",
+      "Gerassimos J Mantzaris",
+      "Remo Panaccione",
+      "Laurent Peyrin-Biroulet",
+      "Walter Reinisch",
+      "Florian Rieder",
+      "David T Rubin",
+      "Stefan Schreiber",
+      "Takayuki Yamamoto",
+      "Axel Dignass",
+      "Dan Turner"
+    ],
+    "journal": "The lancet. Gastroenterology & hepatology",
+    "date": "2026-12-16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198566/",
+    "source": "PubMed",
+    "score": 17,
+    "summary": "This systematic review evaluates various biomarkers and clinical targets to determine the most effective way to guide treatment escalation in Crohn's disease patients. The findings suggest that fecal calprotectin and C-reactive protein are superior to symptom monitoring for predicting endoscopic remission and guiding successful therapeutic interventions.",
+    "opportunity": "Development of integrated diagnostic platforms or digital health tools that combine fecal biomarker monitoring with predictive algorithms to automate clinical decision-making for IBD management.",
+    "fields": [
+      "Diagnostics",
+      "Clinical",
+      "Immunology"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "This is a systematic review and evidence map, which serves to synthesize and consolidate existing clinical data rather than introducing new biological discoveries or technological inventions. While it provides critical clinical utility for guidelines, it does not represent groundbreaking scientific or technical innovation."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "This is a systematic review providing clinical guidance and evidence mapping rather than a novel therapeutic, diagnostic device, or proprietary platform. While it informs clinical practice, it does not represent a direct commercializable technology or product."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "Crohn's disease represents a significant chronic disease market with high unmet need, and the identification of validated biomarkers like fecal calprotectin enables a scalable diagnostic/monitoring market. However, the paper is a systematic review of clinical targets rather than a specific commercial product or platform, which limits the direct assessment of a proprietary market capture."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "This is a systematic review and evidence map intended to inform clinical guidelines rather than the development of a new technology or product. While it supports clinical decision-making frameworks, it remains at the knowledge synthesis stage rather than demonstrating a new physical or digital intervention."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a systematic review and evidence map of existing clinical literature, not a primary research paper introducing a new molecule, device, or proprietary technology. It provides clinical guidance rather than patentable intellectual property."
+      }
+    },
+    "pi": "Dan Turner",
+    "pi_full_name": "Dan Turner",
+    "pi_email": "",
+    "pi_affiliation": "The Juliet Keidan Institute of Pediatric Gastroenterology, Hepatology and Nutrition, The Eisenberg R&D Authority, Shaare Zedek Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "15",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-21",
+    "hts_score": 2,
+    "hts_reason": "This is a systematic review and evidence map that summarizes existing research rather than identifying a specific novel target or describing a new experimental HTS assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_43193718",
@@ -17512,78 +17593,6 @@
     "added_date": "2026-11-30",
     "hts_score": 1,
     "hts_reason": "The study is a population-based observational analysis of psychiatric diagnosis trends and medication use, lacking a specific molecular target, biological mechanism, or HTS-compatible screening assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43198566",
-    "title": "Evidence for treatment targets in Crohn's disease: a systematic review and evidence map informing STRIDE-III.",
-    "authors": [
-      "Amanda Ricciuto",
-      "Shira Yuval Bar-Asher",
-      "Virginia Solitano",
-      "Sudheer K Vuyyuru",
-      "Maria Manuela Estevinho",
-      "Nadine Bock",
-      "Yuhong Yuan",
-      "Silvio Danese",
-      "Marla Dubinsky",
-      "Iris Dotan",
-      "Marietta Iacucci",
-      "Vipul Jairath",
-      "Rupert W Leong",
-      "Edward V Loftus",
-      "Fernando Magro",
-      "Gerassimos J Mantzaris",
-      "Remo Panaccione",
-      "Laurent Peyrin-Biroulet",
-      "Walter Reinisch",
-      "Florian Rieder",
-      "David T Rubin",
-      "Stefan Schreiber",
-      "Takayuki Yamamoto",
-      "Axel Dignass",
-      "Dan Turner"
-    ],
-    "journal": "The lancet. Gastroenterology & hepatology",
-    "date": "2026-12-16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198566/",
-    "source": "PubMed",
-    "score": 15,
-    "summary": "This systematic review consolidates current clinical evidence regarding biological and small-molecule targets for Crohn's disease to support the development of international treatment guidelines. It provides a standardized framework for prioritizing therapeutic interventions based on their efficacy and clinical utility in managing inflammatory bowel disease.",
-    "opportunity": "The findings establish a clinical roadmap for pharmaceutical companies to prioritize high-potential therapeutic targets for future drug discovery and pipeline development in the inflammatory disease market.",
-    "fields": [
-      "Drug Discovery",
-      "Clinical",
-      "Immunology"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This paper is a systematic review and evidence map, which by definition summarizes existing literature rather than generating new primary experimental data or novel therapeutic modalities. While it provides valuable synthesis for clinical guidelines like STRIDE-III, it does not represent an original scientific discovery or technological innovation."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "This paper is a systematic review and evidence mapping exercise for clinical guidelines, which provides foundational knowledge for practitioners but lacks the novelty, intellectual property, or proprietary edge required to be a commercial product or platform technology."
-      },
-      "trl": {
-        "score": 9,
-        "reason": "This paper informs the STRIDE-III guidelines, which are the established international standard for clinical trial endpoints and therapeutic targets in Crohn's disease. As a high-impact clinical framework directly guiding real-world medical practice and regulatory strategy, it is effectively at the implementation stage."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper is a systematic review of existing literature and clinical evidence rather than the development of novel, proprietary technology or therapeutic compositions. Consequently, it lacks the original, inventive step required for patentability and offers no defensible IP position."
-      }
-    },
-    "pi": "Dan Turner",
-    "pi_full_name": "Dan Turner",
-    "pi_email": "",
-    "pi_affiliation": "The Juliet Keidan Institute of Pediatric Gastroenterology, Hepatology and Nutrition, The Eisenberg R&D Authority, Shaare Zedek Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 2,
-    "hts_reason": "This is a systematic review and evidence map that summarizes existing research rather than identifying a specific novel target or describing a new experimental HTS assay.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
@@ -18933,65 +18942,118 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
-    "id": "pubmed_43172574",
-    "title": "Cellular target of GABAergic general anesthetics in the mesopontine tegmentum (MPTA).",
+    "id": "pubmed_43162534",
+    "title": "Dietary fatty acid balance shapes spatial learning and landmark use in honey bees.",
     "authors": [
-      "Kristina Vaso",
-      "Anne Minert",
-      "Mark Baron",
-      "Yael Friedmann",
-      "Roza Morein",
-      "Yelena Fishman",
-      "Eitan Moses",
-      "Roman Franek",
-      "Itamar Harel",
-      "Marshall Devor"
+      "Erez Rozenbaum",
+      "Tammar Shrot",
+      "Hadassa Daltrophe",
+      "Zipora Tietel",
+      "Sharoni Shafir"
     ],
-    "journal": "Neuroscience",
-    "date": "2026 Dec 11",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172574/",
+    "journal": "iScience",
+    "date": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162534/",
     "source": "PubMed",
     "score": 14,
-    "summary": "Hebrew University researchers have identified specific neural circuits in the mesopontine tegmentum that mediate the loss of consciousness induced by common GABAergic anesthetics. By isolating this precise anatomical target, the study advances our understanding of how anesthetic agents suppress arousal in the brainstem.",
-    "opportunity": "This discovery enables the development of next-generation, target-specific anesthetics or reversal agents with improved safety profiles and reduced secondary side effects.",
+    "summary": "The study demonstrates that a balanced ratio of omega-6 to omega-3 fatty acids significantly improves the spatial learning and navigational capabilities of honey bees. This research establishes a direct link between dietary lipid profiles and cognitive performance in insects, mirroring patterns observed in vertebrates.",
+    "opportunity": "Development of precision nutritional supplements for managed honey bee colonies to enhance pollination efficiency and mitigate crop yield losses caused by pollinator cognitive decline.",
     "fields": [
-      "Drug Discovery",
+      "AgriTech",
+      "FoodTech",
+      "Neuroscience"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "While the study provides valuable insights into pollinator nutrition, the link between fatty acid ratios and cognitive function is a well-established biological principle in vertebrates, offering incremental rather than groundbreaking novelty for the field."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "While the findings suggest implications for pollinator health and agricultural stability, the research is fundamental behavioral science without a clear pathway to a proprietary product, service, or scalable industrial application."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The research is fundamental basic science focused on pollinator behavior, which lacks a direct commercial product or industrial application with a clear, massive market valuation. While pollination services are economically vital, this specific study does not identify a scalable, monetizable technology or consumer market."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is fundamental basic research investigating biological mechanisms in a model organism (honey bees) to understand cognitive processes. It lacks any immediate technological application, product prototype, or pathway to commercialization."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The research describes a fundamental biological observation regarding nutritional impact on behavior, which is a natural phenomenon that lacks novel composition of matter or specific technological utility for patenting. There is no evidence of a proprietary formulation, diagnostic tool, or engineered platform that would provide industrial defensibility."
+      }
+    },
+    "pi": "Sharoni Shafir",
+    "pi_full_name": "Sharoni Shafir",
+    "pi_email": "",
+    "pi_affiliation": "B. Triwaks Bee Research Center, Department of Entomology, Institute of Environmental Sciences, Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, Rehovot, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "10",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 2,
+    "hts_reason": "The paper focuses on nutritional physiology in honey bees rather than human disease pathology, lacking a druggable molecular target or a translational assay suitable for pharmaceutical HTS.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43212030",
+    "title": "Interstitial 8p12 Deletion Generates an Out of Frame NRG1::UNC5D Fusion Transcript in a Child With Autism Spectrum Disorder.",
+    "authors": [
+      "Hadar Flor-Hirsch",
+      "Shira Gross",
+      "Muhannad Daana",
+      "Terry Scher",
+      "Rivka Birnbaum",
+      "Tamar Harel"
+    ],
+    "journal": "Clinical genetics",
+    "date": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212030/",
+    "source": "PubMed",
+    "score": 13,
+    "summary": "Researchers identified a rare genetic deletion in a child with autism that creates an out-of-frame fusion transcript between the NRG1 and UNC5D genes. While the fusion itself doesn't produce a new protein, it leads to the loss of the UNC5D promoter, highlighting a potential new mechanism for neurodevelopmental disorders.",
+    "opportunity": "This discovery provides a novel genetic target and diagnostic marker for identifying specific subtypes of autism spectrum disorder through advanced long-read sequencing.",
+    "fields": [
+      "Diagnostics",
+      "Genomics",
       "Neuroscience",
       "Clinical"
     ],
     "score_breakdown": {
       "novelty": {
-        "score": 4,
-        "reason": "While identifying specific neural substrates of anesthesia is fundamental, this research focuses on localized mapping within a well-studied anatomical region rather than proposing a novel drug class, platform technology, or transformative mechanism of action. It represents incremental progress in neurobiology rather than a paradigm-shifting innovation."
+        "score": 3,
+        "reason": "This is a classic case report describing a novel genomic rearrangement in a single patient. While the use of long-read sequencing provides precision, reporting a new CNV/fusion transcript in ASD lacks the groundbreaking innovation or platform-enabling utility required for a high novelty score."
       },
       "commercial_potential": {
-        "score": 3,
-        "reason": "This study identifies a discrete neuroanatomical target for existing anesthetics, which serves as foundational physiological research rather than a platform technology or a novel therapeutic candidate. The work offers limited commercial opportunity beyond potentially informing future drug development or basic neuroscience research tools."
+        "score": 2,
+        "reason": "The study describes a rare, de novo, out-of-frame fusion transcript likely subject to nonsense-mediated decay, providing mechanistic insight rather than a targetable pathway or a developable therapeutic lead. While scientifically interesting for gene discovery, it lacks a clear path toward a scalable product, diagnostic kit, or actionable drug target."
       },
       "market_size": {
-        "score": 3,
-        "reason": "While general anesthesia is a massive global market, this research focuses on highly specific, fundamental neuroanatomical mapping of the mesopontine tegmentum, which lacks direct commercial applicability or a clear path to therapeutic product development. The study addresses basic mechanistic science rather than a scalable drug-development platform or a marketable clinical intervention."
+        "score": 4,
+        "reason": "The paper describes a rare, de novo genetic event in a single patient, which points to an ultra-orphan indication rather than a broad commercial market. While the underlying genomic mechanism could theoretically inform wider neuropsychiatric research, the immediate addressable demand for a therapeutic targeting this specific fusion is extremely limited."
       },
       "trl": {
         "score": 2,
-        "reason": "This is fundamental neurobiological research focused on mapping anatomical sites of action for existing anesthetic agents, which is far removed from a novel commercializable technology or clinical intervention. It identifies a biological mechanism rather than developing a new therapeutic, diagnostic, or platform tool."
+        "reason": "This is a basic discovery-stage case report identifying a novel genetic variant in a single patient. There is no therapeutic candidate, diagnostic tool, or functional validation provided that moves this toward clinical application."
       },
       "ip_strength": {
         "score": 2,
-        "reason": "The paper describes fundamental neurobiological research identifying a site of action for existing anesthetic agents, which lacks the novelty or inventive step required for patentable therapeutic compositions or proprietary technologies. The discovery of a biological mechanism of action is generally considered a non-patentable observation of nature rather than a protectable industrial innovation."
+        "reason": "The innovation is a descriptive case report of a single de novo genetic event rather than a novel therapeutic modality or platform. The identified fusion transcript is out-of-frame and predicted to undergo nonsense-mediated decay, offering limited targets for patentable drug development or proprietary technologies."
       }
     },
-    "pi": "Marshall Devor",
-    "pi_full_name": "Marshall Devor",
-    "pi_email": "marshlu@mail.huji.ac.il.",
-    "pi_affiliation": "Department of Cell and Developmental Biology, Institute of Life Sciences, Jerusalem 9190401, Israel; Center for Research on Pain, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel. Electronic address: marshlu@mail.huji.ac.il.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 4,
-    "hts_reason": "The paper identifies a target region (mesopontine tegmentum) and a broad pharmacological class (GABAergic anesthetics) but lacks a specific molecular target or a clear disease-modifying therapeutic link. While the site of action implies an assay, the lack of a defined molecular receptor candidate limits its immediate HTS potential.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
+    "pi": "Tamar Harel",
+    "pi_full_name": "Tamar Harel",
+    "pi_email": "tamarhe@hadassah.org.il.",
+    "pi_affiliation": "Department of Genetics, Hadassah Medical Center, Jerusalem, Israel.; Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "18",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 5,
+    "hts_reason": "The paper identifies a specific fusion transcript (NRG1::UNC5D) linked to autism spectrum disorder, but does not describe an assay or method to test its effect, leaving only two of the three required elements present.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_42931259",
@@ -21099,6 +21161,59 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
+    "id": "pubmed_43199749",
+    "title": "\"I Haven't Returned to Him Since\": LGBTQ+ Individuals with Psychiatric Diagnoses and Reported Experiences of Stigma and Distrust in Psychiatric Care.",
+    "authors": [
+      "Nati Biton"
+    ],
+    "journal": "Archives of sexual behavior",
+    "date": "2026-12-16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199749/",
+    "source": "PubMed",
+    "score": 10,
+    "summary": "This qualitative study explores how LGBTQ+ individuals experience stigma, discrimination, and diagnostic distrust when receiving psychiatric rehabilitation services in Israel. The findings highlight systemic issues in clinical encounters and how psychiatric documentation can negatively impact patient trust and engagement.",
+    "opportunity": "There is a growing market for specialized digital health platforms and provider training software designed to improve inclusivity, reduce bias, and enhance patient retention among marginalized demographics in mental health care.",
+    "fields": [
+      "Clinical",
+      "Software/AI",
+      "Neuroscience",
+      "Other"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study provides valuable qualitative insights into social barriers to care, but it employs established qualitative methodologies to explore well-documented sociological phenomena rather than introducing a new scientific mechanism, technology, or paradigm-shifting framework."
+      },
+      "commercial_potential": {
+        "score": 1,
+        "reason": "This is a qualitative sociological/psychological study focused on patient experience and systemic barriers rather than the development of a proprietary therapeutic agent, diagnostic tool, or medical device. It lacks a direct path to a scalable, protectable, or licensable commercial product."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The study is a qualitative sociological investigation of patient experiences rather than a scalable technology, drug, or platform. While the underlying problem of LGBTQ+ mental health inequity is significant, this specific paper lacks a commercialized product or intervention that addresses a massive, quantifiable market demand."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is a qualitative social science study focused on understanding patient perceptions and lived experiences rather than the development of a technological intervention or product. It provides foundational insights for service design but does not represent a technological development on a readiness scale."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a qualitative social science study focusing on patient experiences and psychosocial phenomena, which lacks any patentable technology, proprietary algorithms, or industrializable IP. The findings are observational and academic in nature, providing no defensible technical moat for a deep-tech investment."
+      }
+    },
+    "pi": "Nati Biton",
+    "pi_full_name": "Nati Biton",
+    "pi_email": "Natibiton1990@gmail.com.",
+    "pi_affiliation": "The Paul Baerwald School of Social Work and Social Welfare, Hebrew University of Jerusalem, Mount Scopus, 91905, Jerusalem, Israel. Natibiton1990@gmail.com.; Social Work Department, Sapir Academic College, 79165, Sderot, D.N. Hof Ashkelon, Israel. Natibiton1990@gmail.com.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "8",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 0,
+    "hts_reason": "",
+    "hts_eval_model": ""
+  },
+  {
     "id": "pubmed_43150776",
     "title": "Memories of collective trauma, fear, and craving for cannabis and tobacco.",
     "authors": [
@@ -21721,61 +21836,6 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
-    "id": "pubmed_43162534",
-    "title": "Dietary fatty acid balance shapes spatial learning and landmark use in honey bees.",
-    "authors": [
-      "Erez Rozenbaum",
-      "Tammar Shrot",
-      "Hadassa Daltrophe",
-      "Zipora Tietel",
-      "Sharoni Shafir"
-    ],
-    "journal": "iScience",
-    "date": "2026 Dec 10",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43162534/",
-    "source": "PubMed",
-    "score": 10,
-    "summary": "This research explores how specific dietary fatty acid compositions influence the cognitive abilities and spatial navigation performance of honey bees. The findings suggest that nutritional interventions can significantly modulate complex neurological behaviors in social insects.",
-    "opportunity": "This discovery could lead to the development of precision nutritional supplements designed to enhance the pollination efficacy and colony resilience of commercial honey bee populations.",
-    "fields": [
-      "AgriTech",
-      "Neuroscience"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 4,
-        "reason": "While the study provides interesting insights into nutritional neuroscience, the findings primarily build upon existing knowledge of insect behavior and metabolic influence rather than introducing a disruptive, platform-enabling, or highly novel industrial framework."
-      },
-      "commercial_potential": {
-        "score": 2,
-        "reason": "While interesting from a behavioral biology perspective, the findings regarding dietary fatty acid ratios in honey bees lack direct translational pathways to scalable industrial products or clinical applications. The study provides insights into insect neurobiology rather than a protectable technology, platform, or marketable diagnostic tool."
-      },
-      "market_size": {
-        "score": 1,
-        "reason": "This is fundamental behavioral research in entomology with no direct application to commercial markets, scalable industrial processes, or significant addressable economic demand."
-      },
-      "trl": {
-        "score": 1,
-        "reason": "This is fundamental behavioral biology research focused on insect cognition and nutritional ecology, lacking any identified pathway to industrial application, commercialization, or technological deployment."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study focuses on fundamental behavioral biology and basic nutritional science, which lack the novel, non-obvious composition of matter or specific methodology required for robust patent protection. Insights into honey bee foraging behavior are generally considered public domain scientific knowledge rather than protectable industrial intellectual property."
-      }
-    },
-    "pi": "Sharoni Shafir",
-    "pi_full_name": "Sharoni Shafir",
-    "pi_email": "",
-    "pi_affiliation": "B. Triwaks Bee Research Center, Department of Entomology, Institute of Environmental Sciences, Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, Rehovot, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 2,
-    "hts_reason": "The paper focuses on nutritional physiology in honey bees rather than human disease pathology, lacking a druggable molecular target or a translational assay suitable for pharmaceutical HTS.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_43197236",
     "title": "Does the motor cortex draw on a wire plane? A diffeological model of the two-thirds power law.",
     "authors": [
@@ -22314,53 +22374,6 @@
     "hts_score": 1,
     "hts_reason": "The study focuses on health service barriers, not on a specific molecule or target, so it lacks both a defined target and a disease-linked assay.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43199749",
-    "title": "\"I Haven't Returned to Him Since\": LGBTQ+ Individuals with Psychiatric Diagnoses and Reported Experiences of Stigma and Distrust in Psychiatric Care.",
-    "authors": [
-      "Nati Biton"
-    ],
-    "journal": "Archives of sexual behavior",
-    "date": "2026-12-16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199749/",
-    "source": "PubMed",
-    "score": 8,
-    "summary": "The study investigates how LGBTQ+ individuals with psychiatric diagnoses experience stigma and distrust in psychiatric care, highlighting gaps in culturally competent mental health services. It underscores the need for improved provider training and patient-centered interventions to address these disparities.",
-    "opportunity": "Develop an AI-powered telepsychiatry platform that offers LGBTQ+-specific mental health support and real-time bias detection for clinicians, reducing stigma and improving treatment outcomes.",
-    "fields": [
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The study addresses a well-established issue—stigma and distrust among LGBTQ+ individuals with psychiatric diagnoses—using standard qualitative methods, offering limited new theoretical or methodological insights."
-      },
-      "commercial_potential": {
-        "score": 1,
-        "reason": "This is a qualitative sociological or psychological study focused on patient experiences rather than the development of a tangible product, therapeutic modality, or technological platform. While it provides important clinical insights, it does not describe a licensable technology or a scalable commercial asset."
-      },
-      "market_size": {
-        "score": 3,
-        "reason": "The paper describes qualitative sociological or psychological research into stigma and distrust, which lacks a direct commercial product or scalable technological application to capture a defined market. While the underlying healthcare need is significant, this specific research does not define an addressable market size for a life-science or deep-tech venture."
-      },
-      "trl": {
-        "score": 1,
-        "reason": "This is a qualitative sociological/psychological study focused on identifying social barriers and human experiences rather than a technical development or medical intervention. It lacks a prototype, technology, or scalable product, placing it at the most foundational level of academic observation."
-      }
-    },
-    "pi": "Nati Biton",
-    "pi_full_name": "Nati Biton",
-    "pi_email": "Natibiton1990@gmail.com.",
-    "pi_affiliation": "The Paul Baerwald School of Social Work and Social Welfare, Hebrew University of Jerusalem, Mount Scopus, 91905, Jerusalem, Israel. Natibiton1990@gmail.com.; Social Work Department, Sapir Academic College, 79165, Sderot, D.N. Hof Ashkelon, Israel. Natibiton1990@gmail.com.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 0,
-    "hts_reason": "",
-    "hts_eval_model": ""
   },
   {
     "id": "pubmed_43196761",

@@ -18095,7 +18095,7 @@
     "pi_full_name": "Ronen Rapaport",
     "pi_email": "",
     "pi_affiliation": "Racah Institute of Physics, The Hebrew University of Jerusalem, Racah Institute of Physics, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel, Jerusalem, 9190501, Israel.",
-    "avg_score": 34.7,
+    "avg_score": 35.3,
     "max_hts_score": 1,
     "paper_count": 3,
     "description": "This researcher specializes in nanophotonics and quantum optics, focusing on the manipulation of light-matter interactions at the nanoscale. Their work centers on developing scalable, energy-efficient components for quantum computing and photonic circuits, such as high-speed optical transistors and single-photon sources. By integrating these systems with chip-based waveguides and antennas, they are bridging the gap between fundamental laboratory physics and practical, room-temperature photonic architectures.",
@@ -18164,40 +18164,41 @@
         "date": "2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40773671/",
         "journal": "Nano letters",
-        "score": 35,
-        "summary": "Hebrew University researchers have developed an ultra-fast, energy-efficient optical transistor that uses light-matter hybrid particles to process information at subnanosecond speeds. This technology operates at record-low power levels, enabling the creation of scalable, high-speed photonic circuits for next-generation computing architectures.",
-        "opportunity": "This technology provides the foundational hardware for ultra-low-power neuromorphic and quantum processors, potentially accelerating AI-driven drug discovery and complex biological simulation workloads.",
+        "score": 37,
+        "summary": "Researchers have developed a highly efficient optical transistor that uses hybrid light-matter particles to control light signals at subnanosecond speeds. This device operates with extremely low power consumption, making it a scalable candidate for next-generation photonic computing.",
+        "opportunity": "The technology enables the creation of ultra-low-power, high-speed photonic integrated circuits essential for the hardware layer of quantum and neuromorphic computing.",
         "abstract": "The next generation of photonic circuits will require programmable, subnanosecond, and energy-efficient components on a scalable platform for quantum and neuromorphic computing. Here, we present subnanosecond electrical control of highly nonlinear light-matter hybrid quasi-particles, called waveguide exciton-dipolaritons, in a highly scalable waveguide-on-chip geometry, and with extremely low power consumption. Our device performs as an optical transistor with a GHz-rate electrical modulation at a record-low total energy consumption <8 fJ/bit and a compact active area of down to 25 μm",
         "fields": [
-          "Software/AI",
           "Quantum",
-          "Neuroscience"
+          "Materials",
+          "Software/AI",
+          "Other"
         ],
         "score_breakdown": {
           "novelty": {
             "score": 9,
-            "reason": "This research achieves a breakthrough in light-matter interaction by demonstrating subnanosecond, fJ/bit modulation of dipolaritons in a scalable waveguide geometry, effectively solving a major energy-bottleneck for future high-speed photonic and neuromorphic computing architectures."
+            "reason": "The research achieves a groundbreaking integration of subnanosecond electrical switching with record-low energy consumption (<8 fJ/bit) using exciton-dipolaritons, representing a significant leap over existing photonic transistor architectures. This platform-enabling work shifts light-matter hybrid quasi-particles from theoretical physics into a scalable, high-performance engineering reality for neuromorphic and quantum computing."
           },
           "commercial_potential": {
-            "score": 7,
-            "reason": "The technology addresses a critical bottleneck in high-speed optical computing with compelling metrics (subnanosecond, <8 fJ/bit), positioning it as a strong candidate for next-generation photonic hardware. However, its commercial potential is tempered by the need to demonstrate integration with existing CMOS foundry processes and scalability beyond laboratory-scale device geometries."
+            "score": 8,
+            "reason": "The technology addresses critical bottlenecks in high-speed computing (energy efficiency and latency) and provides a clear, scalable hardware component for the massive neuromorphic and quantum computing markets. Its sub-10 fJ/bit energy profile offers a significant competitive advantage for next-generation chip architectures."
           },
           "market_size": {
-            "score": 8,
-            "reason": "The technology addresses the critical bottleneck of power consumption and switching speeds in photonic computing, a multi-billion dollar market essential for the next generation of AI and quantum infrastructure. Its integration into a scalable waveguide-on-chip geometry offers high potential for industry-wide adoption in high-performance computing hardware."
+            "score": 9,
+            "reason": "The technology targets the massive and rapidly growing markets for both quantum computing and neuromorphic AI hardware, addressing the critical bottleneck of energy efficiency and speed in next-generation photonic computing."
           },
           "trl": {
             "score": 3,
-            "reason": "While the experimental demonstration is impressive, the technology remains at a foundational research stage, requiring further validation of material integration, scalability, and environmental stability before transitioning to practical industrial or commercial use."
+            "reason": "The research demonstrates a fundamental proof-of-concept for a new class of light-matter hybrid devices in a controlled laboratory environment. While the performance metrics are impressive, the technology is at an early academic stage (TRL 3) requiring significant integration, reliability testing, and manufacturing scale-up before it can be considered near-market."
           },
           "ip_strength": {
             "score": 8,
-            "reason": "The innovation describes a highly specific, reproducible device architecture (waveguide-on-chip) with measurable performance metrics, providing a clear basis for robust composition-of-matter and method-of-use patents. Its potential to serve as a foundational platform for next-generation computing architectures makes it highly defensible and strategically valuable."
+            "reason": "The innovation utilizes a unique light-matter hybrid quasi-particle (exciton-dipolaritons) in a specific waveguide-on-chip geometry, providing a strong basis for composition-of-matter and device-architecture patents. The combination of subnanosecond speed and record-low energy consumption (<8 fJ/bit) creates a high technical barrier to entry for competitors in the photonic computing space."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 35,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "Racah Institute of Physics, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
         "pi_email": "",
         "hts_score": 1,
@@ -22006,40 +22007,41 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43211701/",
         "journal": "Free radical biology & medicine",
-        "score": 19,
-        "summary": "The study investigates how the DJ-1 protein regulates microRNA networks to manage cellular responses during DNA damage. It highlights a specific mechanism by which this protein maintains genomic stability and prevents cell death under stress.",
-        "opportunity": "Targeting the DJ-1/miRNA regulatory axis offers a novel pathway for developing neuroprotective therapies for Parkinson's disease and other neurodegenerative disorders.",
+        "score": 18,
+        "summary": "Researchers discovered that the protein DJ-1 controls how microRNA networks respond to DNA damage caused by radiation. By modulating these microRNA levels, DJ-1 plays a critical role in regulating cellular processes like mitochondrial metabolism and DNA repair during stress.",
+        "opportunity": "This mechanism provides a novel target for developing neuroprotective therapies or precision medicines to mitigate radiation-induced cellular damage in oncology and neurodegenerative disease treatment.",
         "abstract": "PARK7 (DJ-1) is a redox-sensitive stress-response protein that supports oxidative defense and mitochondrial homeostasis, yet its role in post-transcriptional regulation during genotoxic stress remains poorly understood. We investigated whether DJ-1 abundance modulates microRNA (miRNA) networks in response to X-ray-induced DNA damage. Using integrated mRNA and small RNA sequencing in HEK293 cells with DJ-1 knockdown or overexpression, we found that irradiation alone activated the DNA damage response while producing limited changes in the miRNA landscape. DJ-1 depletion altered a restricted set of 34 miRNAs, several of which function as regulatory hubs with extensive downstream target networks. In contrast, DJ-1 overexpression markedly expanded the stress-responsive miRNA program, affecting nearly half of detectable miRNAs and substantially reshaping their quantitative composition. Integration of experimentally validated miRNA-target interactions revealed that DJ-1-dependent miRNA induction following genotoxic stress preferentially regulates pathways involved in ribosome function, mitochondrial metabolism, RNA processing, and DNA damage signaling. Conversely, downregulated miRNAs preferentially targeted components of the miRNA machinery, suggesting feedback regulation of post-transcriptional control. Comparison of precursor and mature miRNAs further revealed substantial uncoupling between miRNA transcription and maturation, indicating that DJ-1 influences not only miRNA expression but also additional steps in the miRNA life cycle, including processing, trafficking, and stability. Together, these findings support a model in which DJ-1 functions as a stress-dependent molecular switch that establishes coordinated miRNA-mediated translational buffering. DJ-1 thus links redox sensing to miRNA network plasticity, post-transcriptional adaptation, and genome-protective cellular responses, thereby expanding the adaptive capacity of cells under genotoxic stress and preserving cellular homeostasis.",
         "fields": [
           "Drug Discovery",
           "Neuroscience",
-          "Genomics"
+          "Genomics",
+          "Proteomics"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 7,
-            "reason": "The study uncovers a previously unreported regulatory role of DJ-1/PARK7 in modulating miRNA network plasticity during genotoxic stress, representing a novel mechanistic insight that could inform future therapeutic strategies."
+            "score": 6,
+            "reason": "The research provides a novel mechanistic link between a known Parkinson's-related protein (DJ-1) and miRNA-mediated post-transcriptional regulation, moving beyond simple antioxidant functions. However, it remains primarily a descriptive mechanistic study of cellular pathways rather than a groundbreaking new technological platform or a disruptive therapeutic modality."
           },
           "commercial_potential": {
             "score": 3,
-            "reason": "The study is basic mechanistic research on a cellular stress response pathway, with no immediate indication of a developable product, service, or licensable technology; commercial potential is modest."
+            "reason": "The paper is fundamental basic science focused on mechanistic pathway elucidation rather than a specific therapeutic candidate or diagnostic tool. While the findings may inform future drug discovery for Parkinson's, there is no clear indication of a protectable technology, platform, or commercial application in this specific study."
           },
           "market_size": {
-            "score": 2,
-            "reason": "The study focuses on a specific molecular mechanism in a basic research context with limited immediate translational or commercial application, suggesting a very small addressable market."
+            "score": 3,
+            "reason": "The research is basic mechanistic science focused on molecular pathways rather than a defined therapeutic product or platform with clear commercial application. While fundamental to understanding neurodegeneration, it lacks a direct link to an addressable clinical or industrial market segment."
           },
           "trl": {
-            "score": 4,
-            "reason": "The study is basic mechanistic research in a cellular model, indicating early-stage discovery with no clear path to immediate clinical or industrial application."
+            "score": 2,
+            "reason": "This is fundamental basic research focused on mechanistic pathway elucidation in a cell line (HEK293) rather than a therapeutic candidate or diagnostic tool. It lacks any evidence of preclinical validation in complex models or a defined translational application."
           },
           "ip_strength": {
-            "score": 3,
-            "reason": "The study elucidates a basic biological mechanism involving DJ-1/PARK7 and miRNA plasticity under genotoxic stress, which is primarily descriptive and unlikely to yield immediately patentable claims or a defensible platform. The findings may inform future therapeutic strategies, but the IP strength is modest."
+            "score": 4,
+            "reason": "The study describes fundamental biological mechanisms and regulatory pathways rather than a novel therapeutic modality, diagnostic tool, or proprietary platform. While the identified miRNA-target networks could potentially inform target discovery, the findings themselves are largely descriptive of endogenous cellular processes, which are difficult to patent."
           }
         },
-        "eval_model": "groq:openai/gpt-oss-20b",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 19,
+        "prev_eval_model": "groq:openai/gpt-oss-20b",
         "pi_affiliation": "Department of Biological Chemistry, Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: michall@cc.huji.ac.il.",
         "pi_email": "michall@cc.huji.ac.il.",
         "hts_score": 2,
