@@ -12675,6 +12675,64 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
+    "id": "pubmed_43183212",
+    "title": "Circulating Endocannabinoid Levels Association With Tinnitus.",
+    "authors": [
+      "Sagit Stern Shavit",
+      "Fatima Azhraa Haddad",
+      "Vladislav Nesterenko",
+      "Alina Nemirovski",
+      "Liad Hinden",
+      "Joseph Tam"
+    ],
+    "journal": "Ear and hearing",
+    "date": "2026-12-14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183212/",
+    "source": "PubMed",
+    "score": 21,
+    "summary": "Researchers investigated whether levels of endocannabinoid-related lipids in the blood are linked to the presence and severity of chronic tinnitus. The study found that specific lipids, such as 2-AG, differ significantly between individuals with tinnitus and healthy controls.",
+    "opportunity": "The identification of specific lipid biomarkers presents a pathway for developing diagnostic blood tests to objectively validate tinnitus severity and monitor treatment efficacy.",
+    "fields": [
+      "Diagnostics",
+      "Neuroscience",
+      "Clinical",
+      "Drug Discovery"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The study provides valuable human validation of existing preclinical hypotheses, but it is a descriptive observational study rather than the development of a new therapeutic modality or a novel biological discovery. While it advances the understanding of tinnitus biomarkers, it follows a well-trodden path of investigating established signaling pathways in a clinical cohort."
+      },
+      "commercial_potential": {
+        "score": 4,
+        "reason": "While the study identifies potential biomarkers, it is a small, cross-sectional observational study that establishes correlation rather than causation, offering limited immediate path to a proprietary product or diagnostic kit. The commercial value remains speculative until validated in larger longitudinal cohorts to prove clinical utility for drug development or diagnostic screening."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "Tinnitus is a high-prevalence condition with significant unmet medical need, representing a large global patient population. However, the research focuses on a specific biomarker association rather than a scalable therapeutic platform, slightly limiting the immediate commercial ceiling compared to broad-spectrum drug discovery."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "The study is an early-stage observational clinical correlation study aimed at identifying potential biomarkers rather than testing a therapeutic intervention or a commercial diagnostic tool. While it moves beyond preclinical models into human subjects, it remains in the fundamental discovery phase of research."
+      },
+      "ip_strength": {
+        "score": 3,
+        "reason": "The study identifies a correlation between existing naturally occurring biomarkers (endocannabinoid levels) and a symptom, which is difficult to patent and lacks a proprietary therapeutic or diagnostic method described. The findings represent observational clinical evidence rather than a novel, protectable molecule, device, or platform technology."
+      }
+    },
+    "pi": "Joseph Tam",
+    "pi_full_name": "Joseph Tam",
+    "pi_email": "",
+    "pi_affiliation": "Obesity and Metabolism Laboratory, Faculty of Medicine, The Institute for Drug Research, School of Pharmacy, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": 16,
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 4,
+    "hts_reason": "The paper identifies a specific molecule (endocannabinoids) and a disease (tinnitus), but lacks a description of a functional assay or method suitable for high-throughput drug discovery screening.",
+    "hts_eval_model": "gemma-4-26b-a4b-it"
+  },
+  {
     "id": "pubmed_43051623",
     "title": "Integrating gene drives with established pest controls to mitigate spillover risk.",
     "authors": [
@@ -14404,59 +14462,6 @@
     "added_date": "2026-12-07",
     "hts_score": 1,
     "hts_reason": "The paper presents a benchmark framework for phenotype prediction from metagenomic data; it does not identify a specific new molecule or target, nor link it to a disease, and it does not describe a testable assay for a particular target.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43211701",
-    "title": "DJ-1/PARK7 determines miRNA network plasticity during genotoxic stress.",
-    "authors": [
-      "Keren Zohar",
-      "Michal Linial"
-    ],
-    "journal": "Free radical biology & medicine",
-    "date": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43211701/",
-    "source": "PubMed",
-    "score": 19,
-    "summary": "The study investigates how the DJ-1 protein regulates microRNA networks to manage cellular responses during DNA damage. It highlights a specific mechanism by which this protein maintains genomic stability and prevents cell death under stress.",
-    "opportunity": "Targeting the DJ-1/miRNA regulatory axis offers a novel pathway for developing neuroprotective therapies for Parkinson's disease and other neurodegenerative disorders.",
-    "fields": [
-      "Drug Discovery",
-      "Neuroscience",
-      "Genomics"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 7,
-        "reason": "The study uncovers a previously unreported regulatory role of DJ-1/PARK7 in modulating miRNA network plasticity during genotoxic stress, representing a novel mechanistic insight that could inform future therapeutic strategies."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The study is basic mechanistic research on a cellular stress response pathway, with no immediate indication of a developable product, service, or licensable technology; commercial potential is modest."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "The study focuses on a specific molecular mechanism in a basic research context with limited immediate translational or commercial application, suggesting a very small addressable market."
-      },
-      "trl": {
-        "score": 4,
-        "reason": "The study is basic mechanistic research in a cellular model, indicating early-stage discovery with no clear path to immediate clinical or industrial application."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The study elucidates a basic biological mechanism involving DJ-1/PARK7 and miRNA plasticity under genotoxic stress, which is primarily descriptive and unlikely to yield immediately patentable claims or a defensible platform. The findings may inform future therapeutic strategies, but the IP strength is modest."
-      }
-    },
-    "pi": "Michal Linial",
-    "pi_full_name": "Michal Linial",
-    "pi_email": "michall@cc.huji.ac.il.",
-    "pi_affiliation": "Department of Biological Chemistry, Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: michall@cc.huji.ac.il.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 2,
-    "hts_reason": "The paper identifies the specific protein DJ‑1/PARK7 as a target, but it does not link it to a particular disease or condition beyond a general genotoxic stress context, and no assay or method is described for measuring its effect.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
@@ -16910,62 +16915,58 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
-    "id": "pubmed_43183212",
-    "title": "Circulating Endocannabinoid Levels Association With Tinnitus.",
+    "id": "pubmed_43211701",
+    "title": "DJ-1/PARK7 determines miRNA network plasticity during genotoxic stress.",
     "authors": [
-      "Sagit Stern Shavit",
-      "Fatima Azhraa Haddad",
-      "Vladislav Nesterenko",
-      "Alina Nemirovski",
-      "Liad Hinden",
-      "Joseph Tam"
+      "Keren Zohar",
+      "Michal Linial"
     ],
-    "journal": "Ear and hearing",
-    "date": "2026-12-14",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43183212/",
+    "journal": "Free radical biology & medicine",
+    "date": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211701/",
     "source": "PubMed",
     "score": 16,
-    "summary": "The study investigates the relationship between levels of endocannabinoids in the bloodstream and the occurrence of tinnitus. It suggests that the endocannabinoid system may play a functional role in the underlying mechanisms of this auditory perception disorder.",
-    "opportunity": "Development of novel pharmacological treatments or diagnostic biomarkers targeting the endocannabinoid system to manage tinnitus.",
+    "summary": "Researchers discovered that the protein DJ-1 acts as a master regulator of microRNA networks when cells are exposed to DNA-damaging stress. While lacking DJ-1 limits the cellular response, overexpressing it creates a broad protective miRNA program that modulates mitochondrial metabolism and DNA repair.",
+    "opportunity": "Development of DJ-1 based therapeutics or miRNA mimics to enhance cellular resilience against radiotherapy-induced toxicity or neurodegenerative diseases.",
     "fields": [
       "Drug Discovery",
-      "Diagnostics",
       "Neuroscience",
-      "Clinical"
+      "Genomics",
+      "Proteomics"
     ],
     "score_breakdown": {
       "novelty": {
-        "score": 3,
-        "reason": "The association between endocannabinoid signaling and sensory perceptions like tinnitus is a well-trodden area of neuropharmacology, making this likely an incremental observational study rather than a groundbreaking discovery. Without specific methodological innovations or novel mechanism disclosures, the research represents standard correlative science."
+        "score": 5,
+        "reason": "The research applies established sequencing techniques to investigate a known protein (DJ-1) in a standard cell line; while it identifies a regulatory role in miRNA plasticity, it represents an incremental mechanistic insight rather than a groundbreaking platform or discovery."
       },
       "commercial_potential": {
         "score": 3,
-        "reason": "The paper describes a basic mechanistic association between biomarkers and a symptom, which lacks a defined therapeutic target, delivery mechanism, or proprietary platform capability. Without further data, it remains an academic observation rather than a clear path to a drug or diagnostic product."
+        "reason": "The paper describes a fundamental biological mechanism regarding protein-miRNA interactions rather than a specific drug target, diagnostic tool, or therapeutic lead. There is no clear path to a product or licensable technology described in the abstract."
       },
       "market_size": {
-        "score": 6,
-        "reason": "Tinnitus affects a large global population (10-15% of adults), representing a significant unmet clinical need with high market potential. However, the exploratory nature of this research into endocannabinoid biomarkers lacks a clear therapeutic pathway or diagnostic application, limiting its immediate commercial addressability."
+        "score": 3,
+        "reason": "The research is fundamental basic science exploring cellular mechanisms, which lacks a direct commercial product or specific therapeutic indication to define a clear market. While the biological pathways identified could eventually inform drug discovery, the paper does not describe a platform or application with immediate addressable market value."
       },
       "trl": {
         "score": 2,
-        "reason": "This study is a foundational clinical observation exploring a biomarker association, which is at the earliest stages of discovery and lacks diagnostic or therapeutic validation. It remains far from commercial utility or clinical application, requiring extensive longitudinal and interventional research to establish viability."
+        "reason": "The study is a fundamental mechanistic investigation conducted in a controlled HEK293 cell line environment. It focuses on basic molecular pathways and biological regulation rather than the development of a therapeutic candidate or a validated diagnostic tool."
       },
       "ip_strength": {
-        "score": 2,
-        "reason": "This study identifies a biological correlation (association) rather than a novel therapeutic compound, diagnostic method, or proprietary device, making it ineligible for strong composition-of-matter or utility patent protection. Identifying a biomarker association is generally considered a natural phenomenon, which faces significant hurdles under current patent eligibility standards (e.g., Mayo/Alice frameworks)."
+        "score": 3,
+        "reason": "The paper describes a fundamental biological mechanism and discovery of gene regulation rather than a novel molecule, device, or platform. As a basic science discovery, it lacks immediate patentable utility or a clear path to a proprietary therapeutic asset."
       }
     },
-    "pi": "Joseph Tam",
-    "pi_full_name": "Joseph Tam",
-    "pi_email": "",
-    "pi_affiliation": "Obesity and Metabolism Laboratory, Faculty of Medicine, The Institute for Drug Research, School of Pharmacy, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 4,
-    "hts_reason": "The paper identifies a specific molecule (endocannabinoids) and a disease (tinnitus), but lacks a description of a functional assay or method suitable for high-throughput drug discovery screening.",
-    "hts_eval_model": "gemma-4-26b-a4b-it"
+    "pi": "Michal Linial",
+    "pi_full_name": "Michal Linial",
+    "pi_email": "michall@cc.huji.ac.il.",
+    "pi_affiliation": "Department of Biological Chemistry, Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: michall@cc.huji.ac.il.",
+    "eval_model": "gemma-4-31b-it",
+    "prev_score": 19,
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 2,
+    "hts_reason": "The paper identifies the specific protein DJ‑1/PARK7 as a target, but it does not link it to a particular disease or condition beyond a general genotoxic stress context, and no assay or method is described for measuring its effect.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_43156694",
