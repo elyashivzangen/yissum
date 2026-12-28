@@ -1,776 +1,161 @@
 Loading existing papers from Google Sheet...
-  401 existing papers loaded.
-  Verifying HUJI affiliation for 397 papers via PubMed efetch...
-fetch_pubmed: 41 fetched, 30 new
-fetch_europepmc: 20 fetched, 1 new
-fetch_semantic_scholar: 0 fetched, 0 new
+  425 existing papers loaded.
+  Verifying HUJI affiliation for 420 papers via PubMed efetch...
+fetch_pubmed: 28 fetched, 16 new
+fetch_europepmc: 13 fetched, 1 new
+fetch_semantic_scholar error: 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=Hebrew+University+of+Jerusalem&fields=title%2Cabstract%2Cauthors%2Cyear%2Cvenue%2CexternalIds%2CpublicationDate%2Cauthors.affiliations&limit=50
 
-31 unique new papers to evaluate.
-Enriching PI contact info for 31 new papers...
+17 unique new papers to evaluate.
+Enriching PI contact info for 17 new papers...
 Enriching PI contact for 25 existing papers (backfill)...
-  [1/31] Hidden passengers: mycoviruses as modulators of virulence in human and
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [1/17] Corrigendum to "Clinical and population genetic insights into primary 
+    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    score=7 fields=['Genomics', 'Immunology', 'Clinical']
+    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    hts_score=1
+  [2/17] Bounding Causal Effects for Ordinal Outcomes Under Positive Dependence
+    score=11 fields=['Software/AI', 'Clinical', 'Diagnostics']
+    hts_score=1
+  [3/17] Mental Health Literacy Among Older Arab Adults in Israel's Triangle Re
+    score=7 fields=['Clinical', 'Software/AI']
+    hts_score=1
+  [4/17] Return visits among children with measles: a multicenter retrospective
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    gemma-4-31b-it failed 3x in a row — cooling down 90s
+    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
+    openai/gpt-oss-20b (groq) succeeded
     gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 88s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 89s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=30 fields=['Drug Discovery', 'Immunology', 'Clinical']
+    score=9 fields=['Clinical', 'Software/AI']
     hts_score=1
-  [2/31] Abstract Supplement: Drug Development.
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 11s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [5/17] Beyond Diagnosis: A Phenotype-Guided Hypothesis for Botulinum Toxin A 
     gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    score=8 fields=['Other']
+    score=25 fields=['Clinical', 'Neuroscience']
+    hts_score=4
+  [6/17] A Rare Posterior Calcaneal Ganglion Cyst Causing Sural Nerve Compressi
+    score=5 fields=['Clinical', 'Imaging', 'Medical Device']
     hts_score=1
-  [3/31] ECMO for combat casualties: current evidence, special considerations, 
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
+  [7/17] Contemporary Glucose Management Pathways for Critically Ill and Noncri
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    gemma-4-31b-it failed 3x in a row — cooling down 90s
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=17 fields=['Medical Device', 'Clinical']
-    all 3 candidate(s) cooling down — waiting 39s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
+    score=24 fields=['Clinical', 'Software/AI']
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     openai/gpt-oss-20b (groq) succeeded
     hts_score=1
-  [4/31] Abstract Supplement: Dementia Care and Psychosocial Factors.
-    all 3 candidate(s) cooling down — waiting 42s before retry
-    gemma-4-26b-a4b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 8s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 71s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 6s before retry
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=18 fields=['Neuroscience', 'Clinical']
-    all 3 candidate(s) cooling down — waiting 49s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=1
-  [5/31] CD62L enrichment generates an early-memory CAR-T product with superior
-    all 3 candidate(s) cooling down — waiting 35s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 0s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 49s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 35s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 1s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 48s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=34 fields=['Immunology', 'Clinical', 'Drug Discovery']
-    all 3 candidate(s) cooling down — waiting 35s before retry
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=9
-  [6/31] Interstitial 8p12 Deletion Generates an Out of Frame NRG1::UNC5D Fusio
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 20s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 65s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 20s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 65s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=18 fields=['Genomics', 'Diagnostics', 'Neuroscience']
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
+  [8/17] Computed Patient-Specific Signaling Signatures Guide Personalized Ther
+    score=35 fields=['Drug Discovery', 'Software/AI', 'Immunology', 'Clinical']
     hts_score=5
-  [7/31] Quercetin Confers Sustained Seizure Suppression via Nrf2- Associated R
-    all 3 candidate(s) cooling down — waiting 15s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 65s before retry
+  [9/17] Pseudo-Mobitz II and intra-Hisian block abolished by cardioneuroablati
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 5s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 16s before retry
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 65s before retry
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=22 fields=['Drug Discovery', 'Neuroscience', 'Clinical']
-    all 3 candidate(s) cooling down — waiting 87s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=9
-  [8/31] DJ-1/PARK7 determines miRNA network plasticity during genotoxic stress
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 67s before retry
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=19 fields=['Drug Discovery', 'Neuroscience', 'Genomics']
-    all 3 candidate(s) cooling down — waiting 87s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
+    score=25 fields=['Medical Device', 'Clinical']
     hts_score=2
-  [9/31] Developmental programming of asynchronous replication timing orchestra
+  [10/17] Unusual findings in a patient with vagally mediated atrioventricular b
+    score=6 fields=['Medical Device', 'Diagnostics', 'Software/AI', 'Clinical']
+    hts_score=2
+  [11/17] Pocket Science: A Case for Exploring the Effects of Antiseizure Therap
+    score=15 fields=['Drug Discovery', 'Neuroscience', 'Proteomics']
+    hts_score=2
+  [12/17] Cardiac CT-Derived Intramyocardial Fat Is Associated With Diastolic Dy
     gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 86s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
     gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 1s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 84s before retry
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 3s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 83s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=20 fields=['Genomics', 'Diagnostics', 'Drug Discovery']
-    all 3 candidate(s) cooling down — waiting 4s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
+    score=20 fields=['Diagnostics', 'Imaging', 'Software/AI', 'Clinical']
+    hts_score=2
+  [13/17] Robotic assisted spinopelvic fixation for complex pelvic and spinopelv
+    score=25 fields=['Medical Device', 'Clinical']
+    hts_score=1
+  [14/17] Humans adaptively delay planning using cognitive maps.
+    score=13 fields=['Software/AI', 'Neuroscience']
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     openai/gpt-oss-20b (groq) succeeded
     hts_score=1
-  [10/31] Motion-in-Depth Perception Following Optic Neuritis.
-    all 3 candidate(s) cooling down — waiting 81s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
+  [15/17] Paracervical block reduces rescue opioid use during gynecologic brachy
+    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 6s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 78s before retry
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 10s before retry
     gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    openai/gpt-oss-20b (groq) succeeded
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 76s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 11s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=14 fields=['Neuroscience', 'Diagnostics', 'Medical Device']
-    all 3 candidate(s) cooling down — waiting 75s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=1
-  [11/31] Intra-host transfer of a pOXA-48 carbapenemase plasmid from 
-    all 3 candidate(s) cooling down — waiting 12s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 73s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 14s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 73s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    openai/gpt-oss-20b (groq) succeeded
-    score=26 fields=['Diagnostics', 'Drug Discovery', 'Genomics', 'Clinical']
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=2
-  [12/31] Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 
     all 3 candidate(s) cooling down — waiting 53s before retry
     gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 32s before retry
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    score=20 fields=['Medical Device', 'Clinical']
+    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
+    openai/gpt-oss-20b (groq) succeeded
+    score=14 fields=['Clinical', 'Medical Device']
+    all 3 candidate(s) cooling down — waiting 34s before retry
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
+    openai/gpt-oss-20b (groq) succeeded
     hts_score=1
-  [13/31] Flagellin-triggered immunity imposes internal leaf hydraulic restricti
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    score=19 fields=['AgriTech', 'Synthetic Biology']
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    hts_score=3
-  [14/31] From evidence to infrastructure: building a sustainable system for evi
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [checkpoint: 15/17] writing 440 papers (425 retained + 15 new)...
+Sheet updated: {"status":"ok","rows":441}
+  Archive: 1368 papers total.
+Generated papers_reader.html and papers_data.json with 440 papers and 65 researcher profiles.
+  [16/17] Emotion regulation usage during prolonged trauma exposure - longitudin
+    all 3 candidate(s) cooling down — waiting 19s before retry
     gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     gemma-4-31b-it failed 3x in a row — cooling down 90s
-    gemma-4-26b-a4b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    all 3 candidate(s) cooling down — waiting 35s before retry
     gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
+    all 3 candidate(s) cooling down — waiting 50s before retry
+    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+    gemma-4-31b-it failed 3x in a row — cooling down 90s
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
+    openai/gpt-oss-20b (groq) succeeded
+    all 3 candidate(s) cooling down — waiting 38s before retry
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
     all 3 candidate(s) cooling down — waiting 20s before retry
     gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 65s before retry
-    score=26 fields=['Software/AI', 'Clinical', 'Other']
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    hts_score=1
-  [15/31] Osteoporosis in CTPA: Diagnosis or 'Signal"?
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    openai/gpt-oss-20b (groq) succeeded
-    score=16 fields=['Diagnostics', 'Imaging', 'Medical Device']
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=2
-  [checkpoint: 15/31] writing 416 papers (401 retained + 15 new)...
-Sheet updated: {"status":"ok","rows":417}
-  Archive: 1341 papers total.
-Generated papers_reader.html and papers_data.json with 416 papers and 62 researcher profiles.
-  [16/31] Association of mitral annular calcification with mitral transcatheter 
-    gemma-4-26b-a4b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
     gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
     gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
     openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 51s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=19 fields=['Medical Device', 'Clinical', 'Diagnostics']
-    all 3 candidate(s) cooling down — waiting 4s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=1
-  [17/31] "I would do whatever they wanted, as long as they didn't shoot me": Wh
-    all 3 candidate(s) cooling down — waiting 80s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 4s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 1s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 80s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 4s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 1s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    score=7 fields=['Other']
-    all 3 candidate(s) cooling down — waiting 78s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=1
-  [18/31] First detection of Leishmania infantum DNA in Phlebotomus (Larroussius
-    all 3 candidate(s) cooling down — waiting 4s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 2s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 78s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) succeeded
-    score=17 fields=['Diagnostics', 'Immunology', 'Clinical']
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    hts_score=2
-  [19/31] "I Haven't Returned to Him Since": LGBTQ+ Individuals with Psychiatric
-    all 3 candidate(s) cooling down — waiting 75s before retry
-    gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    all 3 candidate(s) cooling down — waiting 86s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (commercial_potential, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension ip_strength failed after 3 attempts.
-    score=8 fields=['Clinical', 'Software/AI']
-    all 3 candidate(s) cooling down — waiting 37s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (hts): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  [20/31] Evidence for treatment targets in Crohn's disease: a systematic review
-    all 3 candidate(s) cooling down — waiting 15s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension market_size failed after 3 attempts.
-    all 3 candidate(s) cooling down — waiting 72s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    all 3 candidate(s) cooling down — waiting 2s before retry
-    score=15 fields=['Drug Discovery', 'Clinical', 'Immunology']
-    hts_score=2
-  [21/31] Does the motor cortex draw on a wire plane? A diffeological model of t
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension trl failed after 3 attempts.
-    score=9 fields=['Software/AI', 'Neuroscience', 'Medical Device']
-    hts_score=1
-  [22/31] [End of life: simplifying the complexity].
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (meta): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    evaluation failed — skipped
-  [23/31] Resilience of Perioperative Services Under Fire: Maintaining Operative
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (meta): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    evaluation failed — skipped
-  [24/31] Hospital Preparedness for Ballistic Missile Attacks: A Disaster Medici
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (commercial_potential, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    score=8 fields=['Clinical', 'Other']
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (hts): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  [25/31] White Coats, Roaring Skies: The Heroism of Israeli Hospitals During Wa
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension trl failed after 3 attempts.
-    all 3 candidate(s) cooling down — waiting 34s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    all 3 candidate(s) cooling down — waiting 34s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    all 3 candidate(s) cooling down — waiting 4s before retry
-    score=4 fields=['Clinical', 'Other']
-    hts_score=1
-  [26/31] Statin therapy for dyslipidemia is not associated with a reduced risk 
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    score=17 fields=['Clinical', 'Drug Discovery']
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (hts): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  [27/31] Toward Safer Processing: N,N-Dimethylacetamide as a Sustainable Altern
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (meta): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    evaluation failed — skipped
-  [28/31] Impact of a National Armed Conflict on Time to Presentation and Outcom
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (meta): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    evaluation failed — skipped
-  [29/31] Corrigendum to "More than a feline disease: Ocular manifestations in f
-    all 3 candidate(s) cooling down — waiting 74s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) succeeded
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    all 3 candidate(s) cooling down — waiting 6s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    all 3 candidate(s) cooling down — waiting 63s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (novelty, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension novelty failed after 3 attempts.
-    all 3 candidate(s) cooling down — waiting 16s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (commercial_potential, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
     all 3 candidate(s) cooling down — waiting 67s before retry
+    score=15 fields=['Neuroscience', 'Clinical']
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    openai/gpt-oss-20b (groq) succeeded
+    hts_score=1
+  [17/17] Quercetin confers sustained seizure suppression via Nrf2-associated re
+    gemini-3.1-flash-lite failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     gemma-4-31b-it failed (error): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
     gemma-4-31b-it failed 3x in a row — cooling down 90s
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension market_size failed after 3 attempts.
-    all 3 candidate(s) cooling down — waiting 68s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    all 3 candidate(s) cooling down — waiting 2s before retry
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension trl failed after 3 attempts.
-    all 3 candidate(s) cooling down — waiting 69s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    all 3 candidate(s) cooling down — waiting 2s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 3/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Dimension ip_strength failed after 3 attempts.
-    score=1 fields=['Other']
-    all 3 candidate(s) cooling down — waiting 68s before retry
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (hts): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  [30/31] Dangerous liaisons: the known and unknown links between male infertili
-    all 3 candidate(s) cooling down — waiting 9s before retry
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (commercial_potential, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    score=14 fields=['Diagnostics', 'Clinical', 'Genomics']
-    hts_score=1
-  [31/31] Intra-host transfer of a pOXA-48 carbapenemase plasmid from &lt;i&gt;E
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemma-4-31b-it failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (commercial_potential, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (market_size, attempt 2/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    gemini-3.1-flash-lite failed 3x in a row — cooling down 90s
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (trl, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    gemma-4-26b-a4b-it failed (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-    openai/gpt-oss-20b (groq) failed: 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-  Gemini error (ip_strength, attempt 1/3): 429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions
-    score=12 fields=['Diagnostics', 'Genomics', 'Clinical']
+    score=18 fields=['Drug Discovery', 'Clinical', 'Neuroscience']
     hts_score=5
 
-Kept all 401 existing papers, added 27 new.
-  [checkpoint: final] writing 428 papers (401 retained + 27 new)...
-Sheet updated: {"status":"ok","rows":429}
-  Archive: 1353 papers total.
-Generated papers_reader.html and papers_data.json with 428 papers and 62 researcher profiles.
+Kept all 425 existing papers, added 17 new.
+  [checkpoint: final] writing 442 papers (425 retained + 17 new)...
+Sheet updated: {"status":"ok","rows":443}
+  Archive: 1370 papers total.
+Generated papers_reader.html and papers_data.json with 442 papers and 65 researcher profiles.
 Done.
