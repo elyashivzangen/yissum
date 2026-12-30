@@ -20054,7 +20054,7 @@
     "pi_full_name": "Nataly Kravchenko-Balasha",
     "pi_email": "natalyk@ekmd.huji.ac.il.",
     "pi_affiliation": "The Institute of Biomedical and Oral Research The Hebrew University of Jerusalem Jerusalem Israel.; Center for Computational Medicine the Hebrew University of Jerusalem Jerusalem Israel.",
-    "avg_score": 27.7,
+    "avg_score": 28.3,
     "max_hts_score": 9,
     "paper_count": 6,
     "description": "This researcher specializes in computational systems biology and precision oncology, focusing on the development of patient-specific diagnostic and therapeutic models. By integrating multi-omics data—such as transcriptomics and phosphoproteomics—with biophysical modeling, they identify unique molecular signaling signatures and predictive biomarkers that account for tumor heterogeneity. Their work bridges the gap between basic cancer biology and clinical practice by creating tools for personalized drug combination selection and novel localized delivery systems.",
@@ -20082,41 +20082,41 @@
         "date": "2027",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43236801/",
         "journal": "MedComm",
-        "score": 35,
-        "summary": "Researchers at the Hebrew University have developed a computational method to map patient-specific signaling pathways, allowing for the identification of personalized drug combinations that bypass EGFR resistance in lung cancer. This approach not only improves treatment efficacy by overcoming therapeutic bypass mechanisms but also enhances the patient's immune response against the tumor.",
-        "opportunity": "This methodology provides a scalable AI-driven companion diagnostic platform that can guide oncologists in selecting optimal multi-drug regimens, significantly increasing the commercial value of existing kinase inhibitors through improved patient stratification.",
+        "score": 36,
+        "summary": "Researchers developed a system called PaSSS that uses proteomic data to create personalized drug combinations for lung cancer patients who have become resistant to standard EGFR therapies. The approach moves beyond simple genetic mutations to analyze actual protein signaling, effectively shrinking tumors and improving the immune system's ability to fight the cancer.",
+        "opportunity": "Development of a precision oncology diagnostic platform that utilizes proteomic signaling signatures to prescribe personalized combination therapies for treatment-resistant cancers.",
         "abstract": "Lung cancer is a leading cause of cancer-related mortality. Resistance to epidermal growth factor receptor (EGFR)-targeted therapies remains a major obstacle, complicated by tumor signaling heterogeneity and immune modulation. Mutation-based treatment selection does not capture the functional signaling state of individual tumors. This study investigated whether personalized combination therapies, guided by patient-specific signaling profiles, could overcome resistance and enhance antitumor immunity. Using an information-theoretic approach, we derived Patient-Specific Signaling Signatures (PaSSS) from proteomic data of non-small cell lung cancer (NSCLC) and small cell lung cancer (SCLC) models to predict drug combinations. In vitro and in vivo validation, including humanized mouse models, showed that PaSSS-predicted therapies suppressed tumor growth where EGFR inhibitor monotherapy or mismatched combinations failed. These treatments altered the immune landscape, increasing T cell populations with activation potential while decreasing those with inhibitory features. PaSSS revealed combination regimens not identified by mutation-based therapy matching, and, when applied to plasma proteomic data from an independent NSCLC cohort, PaSSS predicted response to immunotherapy better than baseline PD-L1 expression. These results suggest that PaSSS-guided combination therapies may overcome resistance to targeted treatments and promote antitumor immunity. This approach provides a framework for precision oncology in diverse lung cancer subtypes, which requires clinical validation.",
         "fields": [
-          "Drug Discovery",
+          "Proteomics",
           "Software/AI",
           "Immunology",
-          "Clinical"
+          "Diagnostics"
         ],
         "score_breakdown": {
           "novelty": {
             "score": 8,
-            "reason": "The paper introduces a highly scalable computational framework for predicting patient-specific drug sensitivity by integrating signaling signatures, moving beyond traditional genomic profiling toward actionable, personalized immunomodulatory therapy. Its ability to reconcile EGFR-resistance mechanisms with immune-response dynamics provides a platform-level approach with significant clinical translatability."
+            "reason": "The research shifts the paradigm from static mutation-based selection to dynamic, information-theoretic functional proteomic profiling (PaSSS) to predict therapeutic response. This represents a significant platform-enabling innovation for precision oncology that addresses the clinical gap of signaling heterogeneity."
           },
           "commercial_potential": {
             "score": 8,
-            "reason": "This methodology provides a clear, high-value clinical decision support tool that addresses a major, well-defined market need in EGFR-mutant lung cancer therapy. Its potential as a scalable computational diagnostic platform, combined with its ability to guide drug selection and improve clinical outcomes, makes it highly translatable to pharmaceutical R&D or clinical diagnostics."
+            "reason": "The PaSSS framework represents a high-value platform technology that moves beyond static genomic sequencing to functional proteomics, offering a clear path to a companion diagnostic or precision medicine service. By identifying non-obvious drug combinations that overcome resistance, it addresses a massive unmet clinical need in the lung cancer market."
           },
           "market_size": {
             "score": 9,
-            "reason": "Lung cancer is the leading cause of cancer-related mortality globally, and addressing EGFR-resistance represents a massive, high-value unmet clinical need within the multi-billion dollar precision oncology market. The focus on patient-specific signaling signatures creates a scalable diagnostic-therapeutic platform with significant commercial potential for pharmaceutical partnerships."
+            "reason": "The platform targets NSCLC and SCLC, which represent the largest segments of the global lung cancer market, and addresses the multi-billion dollar problem of drug resistance. By providing a predictive signaling signature (PaSSS), the technology has platform potential to expand into any solid tumor market where resistance is a clinical bottleneck."
           },
           "trl": {
-            "score": 3,
-            "reason": "This study focuses on computational signatures for patient stratification, which remains in the early stages of experimental validation and requires significant prospective clinical trial data before it can be integrated into standardized therapeutic workflows."
+            "score": 4,
+            "reason": "The technology is currently at the preclinical validation stage, having demonstrated efficacy in in vitro and in vivo humanized mouse models, but it lacks clinical trial data in humans to move toward near-market readiness."
           },
           "ip_strength": {
             "score": 7,
-            "reason": "The computational methodology for deriving patient-specific signaling signatures represents a strong, protectable 'method-of-use' asset, though the underlying biological targets (EGFR) are well-trodden, potentially limiting the scope of composition-of-matter exclusivity."
+            "reason": "The PaSSS information-theoretic approach represents a novel, platform-enabling methodology that is likely patentable as a proprietary computational tool for precision oncology. However, defensibility is somewhat tempered by the reliance on proteomic data, which may face competition from emerging liquid biopsy and multi-omic AI modalities."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 35,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Institute of Biomedical and Oral Research The Hebrew University of Jerusalem Jerusalem Israel.; Center for Computational Medicine the Hebrew University of Jerusalem Jerusalem Israel.",
         "pi_email": "",
         "hts_score": 5,
@@ -20268,41 +20268,41 @@
         "date": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38527998/",
         "journal": "NPJ systems biology and applications",
-        "score": 24,
-        "summary": "Researchers have developed a method to quantify the physiological state of AML patients by applying principles of statistical thermodynamics to gene expression data. By calculating the free energy change of the transcriptome, they identified patient-specific barcodes that can characterize disease progression and transitional states.",
-        "opportunity": "This methodology provides a novel computational platform for developing precision diagnostic tools that predict AML patient response and disease evolution using existing RNA-sequencing data.",
+        "score": 27,
+        "summary": "Researchers developed a physics-based method to analyze gene expression in leukemia patients by treating the transcriptome as a physical system with 'free energy'. This approach creates patient-specific barcodes that can identify whether a patient is in a disease transition state, potentially improving diagnosis and prognosis.",
+        "opportunity": "Development of a software-as-a-service (SaaS) diagnostic tool that uses thermodynamic modeling of RNA data to provide high-precision, personalized patient stratification for oncology.",
         "abstract": "Acute myeloid leukemia (AML) is prevalent in both adult and pediatric patients. Despite advances in patient categorization, the heterogeneity of AML remains a challenge. Recent studies have explored the use of gene expression data to enhance AML diagnosis and prognosis, however, alternative approaches rooted in physics and chemistry may provide another level of insight into AML transformation. Utilizing publicly available databases, we analyze 884 human and mouse blood and bone marrow samples. We employ a personalized medicine strategy, combining state-transition theory and surprisal analysis, to assess the RNA transcriptome of individual patients. The transcriptome is transformed into physical parameters that represent each sample's steady state and the free energy change (FEC) from that steady state, which is the state with the lowest free energy.We found the transcriptome steady state was invariant across normal and AML samples. FEC, representing active molecular processes, varied significantly between samples and was used to create patient-specific barcodes to characterize the biology of the disease. We discovered that AML samples that were in a transition state had the highest FEC. This disease state may be characterized as the most unstable and hence the most therapeutically targetable since a change in free energy is a thermodynamic requirement for disease progression. We also found that distinct sets of ongoing processes may be at the root of otherwise similar clinical phenotypes, implying that our integrated analysis of transcriptome profiles may facilitate a personalized medicine approach to cure AML and restore a steady state in each patient.",
         "fields": [
           "Diagnostics",
-          "Clinical",
           "Software/AI",
-          "Genomics"
+          "Genomics",
+          "Clinical"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 6,
-            "reason": "The paper introduces a clever, cross-disciplinary application of statistical thermodynamics to transcriptomics; however, its reliance on public datasets and the abstract nature of 'free energy' metrics currently lacks the robust validation required to be considered a disruptive or platform-ready clinical diagnostic."
+            "score": 8,
+            "reason": "The application of non-equilibrium thermodynamics (state-transition theory and free energy change) to transcriptomic data represents a highly novel shift from traditional statistical genomics to a physics-based biomarker framework. This approach potentially enables a platform-level transition in how patient-specific disease states are quantified and tracked."
           },
           "commercial_potential": {
-            "score": 6,
-            "reason": "The study offers a novel diagnostic biomarker approach with clear clinical utility, but it currently relies on high-dimensional transcriptomic data that may face significant regulatory and infrastructure hurdles to reach a standard clinical lab setting. While the methodology is platform-enabling for precision oncology, it lacks demonstrated specificity beyond initial computational validation, requiring further prospective validation to prove its superiority over existing genetic prognostic tools."
+            "score": 5,
+            "reason": "The paper proposes a novel computational biomarker based on physics-inspired metrics, which has potential for personalized medicine, but it lacks a clinical validation study or a defined diagnostic product path."
           },
           "market_size": {
-            "score": 6,
-            "reason": "While AML is a significant oncology indication with substantial unmet clinical needs, the methodology serves as a specialized diagnostic/prognostic tool rather than a broad platform, limiting its total addressable market size to a niche segment of hematology. The reliance on existing transcriptome data suggests a high-value utility, but the market size is constrained by the current application scope and the competitive landscape of standardized molecular diagnostics."
+            "score": 7,
+            "reason": "AML is a clinically significant malignancy with high unmet need, providing a substantial addressable market for precision diagnostics. However, the paper describes a theoretical biomarker framework rather than a validated clinical product, limiting immediate commercial scalability."
           },
           "trl": {
             "score": 3,
-            "reason": "This is an early-stage computational proof-of-concept study utilizing retrospective public datasets, lacking independent prospective validation or a clinical-grade diagnostic workflow. It represents a foundational discovery phase rather than an engineered, ready-to-deploy diagnostic technology."
+            "reason": "The work is currently at a theoretical and computational stage, utilizing publicly available datasets to propose a new biomarker framework. It lacks prospective clinical validation or a developed diagnostic tool required for higher TRL."
           },
           "ip_strength": {
-            "score": 3,
-            "reason": "The methodology relies on applying established physical theories (surprisal analysis and state-transition theory) to publicly available datasets, which faces significant challenges regarding patentable subject matter under 35 U.S.C. § 101 as an abstract mathematical algorithm. While the specific biomarkers discovered could be protected, the underlying approach lacks the novelty and 'inventive step' typically required for high-strength IP defensibility in a crowded diagnostic landscape."
+            "score": 4,
+            "reason": "The innovation is primarily a mathematical framework applied to existing public datasets, which is difficult to patent as an abstract algorithm. Defensibility relies on the novelty of the physics-based approach, but without a proprietary dataset or a locked diagnostic device, it is susceptible to replication by others."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-31b-it",
+        "prev_score": 24,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Institute of Biomedical and Oral Research, Faculty of Dental Medicine, The Hebrew University of Jerusalem, P.O.B. 12272, Ein Kerem, Jerusalem, 91120, Israel. natalyk@ekmd.huji.ac.il.",
         "pi_email": "natalyk@ekmd.huji.ac.il.",
         "hts_score": 2,
