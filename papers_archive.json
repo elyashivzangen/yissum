@@ -74,44 +74,43 @@
   "date": "2026-12-26",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43242464/",
   "source": "PubMed",
-  "score": 11,
-  "summary": "This research develops a new mathematical framework for estimating causal effects when outcome data is ranked or categorized rather than continuous. By leveraging assumptions of positive dependence, the paper provides tighter bounds on clinical or experimental results that were previously difficult to interpret.",
-  "opportunity": "This methodology enhances AI-driven clinical trial analysis by allowing researchers to extract more reliable causal insights from ordinal patient-reported outcomes and multi-stage clinical scoring systems.",
+  "score": 16,
+  "summary": "This research improves how scientists calculate the cause-and-effect relationship when dealing with ranked or ordinal data, such as patient recovery scales. It introduces a new mathematical condition called 'diagonal tail dominance' to provide more accurate boundaries for these effects when data is dependent.",
+  "opportunity": "Potential for integration into clinical trial analysis software to better quantify drug efficacy for outcomes measured on ordinal scales.",
   "fields": [
    "Software/AI",
-   "Clinical",
-   "Diagnostics"
+   "Clinical"
   ],
   "added_date": "2026-12-28",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "This paper addresses a niche methodological problem in causal inference regarding ordinal outcomes, which is an incremental mathematical advancement rather than a paradigm-shifting breakthrough. While mathematically rigorous, it lacks the broad clinical or industrial platform-enabling utility required to be considered groundbreaking in a life-science context."
+    "score": 6,
+    "reason": "The paper introduces a specific, novel mathematical condition (Diagonal Tail Dominance) to bridge a gap in causal inference theory, but it is a theoretical refinement of existing bounds rather than a groundbreaking paradigm shift."
    },
    "commercial_potential": {
-    "score": 2,
-    "reason": "This is a theoretical contribution to causal inference and statistics rather than a distinct technology or product. While such methods can support data-driven decision-making, it lacks the IP-defensible or product-ready framework required for higher commercial potential."
+    "score": 3,
+    "reason": "This is a theoretical statistics paper focused on refining mathematical bounds for causal inference rather than a specific application or tool. While the underlying methodology could theoretically enhance clinical trial analysis software, it lacks a direct, identifiable product or service pathway."
    },
    "market_size": {
-    "score": 2,
-    "reason": "This is a theoretical paper on statistical methodology for causal inference, which lacks a direct commercial application or identifiable target market. Its utility is confined to academic research or niche data science workflows rather than addressing a large-scale, high-value industry problem."
+    "score": 3,
+    "reason": "This is a theoretical mathematics/statistics paper focusing on causal inference methodology rather than a product or platform targeting a specific commercial market. While the underlying math could potentially be integrated into broader bioinformatics or clinical trial software, the paper itself does not address an addressable market or industrial demand."
    },
    "trl": {
     "score": 2,
-    "reason": "This is a theoretical work in mathematical statistics concerning the estimation of causal effects under specific assumptions, which lacks the empirical validation or translational framework required for applied TRL levels. It represents foundational research that serves as a tool for data analysis rather than a ready-to-deploy technological or clinical solution."
+    "reason": "This is a theoretical mathematics/statistics paper focused on defining new mathematical conditions (DTD) for causal inference. It is at the most fundamental stage of research, providing foundational theory rather than a tool or application ready for deployment in clinical or industrial workflows."
    },
    "ip_strength": {
     "score": 2,
-    "reason": "This paper presents a theoretical advancement in statistical methodology and causal inference, which are mathematical frameworks that are generally considered non-patentable subject matter. It lacks the technical hardware, molecular composition, or specific industrial application required for a defensible IP moat."
+    "reason": "This is a theoretical statistics paper focusing on mathematical proofs and econometric methodology rather than a proprietary technology or a tangible biological/technical invention. While the methodology could be implemented in software, it lacks the novel, non-obvious, or inventive step required for strong patentability or moat-driven defensibility in a deep-tech context."
    }
   },
   "pi": "Daniel Rodan",
   "pi_full_name": "Daniel Rodan",
   "pi_email": "",
   "pi_affiliation": "Department of Statistics and Data Science, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "11",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "This paper is a methodological work on statistical causal inference and does not identify a specific molecular target, link it to a disease, or describe a biological assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -409,9 +408,9 @@
   "date": "2026 Dec 23",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43234038/",
   "source": "PubMed",
-  "score": 20,
-  "summary": "This study identifies a correlation between intramyocardial fat deposits, visible on cardiac CT scans, and diastolic dysfunction in overweight adults who otherwise show preserved heart function. The findings highlight these fat deposits as a potential biomarker for early-stage heart failure in populations that are often misdiagnosed or overlooked.",
-  "opportunity": "There is a significant commercial opportunity to develop AI-powered diagnostic software that automates the quantification of intramyocardial fat from standard cardiac CT scans to predict and monitor heart failure risk.",
+  "score": 15,
+  "summary": "This research identifies a correlation between fat deposits within the heart muscle, measured via CT scans, and impaired heart relaxation in overweight individuals. It suggests that intramyocardial fat serves as a significant imaging biomarker for early detection of diastolic dysfunction.",
+  "opportunity": "Development of automated AI-driven software tools for cardiac CT imaging to quantify intramyocardial fat as a predictive diagnostic marker for heart failure.",
   "fields": [
    "Diagnostics",
    "Imaging",
@@ -422,32 +421,32 @@
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "The study reports an association between intramyocardial fat and diastolic dysfunction in a specific population, which is an incremental observational finding rather than a groundbreaking methodological or therapeutic innovation."
+    "reason": "The paper describes an observational clinical association rather than a new methodology or breakthrough technology. While clinically relevant, the correlation between intramyocardial fat and diastolic dysfunction is an incremental advancement of existing physiological understanding rather than a novel scientific discovery or platform innovation."
    },
    "commercial_potential": {
-    "score": 4,
-    "reason": "While this finding identifies a novel biomarker for cardiac risk, it functions primarily as an observational diagnostic insight rather than a direct platform or product, and lacks a clear pathway for actionable therapeutic or commercial intervention."
+    "score": 3,
+    "reason": "The paper describes an observational association between a imaging metric and a clinical condition, which lacks a clear pathway to a proprietary product or service without further validation of a diagnostic algorithm or intervention."
    },
    "market_size": {
-    "score": 7,
-    "reason": "The study targets the intersection of obesity and heart failure with preserved ejection fraction (HFpEF), representing a massive, growing global patient population. While the finding is clinically significant for diagnostics, it addresses a specific imaging biomarker rather than a therapeutic platform, limiting its immediate commercial scale."
+    "score": 4,
+    "reason": "The study focuses on a specific diagnostic biomarker for a sub-segment of heart failure (HFpEF) in overweight adults, which represents a niche clinical application rather than a broad-market platform technology. While the prevalence of diastolic dysfunction is high, the market for a specific CT-derived imaging metric is limited to specialized cardiology settings and lacks immediate scalable commercial breadth."
    },
    "trl": {
-    "score": 4,
-    "reason": "This study represents an observational clinical research finding that provides diagnostic insights but lacks the therapeutic intervention, regulatory validation, or technological development required for a deployable clinical tool. It is currently at the stage of identifying biomarkers rather than developing a commercially ready diagnostic platform."
+    "score": 3,
+    "reason": "This is a clinical observational study identifying a correlation between imaging biomarkers and disease states, representing basic academic validation rather than a developed medical device or diagnostic tool. It lacks the software integration, regulatory pathway, or clinical utility testing required for higher TRL levels."
    },
    "ip_strength": {
     "score": 2,
-    "reason": "This study identifies a diagnostic correlation (biomarker association) rather than a novel therapeutic or technical invention, making it ineligible for patent protection under current diagnostic method exclusions. The findings reflect clinical observations using standard imaging modalities rather than a proprietary, protectable platform or device."
+    "reason": "The paper describes an observational clinical association between an existing imaging metric (intramyocardial fat) and a physiological state (diastolic dysfunction), which is a discovery rather than a patentable invention or proprietary technology. There is no indication of a novel device, algorithm, or therapeutic molecule that would provide intellectual property defensibility."
    }
   },
   "pi": "Tal Hasin",
   "pi_full_name": "Tal Hasin",
   "pi_email": "hasintal@gmail.com.",
   "pi_affiliation": "Jesselson Integrated Heart Center, Shaare Zedek Medical Center and Faculty of Medicine, Hebrew University, Jerusalem, Israel. Electronic address: hasintal@gmail.com.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "20",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The study identifies an imaging marker (intramyocardial fat) rather than a druggable molecular target and provides no mechanism-based assay for high-throughput screening.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -463,8 +462,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43236093/",
   "source": "PubMed",
   "score": 15,
-  "summary": "This research investigates how antiseizure medications influence the structural organization and distribution of membrane proteins within nerve cells. By mapping these molecular interactions, the study seeks to uncover new biological mechanisms that could explain the efficacy or side effects of existing epilepsy treatments.",
-  "opportunity": "The findings could provide a structural framework for rational drug design, enabling the development of next-generation neurological therapeutics with fewer side effects and higher specificity.",
+  "summary": "This paper investigates how antiepileptic drugs influence the structural arrangement and organization of proteins within cell membranes. The research aims to understand the mechanical and spatial changes in membranes caused by standard seizure therapies.",
+  "opportunity": "The findings could enable the development of high-throughput screening platforms for drug-membrane interactions or novel drug discovery targets focused on membrane topography.",
   "fields": [
    "Drug Discovery",
    "Neuroscience",
@@ -473,33 +472,33 @@
   "added_date": "2026-12-28",
   "score_breakdown": {
    "novelty": {
-    "score": 3,
-    "reason": "The proposal focuses on an exploratory study of existing antiseizure therapies rather than developing a new therapeutic modality or novel mechanism of action. Investigating membrane protein organization as a secondary effect of known drugs is a niche academic exercise that lacks the disruptive potential or platform-enabling innovation required for high-scoring deep-tech investment."
+    "score": 4,
+    "reason": "The title suggests a mechanistic investigation or a perspective piece rather than the introduction of a new technology or a breakthrough therapeutic modality. While exploring membrane protein organization is scientifically valid, the framing implies an incremental study of existing drug effects rather than a paradigm-shifting innovation."
    },
    "commercial_potential": {
     "score": 3,
-    "reason": "The title suggests a highly theoretical or exploratory investigation into basic protein biophysics rather than a defined therapeutic, diagnostic, or platform technology. Without evidence of a scalable application or drug-discovery utility, the path to commercialization remains highly speculative and underdeveloped."
+    "reason": "The title suggests basic mechanistic research or fundamental biophysical inquiry rather than a specific therapeutic candidate or platform technology. Without a clear application or method for drug discovery/diagnostics, the direct commercial pathway is speculative and indirect."
    },
    "market_size": {
     "score": 4,
-    "reason": "While epilepsy treatment is a large global market, the focus on membrane protein organization is a highly niche, foundational research inquiry that lacks a clear translation into a scalable therapeutic platform or commercial product. The scope remains restricted to academic discovery rather than addressing immediate, large-scale market demand."
+    "reason": "The research is highly specialized, focusing on a niche mechanistic aspect of membrane protein organization rather than a broad therapeutic or diagnostic application. While scientifically interesting, it lacks a clear path to a large-scale, commercially addressable market."
    },
    "trl": {
     "score": 2,
-    "reason": "This appears to be a foundational, exploratory study focusing on the fundamental biophysical mechanisms of membrane proteins rather than a validated therapeutic candidate or diagnostic tool. It lacks the preclinical data, translational roadmap, or proprietary IP framework required to suggest a near-market application."
+    "reason": "The title indicates basic research focused on fundamental mechanistic exploration of protein organization rather than a specific drug candidate or clinical application. This suggests a laboratory-stage study focused on building foundational scientific knowledge."
    },
    "ip_strength": {
-    "score": 3,
-    "reason": "The paper focuses on exploratory research regarding membrane protein organization, which represents a fundamental biological observation rather than a specific, novel, and non-obvious composition of matter or therapeutic device. Without a disclosed proprietary technology, molecule, or unique platform mechanism, there is little to no immediate basis for a defensible IP moat."
+    "score": 2,
+    "reason": "The title suggests a basic mechanistic or observational study of known drug-protein interactions rather than the disclosure of a novel molecule, composition of matter, or proprietary technology. Without evidence of a new platform or therapeutic candidate, the work appears to be academic discovery with low patentability."
    }
   },
   "pi": "Sara Eyal",
   "pi_full_name": "Sara Eyal",
   "pi_email": "",
   "pi_affiliation": "Department of Clinical Pharmacy, School of Pharmacy, Faculty of Medicine, The Hebrew University of Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "15",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 2,
   "hts_reason": "The title suggests a conceptual or review-style exploration of membrane protein organization rather than the identification of a specific druggable target, disease-linked molecule, or a defined screening assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -628,43 +627,43 @@
   "date": "2026-12-17",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43240290/",
   "source": "PubMed",
-  "score": 9,
-  "summary": "This retrospective study analyzes the frequency and factors associated with children returning for additional medical care following a measles diagnosis. The research aims to improve clinical management protocols and identify risk factors that necessitate follow-up care for pediatric patients suffering from this infectious disease.",
-  "opportunity": "The findings provide valuable clinical data that can inform the development of predictive software tools for electronic health records to identify high-risk pediatric measles cases requiring early intervention.",
+  "score": 7,
+  "summary": "This study analyzes the frequency and reasons for repeat medical visits in pediatric patients who have contracted measles. It aims to understand the clinical course and healthcare utilization patterns following a measles infection.",
+  "opportunity": "There is no immediate commercial deep-tech opportunity, though the data could inform epidemiological modeling or public health management tools.",
   "fields": [
    "Clinical",
-   "Software/AI"
+   "Immunology"
   ],
   "added_date": "2026-12-28",
   "score_breakdown": {
    "novelty": {
     "score": 2,
-    "reason": "This study is a standard retrospective clinical cohort analysis of a well-understood disease, which provides localized epidemiological data rather than novel scientific innovation or a platform-enabling methodology. It functions as routine clinical audit research rather than groundbreaking discovery or technological advancement."
+    "reason": "This is a retrospective cohort study focused on epidemiological observation rather than the development of new technologies, novel biological mechanisms, or innovative therapeutic platforms. The research aims to describe clinical patterns rather than introducing groundbreaking scientific or technical breakthroughs."
    },
    "commercial_potential": {
-    "score": 2,
-    "reason": "The study is an observational epidemiological analysis of measles return visits, offering limited direct translational or licensable technology; it provides basic clinical insight but no clear product or service development pathway."
+    "score": 1,
+    "reason": "This is an observational epidemiological study focusing on clinical outcomes rather than the development of a novel therapeutic, diagnostic, or preventive technology. It provides public health insights but lacks a direct path to a proprietary product or licensable deep-tech asset."
    },
    "market_size": {
     "score": 2,
-    "reason": "This is a retrospective epidemiological study on a well-understood, vaccine-preventable disease with limited commercial upside for new interventions. The target market is restricted to clinical management protocols rather than high-value therapeutic or diagnostic innovation."
+    "reason": "This is a clinical observational study on disease recurrence patterns rather than a product, technology, or therapeutic intervention. It does not define or target a commercial market segment with addressable demand."
    },
    "trl": {
-    "score": 2,
-    "reason": "The study is a retrospective clinical cohort analysis, which is early-stage research providing observational data rather than a developed technology or product. It is far from commercialization or deployment, thus a low TRL score."
+    "score": 1,
+    "reason": "This is an observational clinical epidemiology study rather than a technological development or medical device innovation. It provides retrospective data on clinical outcomes rather than a product or technology moving toward commercialization."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "This is a retrospective clinical observational study analyzing epidemiological data, which contains no novel composition of matter, technical apparatus, or proprietary process eligible for patent protection."
+    "reason": "This is a retrospective cohort study providing clinical epidemiological observations, which constitutes observational data rather than a patentable invention, technology, or proprietary platform."
    }
   },
   "pi": "Lea Ohana Sarna Cahan",
   "pi_full_name": "Lea Ohana Sarna Cahan",
   "pi_email": "leasa@hadassah.org.il.",
   "pi_affiliation": "Department of Pediatric Emergency Medicine, Hadassah Medical Center, Jerusalem, Israel; Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: leasa@hadassah.org.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "9",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The study is a retrospective clinical cohort analysis regarding measles return visits and does not identify a molecular target, link a specific molecule to the disease, or describe a screening assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -793,43 +792,44 @@
   "date": "2026 Sep 5",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43229088/",
   "source": "PubMed",
-  "score": 25,
-  "summary": "This paper presents a surgical technique utilizing robotic assistance to improve the accuracy and safety of stabilizing complex pelvic and spinopelvic fractures. It demonstrates how robotic systems can be effectively integrated into orthopedic trauma workflows to manage high-risk anatomical reconstructions.",
-  "opportunity": "The refinement of robotic-assisted orthopedic surgical workflows provides an opportunity for developers of modular surgical robotics platforms to expand into specialized trauma and complex pelvic reconstruction procedures.",
+  "score": 24,
+  "summary": "This study demonstrates the clinical feasibility and safety of using robotic-assisted navigation to stabilize complex pelvic and spinal fractures. The researchers outline a specific surgical workflow that improves reduction accuracy and manages the technical difficulty of these high-stakes orthopedic procedures.",
+  "opportunity": "There is a growing market for specialized robotic surgery platforms and navigation software tailored for high-complexity orthopedic trauma and spinal stabilization.",
   "fields": [
    "Medical Device",
+   "Software/AI",
    "Clinical"
   ],
   "added_date": "2026-12-28",
   "score_breakdown": {
    "novelty": {
-    "score": 2,
-    "reason": "This paper reports on the clinical application and surgical technique of an existing robotic platform, representing incremental procedural refinement rather than foundational scientific innovation or a new technological modality. It does not introduce novel intellectual property, methodology, or a breakthrough mechanism, but rather documents institutional experience with established technology."
+    "score": 4,
+    "reason": "The paper describes a clinical application of existing robotic navigation technology to a known surgical challenge rather than introducing a new hardware platform or a fundamental breakthrough in surgical science. While the specific workflow for complex spinopelvic fractures is clinically valuable, it represents incremental optimization of current robotic-assisted orthopedic techniques."
    },
    "commercial_potential": {
-    "score": 9,
-    "reason": "Robotic-assisted orthopedic surgery is a high-growth, high-margin market segment that directly translates into proprietary hardware-software platforms and consumable toolsets for complex trauma procedures. The technique leverages existing surgical robotics infrastructure, making it a highly actionable and scalable clinical application for medical device OEMs."
+    "score": 6,
+    "reason": "The paper demonstrates clinical feasibility for a high-value surgical application, but it focuses on a specific surgical technique rather than presenting a novel, proprietary hardware or software platform that is independently licensable."
    },
    "market_size": {
-    "score": 3,
-    "reason": "The market is limited to a narrow niche of complex pelvic and spinopelvic trauma cases, which represents a very small subset of total orthopedic procedures. Furthermore, the reliance on specialized robotic-assisted surgical techniques restricts the addressable market to high-acuity, resource-heavy hospital centers."
+    "score": 4,
+    "reason": "The target market is limited to a highly niche subset of complex trauma patients requiring advanced spinopelvic stabilization. While the technology is clinically relevant, the volume of such specific injuries at a tertiary level suggests a specialized, low-volume market rather than a broad-based surgical platform."
    },
    "trl": {
-    "score": 9,
-    "reason": "The technology is already in clinical use, as the paper details a surgical technique applied to actual patients to solve complex orthopedic challenges. It represents a mature, validated application of existing robotic platforms within a high-stakes clinical environment."
+    "score": 8,
+    "reason": "The technology is being utilized in a clinical setting with human subjects and documented outcomes in a tertiary center, moving beyond experimental validation into real-world surgical application."
    },
    "ip_strength": {
     "score": 2,
-    "reason": "This paper describes a clinical surgical technique and experience report using existing commercial robotic platforms, which offers no novel, patentable intellectual property in terms of device design or engineering. The innovation is procedural rather than technical, providing little to no defensibility in a deep-tech investment context."
+    "reason": "The paper describes a clinical workflow and surgical technique rather than a novel hardware device or proprietary software algorithm. This represents an application of existing robotic-assisted technology to a specific surgical procedure, which is difficult to protect via IP and lacks inherent defensibility."
    }
   },
   "pi": "Josh E Schroeder",
   "pi_full_name": "Gal Barkay",
   "pi_email": "galbarkay@gmail.com.",
   "pi_affiliation": "Department of Orthopedic Surgery, Hadassah Medical Center, Jerusalem, Israel.; Hebrew University, School of Medicine, Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "25",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "This paper is a surgical technique report and lacks any molecular target, disease-related molecule, or pharmacological screening assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1428,45 +1428,45 @@
   "date": "2026 Dec 18",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43208596/",
   "source": "PubMed",
-  "score": 26,
-  "summary": "The study investigates how the pOXA-48 carbapenemase plasmid can move between bacterial strains within a single host, shedding light on the mechanisms that spread antibiotic resistance. It highlights the role of mobile genetic elements in accelerating the dissemination of multidrug‑resistant pathogens.",
-  "opportunity": "Develop rapid, plasmid‑specific diagnostic tools and AI‑driven surveillance platforms to detect and predict intra‑host plasmid transfer, enabling targeted infection control and stewardship interventions.",
+  "score": 12,
+  "summary": "Researchers observed a specific antibiotic-resistance plasmid moving between two genetically identical Salmonella strains within a single host. This demonstrates how bacteria can rapidly exchange high-threat resistance genes even when the host bacterial populations are already identical.",
+  "opportunity": "This mechanism highlights a need for rapid genomic surveillance tools and new antimicrobial strategies targeting plasmid transfer pathways to combat multi-drug resistant infections.",
   "fields": [
    "Diagnostics",
-   "Drug Discovery",
    "Genomics",
-   "Clinical"
+   "Clinical",
+   "Other"
   ],
   "added_date": "2026-12-21",
   "score_breakdown": {
    "novelty": {
-    "score": 5,
-    "reason": "The study reports intra-host transfer of a well-known carbapenemase plasmid, a phenomenon that has been documented before; while it adds useful data, it does not represent a groundbreaking or platform-enabling advance."
+    "score": 3,
+    "reason": "The paper describes a clinical observation of plasmid transfer within a single host, which provides valuable epidemiological insight but lacks the fundamental scientific innovation or novel mechanism required for a high novelty score. It documents an existing phenomenon rather than introducing a groundbreaking new technology, platform, or theoretical framework."
    },
    "commercial_potential": {
-    "score": 5,
-    "reason": "The study provides mechanistic insight into plasmid transfer of a clinically relevant carbapenemase, which could inform diagnostics or therapeutic strategies, but it is basic research with no immediate product or platform, yielding moderate commercial potential."
+    "score": 2,
+    "reason": "This is a fundamental mechanistic study of bacterial plasmid transfer within a host, which provides academic insight into antibiotic resistance but does not describe a novel therapeutic, diagnostic, or platform technology."
    },
    "market_size": {
-    "score": 9,
-    "reason": "The research addresses carbapenem-resistant Enterobacteriaceae (CRE), specifically targeting the KPC-like OXA-48 carbapenemase, which represents a critical and growing global health threat with massive clinical demand for new therapeutic interventions."
+    "score": 3,
+    "reason": "The paper is a basic mechanistic study of plasmid transfer in specific Salmonella strains, which provides fundamental biological insights but does not define a specific product, therapeutic, or diagnostic market. It lacks the commercial scope or scalability required to represent a significant market opportunity."
    },
    "trl": {
-    "score": 4,
-    "reason": "The study demonstrates plasmid transfer in a controlled laboratory setting, indicating early-stage research (TRL 3–4) with no evidence of in vivo validation or development toward a commercial application."
+    "score": 2,
+    "reason": "This is basic mechanistic research characterizing plasmid transfer in a clinical isolate, providing fundamental biological insight rather than a developed diagnostic or therapeutic product. It represents early-stage fundamental science with no immediate path to commercial application."
    },
    "ip_strength": {
-    "score": 3,
-    "reason": "The study reports a biological observation of plasmid transfer without presenting a novel therapeutic or diagnostic method, limiting its patentability and defensibility. The findings are primarily descriptive and unlikely to form the basis of a strong IP position."
+    "score": 2,
+    "reason": "The paper describes an observation of a natural biological phenomenon (intra-host plasmid transfer) rather than a novel invention or a proprietary technology. There is no evidence of a novel composition, method of treatment, or engineered tool that would provide patentable IP or commercial defensibility."
    }
   },
   "pi": "Jacob Moran-Gilad",
   "pi_full_name": "Jacob Moran-Gilad",
   "pi_email": "",
   "pi_affiliation": "Department of Clinical Microbiology and Infectious Diseases, Hadassah Hebrew University Medical Center, Jerusalem, Israel.; Faculty of Medicine, Hebrew University, Jerusalem, Israel.; School of Public Health, Faculty of Health Sciences, Ben-Gurion University of the Negev, Beer Sheva, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "26",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 2,
   "hts_reason": "The paper mentions the pOXA-48 plasmid (a specific molecule) and its relevance to carbapenem resistance (disease link), but no assay or method is described in the available information, so fewer than two elements are clearly present.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -1485,9 +1485,9 @@
   "date": "2026 Dec 18",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43207527/",
   "source": "PubMed",
-  "score": 19,
-  "summary": "The research describes how plants use flagellin—a bacterial protein—to trigger an immune response that restricts internal water movement to prevent bacterial spread. This mechanism identifies a specific physiological link between plant immunity and hydraulic control to limit infection.",
-  "opportunity": "The discovery of these signaling pathways provides a blueprint for developing next-generation biostimulants or genetically engineered crops with enhanced, drought-resilient immunity against bacterial pathogens.",
+  "score": 22,
+  "summary": "Researchers discovered that plants can trigger an internal drought-like state by restricting water movement through cell membranes to stop bacterial growth. This immune response is controlled by specific signaling pathways and aquaporin proteins that regulate leaf hydraulics.",
+  "opportunity": "Developing plant immunity stimulants or genetic modifications that trigger rapid hydraulic restriction could protect high-value crops against bacterial pathogens without traditional pesticides.",
   "fields": [
    "AgriTech",
    "Synthetic Biology"
@@ -1495,33 +1495,33 @@
   "added_date": "2026-12-21",
   "score_breakdown": {
    "novelty": {
-    "score": 5,
-    "reason": "The study links flagellin-triggered immunity to internal leaf hydraulic restriction, a novel mechanistic insight, but it builds on established plant immunity and hydraulics concepts and does not introduce a broadly applicable platform or transformative technology."
+    "score": 8,
+    "reason": "The paper introduces a groundbreaking paradigm shift by demonstrating that plants actively manipulate internal leaf hydraulics as a defense mechanism, rather than just responding to external water status. This link between pattern-triggered immunity and aquaporin-mediated water transport provides a novel, potentially programmable mechanism for engineering crop resilience."
    },
    "commercial_potential": {
     "score": 4,
-    "reason": "The research describes a fundamental plant physiological mechanism rather than a direct product, offering limited immediate commercial utility beyond long-term potential for developing novel agritech breeding targets or biostimulants."
+    "reason": "The study provides valuable fundamental biological insights into plant-pathogen interactions, but it lacks a direct mechanism for translation into a commercial product like a seed coating or spray. While the discovery of hydraulic control could theoretically inform future crop resilience technologies, the current work is mechanistic and basic rather than applied or platform-enabling."
    },
    "market_size": {
     "score": 4,
-    "reason": "The research addresses fundamental plant pathology mechanisms, which has potential relevance to global crop protection, but lacks a direct commercial application or specific target market identified in the title. The market for basic botanical immunity research is significantly smaller and less defined than direct agrochemical or biotech product markets."
+    "reason": "While the mechanism of hydraulic control in plant immunity is scientifically significant, the research is foundational basic science on a model organism (Arabidopsis) with no direct link to a scalable commercial product or a defined high-value market segment. The potential downstream application in crop protection is massive, but the current scope is too early-stage to quantify a specific addressable market."
    },
    "trl": {
-    "score": 3,
-    "reason": "The paper describes fundamental mechanistic discovery regarding plant-pathogen interactions, which is typical of basic biological research at the laboratory stage. It lacks the applied validation or prototype development required to advance toward industrial agricultural deployment."
+    "score": 2,
+    "reason": "This is fundamental mechanistic research conducted in a model organism (Arabidopsis) to understand plant-pathogen signaling pathways. It lacks any applied agricultural formulation, field testing, or direct commercial proof-of-concept required for higher TRL levels."
    },
    "ip_strength": {
-    "score": 3,
-    "reason": "The paper describes a fundamental plant physiological discovery regarding pathogen-triggered hydraulic resistance, which constitutes foundational biological knowledge rather than an applied, novel, or proprietary technology. It lacks clear evidence of a specific, non-obvious industrial application or distinct technical method that could be captured through patent claims."
+    "score": 4,
+    "reason": "The study identifies a fundamental biological mechanism (FLS2-BAK1/aquaporin signaling) rather than a novel synthetic composition or engineered tool, making it primarily a discovery of natural processes. While the mechanism could potentially inform future crop engineering or agrochemical targets, the underlying science itself is difficult to protect via traditional IP without a specific, derivative invention."
    }
   },
   "pi": "Menachem Moshelion",
   "pi_full_name": "Menachem Moshelion",
   "pi_email": "",
   "pi_affiliation": "Institute of Plant Sciences and Genetics in Agriculture, The Robert H. Smith Faculty of Agriculture, Food and Environment, The Hebrew University of Jerusalem, P.O. Box 12, Rehovot, 7610001, Israel.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "19",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 3,
   "hts_reason": "The paper identifies a biological response (flagellin-triggered immunity) rather than a druggable molecular target, and focuses on plant physiology rather than human disease. While a mechanistic link to bacterial establishment is described, it lacks a high-throughput assay or a specific actionable molecular target for translational drug discovery.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -1773,43 +1773,44 @@
   "date": "2026-11-03",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43212562/",
   "source": "PubMed",
-  "score": 17,
-  "summary": "The paper reviews the use of extracorporeal membrane oxygenation (ECMO) in combat casualty care, highlighting current evidence, unique challenges, and potential future directions for improving survival and outcomes in battlefield settings. It underscores the need for specialized protocols, equipment adaptations, and training to effectively deploy ECMO in austere, high‑intensity environments.",
-  "opportunity": "Develop lightweight, battery‑powered, field‑deployable ECMO devices with integrated monitoring software to enable rapid, life‑saving support for injured soldiers on the front line.",
+  "score": 11,
+  "summary": "This review explores the expanding potential of using Extracorporeal Membrane Oxygenation (ECMO) as a rescue therapy for severe combat-related trauma patients. It outlines the clinical challenges, such as coagulopathy and transport, while proposing new operational frameworks for military medical use.",
+  "opportunity": "Development of specialized, portable, and automated ECMO systems designed for rapid deployment and stabilized transport in austere or battlefield environments.",
   "fields": [
    "Medical Device",
-   "Clinical"
+   "Clinical",
+   "Other"
   ],
   "added_date": "2026-12-21",
   "score_breakdown": {
    "novelty": {
     "score": 2,
-    "reason": "The title indicates this is a review article summarizing existing evidence and clinical considerations rather than a primary research study presenting new technology or novel scientific discoveries. It synthesizes current knowledge rather than introducing groundbreaking prior art."
+    "reason": "This is a clinical review paper that synthesizes existing literature and proposes conceptual frameworks rather than presenting original experimental data, new technologies, or novel therapeutic breakthroughs. It serves as a high-level state-of-the-art summary rather than a source of scientific innovation."
    },
    "commercial_potential": {
-    "score": 4,
-    "reason": "The paper discusses a medical technology (ECMO) applied to a specific population (combat casualties), but it is a review of current evidence rather than a novel product or technology, offering limited direct commercial opportunity."
+    "score": 2,
+    "reason": "This is a clinical review paper summarizing existing evidence and operational frameworks rather than a primary research study presenting a novel device, drug, or proprietary technology. It provides academic and clinical guidance but lacks a direct, patentable, or licensable product component."
    },
    "market_size": {
-    "score": 6,
-    "reason": "The paper targets a specialized niche—ECMO use for combat casualties—which represents a limited but valuable market within military and high‑risk trauma care, suggesting moderate addressable demand."
+    "score": 3,
+    "reason": "The target market is restricted to a highly specific and low-volume niche of combat casualties, which lacks the broad clinical scale required for large-scale commercial viability. While medically significant, the addressable demand is limited by the infrequent occurrence of these specific trauma events compared to general civilian ICU populations."
    },
    "trl": {
     "score": 3,
-    "reason": "The paper is a review of existing evidence on ECMO use in combat casualties, summarizing current clinical practice rather than presenting new technology or prototype development, indicating a technology readiness level around 3 (basic research to proof of concept)."
+    "reason": "This is a literature review summarizing existing clinical evidence and proposing theoretical frameworks rather than a report on a new technology or device. It addresses a high-level clinical concept rather than a developed product ready for deployment."
    },
    "ip_strength": {
-    "score": 2,
-    "reason": "The paper appears to be a clinical review of ECMO use in combat settings, offering no new technological innovation or proprietary method that would be patentable or defensible; thus its IP strength is minimal."
+    "score": 1,
+    "reason": "This is a clinical review paper outlining current evidence and operational frameworks rather than a technical disclosure of a novel invention. It contains no new hardware, molecular entities, or proprietary processes that would qualify for patent protection or provide technological defensibility."
    }
   },
   "pi": "Dean Nachman",
   "pi_full_name": "Dean Nachman",
   "pi_email": "deannahman@gmail.com.",
   "pi_affiliation": "The Heart Institute, Hadassah Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel. deannahman@gmail.com.; Faculty of Medicine, Institute for Research in Military Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel. deannahman@gmail.com.; Faculty of Medicine, Department of Military Medicine and \"Tzameret\", Hebrew University of Jerusalem, Jerusalem, Israel. deannahman@gmail.com.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "17",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 1,
   "hts_reason": "The paper is a review of ECMO use in combat casualties; it does not identify a specific new molecule or target, nor link a target to a disease, nor describe a testable assay.",
   "hts_eval_model": "groq:openai/gpt-oss-20b"
@@ -2335,26 +2336,42 @@
   "date": "2026-12-14",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43187119/",
   "source": "PubMed",
-  "score": 1,
-  "summary": "The document is a corrigendum correcting a previously published veterinary parasitology study on ocular manifestations of Toxoplasma gondii in dogs. No new scientific findings or data are presented in this brief notice.",
-  "opportunity": "There is little to no direct commercial opportunity arising from a simple correction notice.",
+  "score": 5,
+  "summary": "This document is a formal correction to a previously published veterinary parasitology paper regarding ocular symptoms in dogs infected with Toxoplasma gondii. It does not present new experimental data or scientific findings, but rather rectifies errors in the original publication.",
+  "opportunity": "There is no commercial opportunity as this is a technical correction to a single case study rather than a novel discovery.",
   "fields": [
    "Other"
   ],
   "added_date": "2026-12-21",
   "score_breakdown": {
+   "novelty": {
+    "score": 1,
+    "reason": "This is a corrigendum, which is a formal correction to a previously published paper rather than a new research contribution. It contains no original scientific findings or technical innovation."
+   },
    "commercial_potential": {
     "score": 1,
-    "reason": "This is a corrigendum to a case report describing clinical observations in five dogs; it lacks any novel methodology, therapeutic intervention, or scalable technology required for commercialization."
+    "reason": "This is a corrigendum (a formal correction to a previous publication) regarding a case study on ocular manifestations in dogs; it contains no new technology, platform, or product development with commercial utility."
+   },
+   "market_size": {
+    "score": 1,
+    "reason": "This is a corrigendum to a small-scale veterinary case study involving only five dogs, providing no evidence of a scalable therapeutic, diagnostic, or platform technology with significant market potential."
+   },
+   "trl": {
+    "score": 1,
+    "reason": "This is a corrigendum to a veterinary case report observing clinical symptoms in specific animals, representing basic observational science with no technological development or scalable application."
+   },
+   "ip_strength": {
+    "score": 1,
+    "reason": "This is a corrigendum to a clinical case report describing observations in specific animals, which lacks any novel technical invention, platform technology, or inventive step suitable for patent protection."
    }
   },
   "pi": "O Pe'er",
   "pi_full_name": "O Pe'er",
   "pi_email": "Peer.Oren@mail.huji.ac.il.",
   "pi_affiliation": "The Koret School of Veterinary Medicine, The Hebrew University of Jerusalem, Israel. Electronic address: Peer.Oren@mail.huji.ac.il.",
-  "eval_model": "groq:openai/gpt-oss-20b",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "1",
+  "prev_eval_model": "groq:openai/gpt-oss-20b",
   "hts_score": 0,
   "hts_reason": "",
   "hts_eval_model": ""
@@ -3823,42 +3840,43 @@
   "date": "2026 Dec 8",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43153006/",
   "source": "PubMed",
-  "score": 26,
-  "summary": "This study evaluates the comparative cardiovascular safety profile of the osteoporosis treatment romosozumab against parathyroid hormone analogs in patients who have previously suffered a heart attack or stroke. The research provides critical clinical data to guide bone health therapy selection for high-risk cardiac populations.",
-  "opportunity": "The findings inform clinical decision-support systems and market positioning for bone-density therapies, helping to mitigate liability and improve patient outcomes in cardiovascular-vulnerable segments.",
+  "score": 23,
+  "summary": "This study compares the cardiovascular risks of the bone-building drug romosozumab against parathyroid hormone analogs in patients with a history of heart attack or stroke. The findings suggest no significant difference in major adverse cardiovascular events between the two treatments over a 13-month period.",
+  "opportunity": "The study provides critical real-world evidence that could expand the addressable market for romosozumab by mitigating physician concerns regarding its cardiovascular safety profile in high-risk patients.",
   "fields": [
-   "Clinical"
+   "Clinical",
+   "Drug Discovery"
   ],
   "added_date": "2026-12-15",
   "score_breakdown": {
    "novelty": {
     "score": 3,
-    "reason": "This study performs a retrospective comparative safety analysis of two existing, well-characterized classes of osteoporosis medications, which constitutes incremental clinical validation rather than scientific or technological innovation. It provides necessary real-world data for clinical decision-making, but does not introduce novel therapeutic mechanisms, platform technologies, or groundbreaking methodologies."
+    "reason": "This is a retrospective observational study using existing database registries to validate safety signals rather than introducing a new therapeutic modality or mechanism of action. The work provides clinical evidence for an existing drug but lacks fundamental scientific innovation or groundbreaking methodology."
    },
    "commercial_potential": {
-    "score": 3,
-    "reason": "This is a post-market clinical safety analysis of existing drugs rather than a novel product, service, or platform technology. Its utility is limited to informing clinical prescribing guidelines rather than creating new commercial intellectual property or scalable market opportunities."
+    "score": 4,
+    "reason": "The paper is a post-marketing observational safety study rather than a technology development paper, serving to mitigate regulatory risk for an existing drug rather than creating a new commercial asset. While it supports the market viability of romosozumab by addressing safety concerns, it does not present a new product, service, or licensable platform."
    },
    "market_size": {
-    "score": 9,
-    "reason": "The study targets the intersection of osteoporosis and cardiovascular disease in high-risk patients, addressing a massive and growing elderly demographic with significant unmet clinical needs. Given the high prevalence of these co-morbidities and the high cost of fragility fractures, the addressable market for bone-building therapies in this specific high-risk segment is substantial."
+    "score": 6,
+    "reason": "The study focuses on a safety profile for a specific subset of the osteoporosis market, which is a significant but niche population compared to the broader bone health market. While addressing cardiovascular safety is critical for label expansion and widespread adoption, the paper itself describes a clinical safety study rather than a commercial market opportunity."
    },
    "trl": {
-    "score": 10,
-    "reason": "Romosozumab and PTH analogs are already FDA-approved, marketed therapeutics, meaning the research evaluates real-world clinical data for established commercial assets."
+    "score": 9,
+    "reason": "The drug romosozumab is already commercially available and being used in clinical practice, meaning this study is evaluating real-world safety data for a near-market/marketed therapeutic."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "This study is an observational clinical analysis comparing existing, already-marketed therapeutic agents (romosozumab and PTH analogs) rather than developing a new, proprietary composition of matter or novel technology. Consequently, it offers no new IP generation or defensible innovation."
+    "reason": "This is a retrospective observational study evaluating the safety profile of an existing drug (romosozumab) rather than an innovation or a new platform. It provides clinical evidence for regulatory labeling but does not describe or generate new intellectual property."
    }
   },
   "pi": "Auryan Szalat",
   "pi_full_name": "Joshua Stokar",
   "pi_email": "yehoshua.stokar@mail.huji.ac.il.",
   "pi_affiliation": "Department of Internal Medicine, Hadassah Medical Center, Jerusalem, Israel.; Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.; Osteoporosis Center, Hadassah Medical Center, Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "26",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 2,
   "hts_reason": "This is a clinical observational study comparing existing drugs rather than identifying a new molecular target or assay. It lacks an HTS-relevant target discovery component or a testable biochemical assay.",
   "hts_eval_model": "gemini-3.1-flash-lite"
@@ -4274,8 +4292,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43147840/",
   "source": "PubMed",
   "score": 8,
-  "summary": "This study investigates the systemic, cultural, and logistical obstacles that prevent elderly Arab populations in Israel from accessing essential mental health care. By analyzing insights from primary care professionals, the research highlights the critical gaps in service delivery and patient engagement within this specific demographic.",
-  "opportunity": "The findings provide a roadmap for developing culturally tailored, AI-driven mental health triage and digital health engagement platforms specifically designed to increase care utilization in underserved minority populations.",
+  "summary": "The study identifies systemic barriers to mental health service utilization among older Arab populations in Israel, including cultural mismatches and language gaps. It highlights how lack of Arabic-speaking professionals and structural accessibility issues prevent effective care delivery.",
+  "opportunity": "There is a commercial opportunity for digital health platforms and AI-driven translation tools specifically designed to bridge cultural and linguistic gaps in geriatric mental health care.",
   "fields": [
    "Software/AI",
    "Clinical",
@@ -4285,32 +4303,32 @@
   "score_breakdown": {
    "novelty": {
     "score": 2,
-    "reason": "This study focuses on qualitative sociological research and existing public health barriers rather than developing a new therapeutic, diagnostic, or platform technology. It lacks the technical innovation or intellectual property potential required for a high score in a deep-tech investment context."
+    "reason": "The study follows a well-established theoretical framework (Andersen's Behavioral Model) to identify known socio-cultural and structural barriers, offering incremental qualitative insights rather than a novel methodology or groundbreaking discovery. It lacks the technical or conceptual innovation required to shift existing scientific paradigms."
    },
    "commercial_potential": {
     "score": 2,
-    "reason": "This is a qualitative sociological study focused on public health policy and healthcare delivery barriers rather than a developable technology or product. It offers no proprietary IP, scalable platform, or clinical intervention that could be commercialized."
+    "reason": "The paper is a qualitative sociological study focused on identifying healthcare barriers rather than developing a proprietary technology, product, or platform. While the insights could inform public health policy or service design, there is no direct pathway to a scalable, protectable, or licensable deep-tech asset."
    },
    "market_size": {
     "score": 2,
-    "reason": "This study focuses on a highly localized, niche demographic (older Arabs in Israel) within a qualitative social science framework, offering little to no scalable commercial opportunity or market expansion potential for deep-tech or life-science investors."
+    "reason": "The study focuses on a highly specific, niche demographic (older Arabs in Israel), resulting in a very limited total addressable market. While the clinical need is significant, the geographic and ethnic constraints prevent this from being a large-scale commercial market opportunity."
    },
    "trl": {
     "score": 1,
-    "reason": "This is a qualitative sociological study based on interviews, which does not involve technology development, clinical intervention, or industrial application. It provides descriptive insights into healthcare delivery barriers rather than a scalable or commercializable technology."
+    "reason": "This is a qualitative social science study identifying sociological and systemic barriers rather than a technological intervention or medical product. It provides foundational insights for service design but does not represent a technology with a development pathway toward commercialization."
    },
    "ip_strength": {
     "score": 1,
-    "reason": "This is a qualitative sociological study regarding healthcare service utilization and contains no technological innovation, proprietary methodology, or intellectual property capable of patent protection."
+    "reason": "This is a qualitative social science study focused on sociological observations and healthcare barriers, which contains no proprietary technology, molecular entities, or novel methodologies capable of patent protection or technical defensibility."
    }
   },
   "pi": "Hanan AboJabel",
   "pi_full_name": "Hanan AboJabel",
   "pi_email": "",
   "pi_affiliation": "The Paul Baerwald School of Social Work and Social Welfare, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-  "eval_model": "gemini-3.1-flash-lite",
-  "prev_score": "",
-  "prev_eval_model": "",
+  "eval_model": "gemma-4-26b-a4b-it",
+  "prev_score": "8",
+  "prev_eval_model": "gemini-3.1-flash-lite",
   "hts_score": 1,
   "hts_reason": "The paper is a qualitative study focused on social and systemic barriers to healthcare access and does not identify molecular targets, disease-linked pathways suitable for screening, or biochemical assays.",
   "hts_eval_model": "gemini-3.1-flash-lite"

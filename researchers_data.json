@@ -18324,7 +18324,7 @@
     "pi_full_name": "Nathalie Asherie",
     "pi_email": "nathaliea@hadassah.org.il.",
     "pi_affiliation": "Department of Bone Marrow Transplantation and Cancer Immunotherapy, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "avg_score": 34.0,
+    "avg_score": 38.0,
     "max_hts_score": 9,
     "paper_count": 1,
     "description": "The researcher focuses on engineering immune cells, particularly CAR‑T therapies, to enhance their therapeutic properties. Their work involves selecting specific surface markers, such as CD62L, to bias CAR‑T cells toward an early‑memory phenotype, thereby improving persistence and anti‑tumor efficacy. They apply advanced cell‑sorting, genetic modification, and functional assays to develop next‑generation adoptive cell therapies.",
@@ -18344,40 +18344,41 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43212310/",
         "journal": "Nature communications",
-        "score": 34,
-        "summary": "Researchers from Hebrew University of Jerusalem have engineered a CAR‑T cell product enriched for the CD62L marker, which biases the cells toward an early‑memory phenotype. This modification yields CAR‑T cells with enhanced persistence and superior anti‑myeloma activity compared to conventional products.",
-        "opportunity": "The CD62L‑enriched CAR‑T platform offers a next‑generation, more durable immunotherapy for multiple myeloma that could be commercialized as a high‑value cell‑therapy product.",
+        "score": 38,
+        "summary": "Researchers have developed a manufacturing method that selects for CD62L+ cells to create more resilient CAR-T therapies for multiple myeloma. This process improves the survival and long-term effectiveness of the cells, helping to prevent cancer relapse.",
+        "opportunity": "A scalable, GMP-compatible manufacturing platform that enhances the durability of cell therapies could be licensed to major biopharma companies to improve current CAR-T success rates.",
         "abstract": "Anti-BCMA CAR-T cell therapy transforms the treatment of relapsed/refractory multiple myeloma (RRMM), yet limited persistence and progressive functional decline remain major causes of relapse. Leukapheresis products from heavily pretreated patients are depleted of early-memory T cells, highlighting the need for manufacturing strategies that restore durable T-cell fitness. Here, we develop and validate a GMP-compatible CD62L enrichment-based platform that generates early-memory BCMA CAR-T products from MM patient-derived leukapheresis material. The resulting CD62L-enriched CAR-T cells display enhanced proliferative capacity, reduced exhaustion and sustained polyfunctionality during repeated antigen exposure. In disseminated and extramedullary MM xenograft models, CD62L-enriched CAR-T cells provide superior tumor control and persistence compared with traditionally manufactured products. Single-cell transcriptomic and plasma proteomic analyses identify stemness, metabolic and cytokine programs associated with durable antitumor function. These findings establish a clinically translatable strategy for generating persistent early-memory BCMA CAR-T cells and support its clinical evaluation in patients with RRMM.",
         "fields": [
           "Immunology",
           "Clinical",
-          "Drug Discovery"
+          "Synthetic Biology",
+          "Proteomics"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 6,
-            "reason": "The approach of selecting CD62L+ T cells to enhance CAR‑T persistence is a logical extension of existing memory‑cell enrichment strategies, offering incremental but not groundbreaking novelty in the field."
+            "score": 7,
+            "reason": "The research applies a known cell-surface marker (CD62L) to solve a critical clinical bottleneck in CAR-T persistence, representing an incremental but highly practical manufacturing innovation rather than a fundamental biological breakthrough. While the strategy is clinically relevant and potentially protectable as a platform, it builds upon established immunological principles of T-cell memory subsets."
           },
           "commercial_potential": {
-            "score": 8,
-            "reason": "The study presents a novel CAR‑T manufacturing approach that could yield a more durable, effective product for multiple myeloma, indicating strong translational and commercial potential for a next‑generation immunotherapy platform."
+            "score": 9,
+            "reason": "This is a platform-enabling technology that addresses a critical failure mode in CAR-T therapy (persistence) via a GMP-compatible enrichment process, making it highly licensable to existing cell therapy developers. The focus on manufacturing-based optimization rather than a new chimeric antigen receptor minimizes regulatory risk and maximizes integration into existing workflows."
           },
           "market_size": {
             "score": 9,
-            "reason": "The paper targets multiple myeloma, a disease with a sizable patient population and high unmet need, and proposes a CAR‑T platform that could be applied to other cancers, indicating a large, valuable addressable market."
+            "reason": "The platform addresses the multi-billion dollar multiple myeloma market by tackling the fundamental clinical barrier of CAR-T persistence and relapse. Furthermore, the CD62L enrichment approach is a platform-enabling technology that can be applied to any CAR-T indication beyond BCMA, significantly expanding the total addressable market."
           },
           "trl": {
-            "score": 5,
-            "reason": "The study reports preclinical development of a CAR‑T product enriched for CD62L, demonstrating improved persistence and anti‑myeloma activity in laboratory models; it has not yet progressed to clinical trials or market readiness, placing it around TRL 5 (advanced lab stage)."
+            "score": 6,
+            "reason": "The technology has moved beyond basic discovery into a GMP-compatible manufacturing platform validated in xenograft models, but it lacks human clinical trial data to reach a near-market stage."
           },
           "ip_strength": {
-            "score": 6,
-            "reason": "The approach of using CD62L enrichment to generate an early-memory CAR‑T product is a novel biological strategy that could be patentable, but the concept of selecting memory T cells for CAR‑T therapy is not entirely new, and the paper does not provide detailed claims or evidence of a unique, defensible platform."
+            "score": 7,
+            "reason": "The innovation focuses on a manufacturing enrichment process (CD62L) rather than a novel genetic construct, which is highly patentable as a method of production but faces moderate defensibility against alternative cell-selection markers or metabolic reprogramming techniques. It is a clinically relevant, platform-enabling approach that improves an existing modality, making it a strong candidate for intellectual property protection."
           }
         },
-        "eval_model": "groq:openai/gpt-oss-20b",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 34,
+        "prev_eval_model": "groq:openai/gpt-oss-20b",
         "pi_affiliation": "Department of Bone Marrow Transplantation and Cancer Immunotherapy, Hadassah Medical Center, Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
         "pi_email": "nathaliea@hadassah.org.il.",
         "hts_score": 9,
@@ -20054,7 +20055,7 @@
     "pi_full_name": "Nataly Kravchenko-Balasha",
     "pi_email": "natalyk@ekmd.huji.ac.il.",
     "pi_affiliation": "The Institute of Biomedical and Oral Research The Hebrew University of Jerusalem Jerusalem Israel.; Center for Computational Medicine the Hebrew University of Jerusalem Jerusalem Israel.",
-    "avg_score": 28.3,
+    "avg_score": 29.3,
     "max_hts_score": 9,
     "paper_count": 6,
     "description": "This researcher specializes in computational systems biology and precision oncology, focusing on the development of patient-specific diagnostic and therapeutic models. By integrating multi-omics data—such as transcriptomics and phosphoproteomics—with biophysical modeling, they identify unique molecular signaling signatures and predictive biomarkers that account for tumor heterogeneity. Their work bridges the gap between basic cancer biology and clinical practice by creating tools for personalized drug combination selection and novel localized delivery systems.",
@@ -20175,41 +20176,41 @@
         "date": "2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40596712/",
         "journal": "NPJ precision oncology",
-        "score": 25,
-        "summary": "Researchers from Hebrew University identified two specific protein co-expression patterns, Activation and Infiltration, that must both be present to predict a successful immune response in head and neck cancer patients. This multi-index approach addresses the limitations of single-biomarker testing by providing a more accurate method to identify patients who will benefit from immunotherapy.",
-        "opportunity": "This discovery offers a prime opportunity to develop a proprietary companion diagnostic kit or AI-driven digital pathology tool that screens patients for the Act/Inf phenotype to improve precision oncology treatment selection.",
+        "score": 28,
+        "summary": "Researchers have identified two specific molecular co-expression patterns, labeled 'Activation' and 'Infiltration,' that predict how head and neck cancer patients respond to immunotherapy. By analyzing secretome profiles, they demonstrated that only patients exhibiting both patterns show a significant positive response to anti-PD-1 and anti-GITR treatments.",
+        "opportunity": "Development of a multi-marker diagnostic companion test to better select patients for immunotherapy, reducing trial-and-error in oncology treatment.",
         "abstract": "Treatment of head and neck squamous cell carcinoma (HNSCC) is complex, with immunotherapy demonstrating potential yet facing challenges due to the tumor's unique immune microenvironment. Biomarker expression has been employed to predict immune responses, albeit with limited efficacy. We predicted that due to the complexity of the immune response, no singular biomarker could consistently forecast the efficacy of immunotherapy. Consequently, we implemented a multi-index strategy that encompassed a comprehensive study of the networks associated with HNSCC. Secretomes from 72 explants obtained from six HNSCC patients (comprising 72 secretome profiles: 18 untreated and 54 treated) were subjected to an information-theoretic analysis. The resultant phenotypes were corroborated in two external cohorts (TCGA, n = 518; GEO GSE159067, n = 102). This methodology revealed two reproducible co-expression phenotypes-Activation (Act) and Infiltration (Inf)-that were significantly correlated with T-cell functionality. Only tissues exhibiting both Act and Inf phenotypes demonstrated a favorable response to anti-PD-1 and anti-GITR ex vivo, and displayed an increased presence of CD8+ T-cells in proximity to cancer cells. External validation in two different RNA-seq cohorts reproduced the two phenotypes and verified that patients possessing both signatures had significantly prolonged overall survival following PD-1/PD-L1 therapy. This study emphasizes the importance of multiple-index characterization of HNSCC tissues in enhancing patient classification and predicting immunotherapy efficacy.",
         "fields": [
           "Diagnostics",
-          "Clinical",
           "Immunology",
-          "Software/AI"
+          "Proteomics",
+          "Genomics"
         ],
         "score_breakdown": {
           "novelty": {
             "score": 6,
-            "reason": "The study provides a valuable refinement of patient stratification through a multi-index secretome approach, but it remains an incremental advancement rather than a paradigm-shifting discovery. While identifying 'Act' and 'Inf' phenotypes offers useful clinical insight, it largely builds upon existing knowledge of immune microenvironment complexity without proposing a fundamentally new therapeutic modality or platform."
+            "reason": "The research moves beyond single-biomarker approaches toward a multi-index network strategy, which is a meaningful incremental advancement in predictive modeling. However, the identification of 'Activation' and 'Infiltration' phenotypes builds upon well-established immunological concepts rather than introducing a fundamentally new biological paradigm."
           },
           "commercial_potential": {
-            "score": 6,
-            "reason": "The study identifies a robust, actionable biomarker signature for patient stratification in HNSCC immunotherapy, but lacks a defined clinical test platform or clear regulatory pathway to justify a higher score. While it offers a clear path to a companion diagnostic, it remains at the early stage of retrospective validation without a specified proprietary assay format."
+            "score": 7,
+            "reason": "The identification of a dual-phenotype biomarker pattern (Act and Inf) provides a clear pathway for a companion diagnostic (CDx) to improve patient selection for PD-1/GITR therapies. However, the commercial value is currently limited by the small primary sample size and the need for further clinical validation to prove its superiority over existing single-biomarker standards."
           },
           "market_size": {
-            "score": 6,
-            "reason": "While HNSCC is a significant oncology indication with high unmet need for predictive biomarkers, the market is constrained by the niche application of these specific secretome-based co-expression phenotypes compared to broader, pan-cancer diagnostic platforms. The addressable demand is substantial, but currently limited by the reliance on specialized ex vivo explant analysis rather than a more scalable clinical assay format."
+            "score": 7,
+            "reason": "The target market is a high-value oncology segment (HNSCC) where immunotherapy decision-making is a significant clinical bottleneck. However, the market size is limited to a specific cancer indication rather than a broad-spectrum platform application."
           },
           "trl": {
             "score": 3,
-            "reason": "This is an early-stage discovery study using bioinformatic analysis of retrospective datasets and ex vivo explants to identify biomarkers, which remains far from clinical validation or commercial diagnostic development. The work establishes a conceptual framework for patient stratification but lacks the prospective clinical trial data or standardized diagnostic platform development required to advance toward commercialization."
+            "reason": "The research is currently at the discovery and validation stage using ex vivo secretomes and retrospective cohort data, lacking prospective clinical trials or validated diagnostic assays. While the co-expression patterns are robustly identified, the technology remains in the early lab/pre-clinical phase of biomarker development."
           },
           "ip_strength": {
-            "score": 4,
-            "reason": "The innovation relies on a diagnostic methodology—identifying co-expression patterns—which faces significant patentability hurdles in the US and EU regarding abstract algorithms and medical correlations. Without a proprietary hardware diagnostic device or a specific therapeutic co-dependency, the intellectual property is limited to software-based insights that are difficult to defend as a unique commercial barrier."
+            "score": 5,
+            "reason": "The innovation relies on multi-index co-expression patterns (Act and Inf phenotypes) which are potentially patentable as diagnostic algorithms, but the reliance on biological correlations and existing biomarkers may face high hurdles regarding non-obviousness and enablement. The defensibility is moderate as it functions more as a predictive biomarker model rather than a novel therapeutic entity or a proprietary platform technology."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 25,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Institute of Biomedical and Oral Research, The Hebrew University of Jerusalem, Jerusalem, Israel. natalyk@ekmd.huji.ac.il.",
         "pi_email": "natalyk@ekmd.huji.ac.il.",
         "hts_score": 2,
@@ -20222,40 +20223,40 @@
         "date": "2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40466741/",
         "journal": "Journal of controlled release : official journal of the Controlled Release Society",
-        "score": 32,
-        "summary": "Hebrew University researchers developed a biodegradable, gel-like polymer called PSARA that provides sustained local delivery of the chemotherapy drug cisplatin directly into tumors. By combining this local delivery system with radiation therapy, the treatment improves efficacy against head and neck cancer while minimizing the systemic side effects typically caused by traditional chemotherapy.",
-        "opportunity": "This local drug delivery platform offers a high-value opportunity to license or co-develop a localized, toxicity-reducing adjuvant therapy that improves survival rates and quality of life for patients with recurrent or metastatic head and neck cancers.",
+        "score": 31,
+        "summary": "Researchers have developed a biodegradable polymer gel that allows for the localized, sustained release of cisplatin directly into head and neck tumors. This method combines radiation with long-term drug delivery to increase efficacy while reducing the systemic side effects typically caused by traditional chemotherapy.",
+        "opportunity": "The development of a localized drug-delivery platform (PSARA) offers a scalable medtech/biotech hybrid solution for treating solid tumors with high toxicity profiles.",
         "abstract": "Head and neck cancer (HNSCC) rank as the sixth most prevalent malignancy globally. Despite advancements in current anti-HNSCC therapeutic strategies, including the combination of systemic chemotherapy and radiation (RT), survival rates have plateaued. In patients with comorbidities or recurrent/metastatic disease, these treatments may cause significant adverse effects and reduced survival rates, highlighting the need for the development of novel strategies that yield durable responses. Moreover, several oral and systemic problems are linked to the combination of radiation and systemic chemotherapy. We present a novel therapy that integrates radiation and cisplatin within a gel-like ester-anhydride biodegradable polymer (PSARA), facilitating sustained local release of cisplatin. This agent is administered intratumorally, facilitating prolonged and constant administration of cisplatin to the tumor tissue. The integration of radiotherapy with confined intratumoral administration of cisplatin is less harmful and more efficacious in inhibiting tumor-related subpopulations inside the tumor and tumor proliferation. The proposed therapy can be immediately implemented for tumors in the head and neck, as well as for other cancer types.",
         "fields": [
-          "Medical Device",
+          "Clinical",
           "Materials",
-          "Clinical"
+          "Drug Discovery"
         ],
         "score_breakdown": {
           "novelty": {
             "score": 6,
-            "reason": "While the use of biodegradable polymer-based localized chemotherapy is a well-established drug delivery strategy in oncology, this research provides a practical, clinically translatable refinement by optimizing the specific delivery vehicle (PSARA) for HNSCC treatment. It represents an incremental improvement in drug-device integration rather than a foundational paradigm shift in cancer therapy."
+            "reason": "The study applies an established drug (cisplatin) to a known delivery method (biodegradable polymer) for a localized application, which is incremental rather than a paradigm shift in oncology. While the specific PSARA polymer formulation offers useful clinical refinement, it represents an evolutionary optimization of existing chemo-radiotherapy principles rather than a groundbreaking scientific discovery."
           },
           "commercial_potential": {
-            "score": 8,
-            "reason": "The technology addresses a clear clinical unmet need with a well-defined delivery vehicle (biodegradable polymer) that facilitates a localized, high-value therapeutic combination. Its potential for a streamlined 505(b)(2) regulatory pathway and clear intellectual property positioning regarding the polymer formulation makes it highly commercially viable."
+            "score": 7,
+            "reason": "The technology addresses a high-unmet-need oncology indication with a clear drug-device combination approach using a biodegradable polymer scaffold. While the localized delivery offers a distinct competitive advantage over systemic chemo, the intratumoral administration route may limit the total addressable market compared to systemic therapies."
           },
           "market_size": {
-            "score": 8,
-            "reason": "Head and neck cancer is a major global oncology indication with high unmet need, and the technology targets a large, well-defined patient population including those ineligible for systemic chemotherapy. Its potential to serve as an adjunctive therapy alongside standard radiation provides a clear and significant addressable market within the established oncology care pathway."
+            "score": 7,
+            "reason": "The target market is substantial given that HNSCC is the sixth most prevalent malignancy globally, representing a significant clinical need. However, the scoring is tempered by the highly specialized intratumoral delivery method, which may limit the addressable patient population compared to systemic therapies."
           },
           "trl": {
             "score": 4,
-            "reason": "The technology relies on a novel drug delivery system (PSARA polymer) which is currently in an experimental phase, likely requiring extensive preclinical safety profiling and formal clinical trial pathways before human adoption. While the approach utilizes well-characterized components, it lacks evidence of completed human clinical data or regulatory validation."
+            "reason": "The technology is in the preclinical stage, demonstrating proof-of-concept for a novel polymer-based drug delivery system in inhibiting tumor proliferation. While it shows potential for clinical transition, it lacks the reported in vivo efficacy data or clinical trial milestones required for a higher TRL."
           },
           "ip_strength": {
-            "score": 6,
-            "reason": "The use of a proprietary biodegradable polymer (PSARA) provides a foundation for composition-of-matter patents, but the concept of local delivery of established chemotherapeutics is a crowded field with significant prior art. Defensibility will rely heavily on the specific chemical structure of the polymer or unique formulation parameters rather than the underlying therapeutic combination."
+            "score": 7,
+            "reason": "The use of a specific ester-anhydride biodegradable polymer (PSARA) for localized drug delivery provides a clear pathway for composition-of-matter and method-of-use patents. While the combination of cisplatin and radiation is well-known, the novel polymer platform offers significant defensibility and potential for expansion into other tumor types."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 32,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Institute of Biomedical and Oral Research, The Hebrew University of Jerusalem, Jerusalem, Israel. Electronic address: natalyk@ekmd.huji.ac.il.",
         "pi_email": "natalyk@ekmd.huji.ac.il.",
         "hts_score": 3,
@@ -20315,41 +20316,41 @@
         "date": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38229082/",
         "journal": "Molecular cancer",
-        "score": 30,
-        "summary": "Researchers developed a computational method called PaSSS that analyzes phosphoproteomic data to identify patient-specific signaling dysfunctions in triple-negative breast cancer. By mapping these unique signatures, the team can predict personalized drug combinations that outperform standard monotherapies, which frequently fail in this heterogeneous disease.",
-        "opportunity": "This methodology presents a high-value opportunity to build a precision oncology platform that uses patient-derived phosphoproteomics to guide therapeutic selection and de-risk combination drug development.",
+        "score": 34,
+        "summary": "Researchers have developed a method called PaSSS that uses phosphoproteomic data and thermodynamic modeling to identify unique signaling patterns in triple-negative breast cancer tumors. This approach allows for the prediction of personalized combination drug therapies that are more effective than standard monotherapies for individual patients.",
+        "opportunity": "Development of a precision oncology diagnostic platform that uses proteomic signatures to guide personalized drug combination protocols for high-unmet-need cancers.",
         "abstract": "Triple negative breast cancer (TNBC) is a heterogeneous group of tumors which lack estrogen receptor, progesterone receptor, and HER2 expression. Targeted therapies have limited success in treating TNBC, thus a strategy enabling effective targeted combinations is an unmet need. To tackle these challenges and discover individualized targeted combination therapies for TNBC, we integrated phosphoproteomic analysis of altered signaling networks with patient-specific signaling signature (PaSSS) analysis using an information-theoretic, thermodynamic-based approach. Using this method on a large number of TNBC patient-derived tumors (PDX), we were able to thoroughly characterize each PDX by computing a patient-specific set of unbalanced signaling processes and assigning a personalized therapy based on them. We discovered that each tumor has an average of two separate processes, and that, consistent with prior research, EGFR is a major core target in at least one of them in half of the tumors analyzed. However, anti-EGFR monotherapies were predicted to be ineffective, thus we developed personalized combination treatments based on PaSSS. These were predicted to induce anti-EGFR responses or to be used to develop an alternative therapy if EGFR was not present.In-vivo experimental validation of the predicted therapy showed that PaSSS predictions were more accurate than other therapies. Thus, we suggest that a detailed identification of molecular imbalances is necessary to tailor therapy for each TNBC. In summary, we propose a new strategy to design personalized therapy for TNBC using pY proteomics and PaSSS analysis. This method can be applied to different cancer types to improve response to the biomarker-based treatment.",
         "fields": [
           "Drug Discovery",
-          "Proteomics",
+          "Diagnostics",
           "Software/AI",
-          "Clinical"
+          "Proteomics"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 7,
-            "reason": "The paper introduces a clever, information-theoretic approach to personalized medicine, though the reliance on standard phosphoproteomic profiling and EGFR-centric targets suggests an incremental advancement in methodology rather than a fundamental paradigm shift. It is highly translational and technically robust, sitting just below the threshold of a 'platform-enabling' breakthrough that would redefine the standard of care for TNBC."
+            "score": 8,
+            "reason": "The research introduces a novel information-theoretic, thermodynamic-based framework (PaSSS) to move beyond simple pathway enrichment toward quantifying unbalanced signaling processes for precision combination therapy. This represents a platform-enabling shift from static biomarker identification to dynamic, patient-specific predictive modeling."
           },
           "commercial_potential": {
             "score": 8,
-            "reason": "The method provides a clear, actionable platform for precision oncology by moving from descriptive diagnostics to predictive therapeutic combination selection, which is highly licensable to pharma partners as a clinical decision support tool or companion diagnostic. Its ability to solve the heterogeneity problem in TNBC directly addresses a high-value, unmet clinical need with a scalable computational framework."
+            "reason": "The PaSSS method represents a platform technology for precision oncology that addresses a high-value unmet need in TNBC through personalized drug combination modeling. The transition from phosphoproteomic signatures to predictive therapy assignment provides a clear pathway for a companion diagnostic or a drug-discovery service."
           },
           "market_size": {
-            "score": 8,
-            "reason": "TNBC represents a high-value, high-unmet-need oncology market where the ability to predict optimal therapeutic combinations addresses a significant clinical bottleneck. The platform-enabling nature of patient-specific signaling analysis offers a scalable solution for precision medicine, directly increasing the addressable market for existing targeted therapies."
+            "score": 7,
+            "reason": "The technology targets a significant unmet need in the high-value Triple Negative Breast Cancer market, though the specific application to a single cancer subtype limits the immediate total addressable market compared to a broader pan-cancer signaling platform."
           },
           "trl": {
-            "score": 3,
-            "reason": "The study relies on phosphoproteomic signatures within patient-derived xenograft (PDX) models, which represents an early-stage computational and experimental discovery phase. It lacks the clinical validation or prospective trial data necessary for near-market application or diagnostic deployment."
+            "score": 4,
+            "reason": "The technology is currently at a preclinical validation stage, utilizing patient-derived xenograft (PDX) models rather than clinical trial data. While the PaSSS platform shows promise in predicting therapeutic combinations, it requires transition from animal models to human clinical validation before nearing market application."
           },
           "ip_strength": {
-            "score": 4,
-            "reason": "While the methodology is rigorous, the reliance on established phosphoproteomic profiling and information-theoretic analysis makes the underlying framework difficult to patent as a novel composition of matter. Defensibility is further limited by the prevalence of existing computational biology techniques for pathway analysis and the challenge of claiming a 'personalized therapy' diagnostic algorithm without strong, proprietary clinical validation."
+            "score": 7,
+            "reason": "The 'PaSSS' method, based on a unique information-theoretic and thermodynamic approach, represents a highly defensible algorithmic platform for precision medicine. While the underlying biological targets (like EGFR) are known, the specific computational methodology for predicting individualized combinations provides strong potential for patentable IP and a proprietary diagnostic moat."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 30,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Institute of Biomedical and Oral Research, The Hebrew University of Jerusalem, 9103401, Jerusalem, Israel. natalyk@ekmd.huji.ac.il.",
         "pi_email": "natalyk@ekmd.huji.ac.il.",
         "hts_score": 5,
@@ -21410,7 +21411,7 @@
     "pi_full_name": "Kfir Sharabi",
     "pi_email": "kfir.sharabi@mail.huji.ac.il.",
     "pi_affiliation": "The Institute of Biochemistry, Food Science, and Nutrition, The Robert H. Smith Faculty of Agriculture, The Hebrew University of Jerusalem, Israel. Electronic address: kfir.sharabi@mail.huji.ac.il.",
-    "avg_score": 30.0,
+    "avg_score": 30.3,
     "max_hts_score": 9,
     "paper_count": 3,
     "description": "This researcher specializes in the molecular mechanisms governing metabolic regulation within the liver, specifically focusing on the intersection of gut-derived metabolites, signaling receptors, and epigenetic modifiers. Their work investigates how these pathways influence glucose homeostasis and triglyceride accumulation to address metabolic disorders such as type 2 diabetes and MASLD. By identifying key protein regulators and signaling axes, they aim to uncover novel therapeutic targets that modulate organ-level energy metabolism.",
@@ -21523,9 +21524,9 @@
         "date": "2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40522872/",
         "journal": "American journal of physiology. Endocrinology and metabolism",
-        "score": 27,
-        "summary": "Hebrew University researchers identified HDAC1 as a key regulator that deacetylates PGC-1α, a protein known to drive excessive glucose production in the liver. Inhibiting HDAC1 activity reduces this gluconeogenic pathway, offering a potential therapeutic mechanism to normalize blood sugar levels in type 2 diabetes.",
-        "opportunity": "This discovery validates HDAC1 as a novel, actionable drug target for the development of small-molecule inhibitors to treat insulin resistance and type 2 diabetes.",
+        "score": 28,
+        "summary": "Researchers have identified that the enzyme HDAC1 controls blood sugar levels by removing acetyl groups from the protein PGC-1α, which increases glucose production in the liver. Inhibiting HDAC1 can prevent this process, offering a potential new way to manage hyperglycemia in patients with type 2 diabetes.",
+        "opportunity": "The discovery of the HDAC1-PGC-1α pathway provides a novel druggable target for developing small-molecule inhibitors to treat type 2 diabetes and metabolic disorders.",
         "abstract": "Excessive hepatic glucose production (HGP) driven by increased gluconeogenesis is a hallmark of type 2 diabetes, making its inhibition a crucial strategy for reducing hyperglycemia. Central to HGP regulation is the transcriptional coactivator proliferator-activated receptor gamma coactivator 1α (PGC-1α), which promotes the expression of key gluconeogenic enzymes. The acetylation state of PGC-1α significantly influences its coactivating potential, with increased acetylation-whether induced genetically or chemically-shown to suppress its gluconeogenic activity and lower hyperglycemia. The delicate balance between specific acetyltransferases and deacetylases determines the acetylation status of PGC-1α and, consequently, its activity. Although the role of sirtuin deacetylases in PGC-1α acetylation has been extensively studied, zinc-dependent histone deacetylases (HDACs) have received less attention in this context. In this study, we demonstrate that HDAC1 strongly deacetylates PGC-1α, enhancing its ability to coactivate the transcription factor hepatic nuclear factor 4α. Furthermore, we show that depleting",
         "fields": [
           "Drug Discovery",
@@ -21533,29 +21534,29 @@
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 4,
-            "reason": "While identifying HDAC1 as a PGC-1α deacetylase provides mechanistic insight, the role of zinc-dependent HDACs in metabolic regulation is a mature field, and this study represents incremental validation rather than a transformative or platform-enabling shift in therapeutic approach."
+            "score": 6,
+            "reason": "The study identifies a specific, previously under-explored regulatory mechanism (HDAC1-mediated deacetylation of PGC-1α) that differentiates from the well-documented sirtuin pathway. While it provides a new target for metabolic intervention, it builds upon established knowledge of the PGC-1α acetylation axis rather than introducing a fundamentally new biological paradigm."
           },
           "commercial_potential": {
-            "score": 7,
-            "reason": "The paper identifies a clear, actionable molecular target (HDAC1) for a high-value therapeutic indication (Type 2 diabetes), providing a strong foundation for drug discovery. However, the commercial potential is tempered by the historical challenge of developing isoform-selective HDAC inhibitors to avoid the significant toxicity profiles associated with pan-HDAC inhibition."
+            "score": 5,
+            "reason": "While the paper identifies a clear biological mechanism for regulating glucose homeostasis, HDAC1 is a ubiquitous enzyme with significant off-target risks, making it a difficult therapeutic target for selective metabolic disease treatment."
           },
           "market_size": {
             "score": 9,
-            "reason": "Type 2 diabetes represents a massive, multi-billion dollar global market with a high demand for novel pharmacological targets that address hepatic glucose production. HDAC1 inhibition targeting the PGC-1α pathway addresses a foundational metabolic driver, offering a high-value therapeutic opportunity in a well-validated disease space."
+            "reason": "The research targets Type 2 Diabetes and obesity-related glucose dysregulation, which represent multi-billion dollar global markets with massive, unmet patient populations. Targeting the HDAC1/PGC-1α axis offers a highly scalable therapeutic approach for a chronic, high-prevalence metabolic disease."
           },
           "trl": {
             "score": 3,
-            "reason": "This is a fundamental mechanism-of-action study conducted in diet-induced obese mice, which represents early-stage preclinical validation rather than a developed therapeutic or validated platform. Significant hurdles in target specificity and systemic toxicity associated with HDAC inhibitors remain before this approach could reach a clinical or commercial stage."
+            "reason": "The research is currently at the basic mechanistic discovery stage, focusing on signaling pathways and protein-protein interactions in a controlled mouse model. It lacks proof-of-concept for a lead drug candidate or preclinical safety/pharmacokinetics data required for higher TRL."
           },
           "ip_strength": {
-            "score": 4,
-            "reason": "The paper identifies a target (HDAC1) and a mechanism of action, but targets in the crowded HDAC inhibitor landscape are notoriously difficult to patent due to existing broad-spectrum inhibitors and extensive prior art. The discovery lacks the novelty of a proprietary small molecule or specific modality required for high-value intellectual property defensibility."
+            "score": 5,
+            "reason": "The discovery identifies a specific mechanistic target (HDAC1) for metabolic regulation, but HDAC1 is a well-known protein with existing small-molecule inhibitors, making novelty and freedom-to-operate challenging. Defensibility would rely more on developing highly selective, isoform-specific modulators rather than the biological pathway itself."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 27,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Robert H. Smith Faculty of Agriculture, Food and Environment, The Institute of Biochemistry, Food Science and Nutrition, The Hebrew University of Jerusalem, Rehovot, Israel.",
         "pi_email": "",
         "hts_score": 9,
