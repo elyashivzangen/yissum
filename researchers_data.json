@@ -20055,7 +20055,7 @@
     "pi_full_name": "Nataly Kravchenko-Balasha",
     "pi_email": "natalyk@ekmd.huji.ac.il.",
     "pi_affiliation": "The Institute of Biomedical and Oral Research The Hebrew University of Jerusalem Jerusalem Israel.; Center for Computational Medicine the Hebrew University of Jerusalem Jerusalem Israel.",
-    "avg_score": 29.3,
+    "avg_score": 29.8,
     "max_hts_score": 9,
     "paper_count": 6,
     "description": "This researcher specializes in computational systems biology and precision oncology, focusing on the development of patient-specific diagnostic and therapeutic models. By integrating multi-omics data—such as transcriptomics and phosphoproteomics—with biophysical modeling, they identify unique molecular signaling signatures and predictive biomarkers that account for tumor heterogeneity. Their work bridges the gap between basic cancer biology and clinical practice by creating tools for personalized drug combination selection and novel localized delivery systems.",
@@ -20130,40 +20130,40 @@
         "date": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41504001/",
         "journal": "Small (Weinheim an der Bergstrasse, Germany)",
-        "score": 20,
-        "summary": "Hebrew University researchers discovered that aggressive EGFRvIII-mutated glioblastoma cells act as scouts that physically and biochemically accelerate the migration of less aggressive tumor cells. By identifying Src signaling as the communication bridge, the study highlights a mechanism that could be targeted to halt the invasive spread of brain cancers.",
-        "opportunity": "This discovery enables the development of high-throughput microfluidic drug-screening platforms to identify inhibitors that specifically block intercellular signaling pathways, preventing the collective dissemination of glioblastoma tumors.",
+        "score": 23,
+        "summary": "Researchers discovered that aggressive glioblastoma cells use Src-mediated signaling to physically boost the speed and movement patterns of less aggressive cancer cells. This communication mechanism allows the tumor to spread more effectively through brain tissue by turning nearby cells into highly mobile infiltrators.",
+        "opportunity": "The identification of Src-mediated cell-cell communication as a driver of tumor dissemination provides a novel therapeutic target to prevent glioblastoma spread through combination therapies.",
         "abstract": "Glioblastoma multiforme (GBM) is a highly lethal brain cancer driven by aggressive invasion. Epidermal growth factor receptor (EGFR) is frequently amplified in GBM, with the EGFRvIII mutant enhancing the infiltrative features of EGFRwt-overexpressing cells. Previously, we identified Src as a key cell-cell communication mediator between EGFRvIII and EGFRwt cells. However, a quantitative biophysical characterization of how EGFRvIII induces this increased infiltration, specifically detailing altered movement parameters and the underlying mechanisms, remains lacking. Using bulk cell culture and 2-cell microfluidic chips, we quantitatively analyzed the motility of EGFRwt-overexpressing and EGFRvIII-expressing GBM cells. We observed that EGFRvIII cells exhibit higher migration velocity and persistence compared to EGFRwt cells, with a highly persistent subpopulation contributing significantly to these differences. Notably, the co-culture of EGFRvIII cells enhanced the velocity and migration persistence of EGFRwt-overexpressing cells, leading to increased spreading. Our findings revealed that Src-mediated cell-cell communication from EGFRvIII-expressing to EGFRwt-overexpressing cells promotes aggressive GBM spreading by increasing both their velocity and migration persistence at the micro-environmental level. Inhibiting the Src pathway with dasatinib reversed this pro-migratory effect, markedly reducing their migration persistence. These insights refine our understanding of GBM infiltration and highlight Src inhibition as a promising strategy in EGFRvIII-positive tumors.",
         "fields": [
           "Drug Discovery",
-          "Clinical",
-          "Neuroscience"
+          "Neuroscience",
+          "Clinical"
         ],
         "score_breakdown": {
           "novelty": {
-            "score": 4,
-            "reason": "While the research provides a useful quantitative biophysical validation of tumor heterogeneity, it largely builds upon previously established roles of EGFRvIII and Src, offering incremental mechanistic insight rather than a fundamental breakthrough or novel platform technology."
+            "score": 5,
+            "reason": "The paper provides a valuable quantitative biophysical characterization of known cell-cell communication pathways, but the underlying mechanism (Src-mediated EGFRvIII/EGFRwt interaction) is an incremental extension of previously identified signaling axes rather than a paradigm-shifting discovery."
           },
           "commercial_potential": {
             "score": 4,
-            "reason": "While identifying a biological mechanism for tumor dissemination is scientifically valuable, it lacks a direct therapeutic or diagnostic modality, making it an early-stage discovery rather than a near-market or platform-enabling product. The reliance on complex cell-cell communication pathways suggests significant hurdles for drug development and IP protection as a standalone commercial asset."
+            "reason": "The paper describes a fundamental biological mechanism of tumor dissemination rather than a druggable target or a diagnostic tool. While it identifies Src as a mediator, the translation to a specific product or therapy is indirect and lacks a clear path to clinical implementation."
           },
           "market_size": {
             "score": 7,
-            "reason": "Glioblastoma remains a high-unmet-need market with significant potential for value creation, but the focus on mechanistic cell-cell signaling is early-stage research rather than a validated platform or clinical asset. While the addressable market is large, the path to commercializing a therapeutic intervention based on these specific biophysical findings remains speculative at this stage."
+            "reason": "Glioblastoma represents a high-unmet-need, high-value oncology market with significant clinical demand; however, the research focuses on a specific biological mechanism (Src-mediated signaling) rather than a broad therapeutic platform, limiting its immediate total addressable market scope."
           },
           "trl": {
-            "score": 2,
-            "reason": "This is a fundamental biology study focused on elucidating mechanisms of tumor cell migration in microfluidic models, which is several years away from clinical application or translational validation."
+            "score": 3,
+            "reason": "The study is in the basic mechanistic/discovery phase, focusing on quantitative biophysical characterization of cell behavior in controlled microfluidic and bulk culture environments. It identifies biological pathways (Src-mediated communication) but lacks preclinical animal models or therapeutic intervention testing required for higher TRLs."
           },
           "ip_strength": {
-            "score": 3,
-            "reason": "The paper describes fundamental biological mechanisms and cell-cell signaling pathways, which are generally considered scientific discoveries rather than novel, patentable therapeutic compositions or proprietary technologies. While the characterization of Src-mediated communication is scientifically valuable, it lacks the specific intervention or unique synthetic platform required to establish a robust, defensible IP moat."
+            "score": 4,
+            "reason": "The paper describes fundamental biological mechanisms and descriptive cell behavior rather than a novel therapeutic agent, diagnostic kit, or proprietary platform. While the Src-mediated pathway identifies a target, the findings are largely mechanistic and lack the specific chemical or structural novelty required for strong patent protection."
           }
         },
-        "eval_model": "gemini-3.1-flash-lite",
-        "prev_score": "",
-        "prev_eval_model": "",
+        "eval_model": "gemma-4-26b-a4b-it",
+        "prev_score": 20,
+        "prev_eval_model": "gemini-3.1-flash-lite",
         "pi_affiliation": "The Institute of Biomedical and Oral Research, Hebrew University of Jerusalem, Jerusalem, Israel.",
         "pi_email": "",
         "hts_score": 9,

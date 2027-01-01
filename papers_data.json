@@ -511,6 +511,67 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
+    "id": "pubmed_43236801",
+    "title": "Computed Patient-Specific Signaling Signatures Guide Personalized Therapies to Overcome EGFR Resistance and Enhance Antitumor Immunity in Lung Cancer.",
+    "authors": [
+      "Denen Shian",
+      "Swetha Vasudevan",
+      "Sangita Roy Chowdhury",
+      "Rachel Yossian",
+      "Narmeen Daher-Ghanem",
+      "Ariel M Rubinstein",
+      "Kim Sheva",
+      "Amichay Meirovitz",
+      "Nataly Kravchenko-Balasha"
+    ],
+    "journal": "MedComm",
+    "date": "2026 Dec 24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236801/",
+    "source": "PubMed",
+    "score": 36,
+    "summary": "Researchers developed a computational method called PaSSS that uses proteomic data to create personalized signaling profiles for lung cancer patients. This approach identifies specific drug combinations that can overcome treatment resistance and boost the body's immune response better than standard mutation-based testing.",
+    "opportunity": "A precision oncology platform integrating proteomics and AI to guide personalized combination therapy selection, moving beyond static genetic profiling to functional signaling analysis.",
+    "fields": [
+      "Drug Discovery",
+      "Diagnostics",
+      "Software/AI",
+      "Proteomics"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 8,
+        "reason": "The research introduces a novel information-theoretic framework (PaSSS) that shifts the paradigm from genotype-based to functional proteomic-based precision medicine. This methodology provides a platform-enabling approach to predicting drug combinations that bypass mutation-based limitations and modulate the tumor immune microenvironment."
+      },
+      "commercial_potential": {
+        "score": 8,
+        "reason": "The PaSSS approach functions as a high-value precision medicine platform that moves beyond static mutation testing to functional proteomics, offering clear licensing potential for combination therapy optimization. Its ability to identify effective regimens where current standards of care fail provides a strong value proposition for pharmaceutical partnerships and companion diagnostic development."
+      },
+      "market_size": {
+        "score": 9,
+        "reason": "The technology targets NSCLC and SCLC, two of the largest oncology markets globally, and addresses the high-value clinical challenge of drug resistance. By offering a platform to optimize combination therapies, it has broad addressable demand across multiple cancer types beyond lung cancer."
+      },
+      "trl": {
+        "score": 4,
+        "reason": "The technology is currently in the preclinical validation stage, demonstrated through in vitro studies and humanized mouse models. While the use of proteomic data to predict drug responses is a significant platform advancement, it lacks clinical trial data in humans required to move into the 6-7 range."
+      },
+      "ip_strength": {
+        "score": 7,
+        "reason": "The information-theoretic approach to deriving PaSSS represents a potentially patentable computational method for precision medicine, though its defensibility depends on the uniqueness of the algorithm versus existing proteomic modeling. The clinical utility in overcoming resistance provides strong commercial value, but the reliance on proteomic data may face challenges regarding the ease of replicating the signature without proprietary workflows."
+      }
+    },
+    "pi": "Nataly Kravchenko-Balasha",
+    "pi_full_name": "Nataly Kravchenko-Balasha",
+    "pi_email": "natalyk@ekmd.huji.ac.il.",
+    "pi_affiliation": "The Institute of Biomedical and Oral Research The Hebrew University of Jerusalem Jerusalem Israel.; Center for Computational Medicine the Hebrew University of Jerusalem Jerusalem Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "35",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-28",
+    "hts_score": 5,
+    "hts_reason": "While the paper links EGFR resistance in lung cancer to personalized therapies, it focuses on computational signaling signatures rather than a specific, druggable molecular target or a standardized screening assay suitable for HTS.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_42276062",
     "title": "Pro-repair properties of a human embryonic stem cell-derived astrocyte cell therapy in demyelinating disorders.",
     "authors": [
@@ -696,67 +757,6 @@
     "hts_score": 4,
     "hts_reason": "The paper identifies a specific target (RNAi technology) and links it to a disease (Cassava mosaic disease and Cassava brown streak disease), but it does not clearly describe an assay or method to test the effect of the target. Instead, it mentions bioassays and population dynamics modeling, but these methods are not clearly described or testable.",
     "hts_eval_model": "groq:llama-3.1-8b-instant"
-  },
-  {
-    "id": "pubmed_43236801",
-    "title": "Computed Patient-Specific Signaling Signatures Guide Personalized Therapies to Overcome EGFR Resistance and Enhance Antitumor Immunity in Lung Cancer.",
-    "authors": [
-      "Denen Shian",
-      "Swetha Vasudevan",
-      "Sangita Roy Chowdhury",
-      "Rachel Yossian",
-      "Narmeen Daher-Ghanem",
-      "Ariel M Rubinstein",
-      "Kim Sheva",
-      "Amichay Meirovitz",
-      "Nataly Kravchenko-Balasha"
-    ],
-    "journal": "MedComm",
-    "date": "2026 Dec 24",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43236801/",
-    "source": "PubMed",
-    "score": 35,
-    "summary": "Researchers at the Hebrew University have developed a computational method to map patient-specific signaling pathways, allowing for the identification of personalized drug combinations that bypass EGFR resistance in lung cancer. This approach not only improves treatment efficacy by overcoming therapeutic bypass mechanisms but also enhances the patient's immune response against the tumor.",
-    "opportunity": "This methodology provides a scalable AI-driven companion diagnostic platform that can guide oncologists in selecting optimal multi-drug regimens, significantly increasing the commercial value of existing kinase inhibitors through improved patient stratification.",
-    "fields": [
-      "Drug Discovery",
-      "Software/AI",
-      "Immunology",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 8,
-        "reason": "The paper introduces a highly scalable computational framework for predicting patient-specific drug sensitivity by integrating signaling signatures, moving beyond traditional genomic profiling toward actionable, personalized immunomodulatory therapy. Its ability to reconcile EGFR-resistance mechanisms with immune-response dynamics provides a platform-level approach with significant clinical translatability."
-      },
-      "commercial_potential": {
-        "score": 8,
-        "reason": "This methodology provides a clear, high-value clinical decision support tool that addresses a major, well-defined market need in EGFR-mutant lung cancer therapy. Its potential as a scalable computational diagnostic platform, combined with its ability to guide drug selection and improve clinical outcomes, makes it highly translatable to pharmaceutical R&D or clinical diagnostics."
-      },
-      "market_size": {
-        "score": 9,
-        "reason": "Lung cancer is the leading cause of cancer-related mortality globally, and addressing EGFR-resistance represents a massive, high-value unmet clinical need within the multi-billion dollar precision oncology market. The focus on patient-specific signaling signatures creates a scalable diagnostic-therapeutic platform with significant commercial potential for pharmaceutical partnerships."
-      },
-      "trl": {
-        "score": 3,
-        "reason": "This study focuses on computational signatures for patient stratification, which remains in the early stages of experimental validation and requires significant prospective clinical trial data before it can be integrated into standardized therapeutic workflows."
-      },
-      "ip_strength": {
-        "score": 7,
-        "reason": "The computational methodology for deriving patient-specific signaling signatures represents a strong, protectable 'method-of-use' asset, though the underlying biological targets (EGFR) are well-trodden, potentially limiting the scope of composition-of-matter exclusivity."
-      }
-    },
-    "pi": "Nataly Kravchenko-Balasha",
-    "pi_full_name": "Nataly Kravchenko-Balasha",
-    "pi_email": "natalyk@ekmd.huji.ac.il.",
-    "pi_affiliation": "The Institute of Biomedical and Oral Research The Hebrew University of Jerusalem Jerusalem Israel.; Center for Computational Medicine the Hebrew University of Jerusalem Jerusalem Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 5,
-    "hts_reason": "While the paper links EGFR resistance in lung cancer to personalized therapies, it focuses on computational signaling signatures rather than a specific, druggable molecular target or a standardized screening assay suitable for HTS.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
     "id": "pubmed_42238456",
@@ -7415,66 +7415,6 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
-    "id": "pubmed_43207088",
-    "title": "From evidence to infrastructure: building a sustainable system for evidence-based psychological care in Israel.",
-    "authors": [
-      "Jonathan D Huppert",
-      "Rivkah Ginat-Frolich",
-      "Asala Halaj",
-      "Snir Barzilay",
-      "Elad Zlotnick",
-      "Alexandra K Rafaeli",
-      "Yonatan Amster",
-      "Harely Mizrachi",
-      "Katherine A Dondaville"
-    ],
-    "journal": "Israel journal of health policy research",
-    "date": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43207088/",
-    "source": "PubMed",
-    "score": 26,
-    "summary": "The paper discusses the development of a systemic infrastructure to support evidence-based psychological care within the Israeli healthcare framework. It focuses on transitioning from fragmented clinical evidence to a sustainable, organized delivery system for mental health services.",
-    "opportunity": "Development of digital health platforms or clinical decision support systems (CDSS) designed to integrate real-world evidence into mental health workflows.",
-    "fields": [
-      "Software/AI",
-      "Clinical",
-      "Other"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 4,
-        "reason": "The paper proposes an implementation framework for evidence-based psychological care in Israel, which is an application of existing health informatics and evidence-based practice concepts rather than a groundbreaking scientific innovation."
-      },
-      "commercial_potential": {
-        "score": 7,
-        "reason": "The paper outlines a system that could be packaged as a health‑tech platform for evidence‑based psychological care, offering clear commercial pathways through licensing or service contracts, but it lacks specific product prototypes or market validation data."
-      },
-      "market_size": {
-        "score": 6,
-        "reason": "The paper targets the Israeli mental health market, which is sizable but limited by the country's population; while evidence-based care is growing, the overall addressable demand is moderate compared to larger global markets."
-      },
-      "trl": {
-        "score": 7,
-        "reason": "The paper describes the development and implementation of a system for evidence-based psychological care, indicating a transition from research to a functional, real-world infrastructure, but it appears to be at a pilot or early deployment stage rather than fully commercialized."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The title suggests a public health initiative or a systemic service model rather than a proprietary technology, offering little to no evidence of patentable hardware, software, or molecular IP."
-      }
-    },
-    "pi": "Harely Mizrachi",
-    "pi_full_name": "Jonathan D Huppert",
-    "pi_email": "jonathan.huppert@mail.huji.ac.il.",
-    "pi_affiliation": "The Center for Trauma Recovery, The Hebrew University, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 1,
-    "hts_reason": "The paper discusses healthcare infrastructure and evidence-based policy rather than identifying a specific biological molecule, disease target, or biochemical assay.",
-    "hts_eval_model": "gemma-4-26b-a4b-it"
-  },
-  {
     "id": "pubmed_42603275",
     "title": "Tissue-level division of labor is coordinated across organs through universal programs and context-specific adaptations.",
     "authors": [
@@ -7818,112 +7758,6 @@
     "added_date": "2026-04-20",
     "hts_score": 6,
     "hts_reason": "The paper identifies a specific target (WWOX) and links it to a disease (cSCC), but it lacks a defined, scalable assay format suitable for traditional small-molecule HTS, focusing instead on genetic knockout and observational protein-protein association studies.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43236590",
-    "title": "Pseudo-Mobitz II and intra-Hisian block abolished by cardioneuroablation.",
-    "authors": [
-      "Oholi Tovia-Brodie",
-      "Moshe Rav Acha",
-      "Michael Glikson",
-      "Yoav Michowitz"
-    ],
-    "journal": "HeartRhythm case reports",
-    "date": "2026 Dec 24",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43236590/",
-    "source": "PubMed",
-    "score": 25,
-    "summary": "This case study demonstrates the successful use of cardioneuroablation, a minimally invasive procedure that uses radiofrequency energy to modulate the heart's autonomic nervous system, to resolve complex conduction blocks. The research highlights the clinical efficacy of targeting cardiac ganglia to treat rhythm disorders that were previously considered candidates for permanent pacemakers.",
-    "opportunity": "This technique presents a commercial opportunity to expand the indications for specialized electrophysiology ablation catheters and mapping systems to replace or delay the need for permanent pacemaker implantation in select patient populations.",
-    "fields": [
-      "Medical Device",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 6,
-        "reason": "The concept of using cardioneuroablation to eliminate pseudo-Mobitz II and intra-Hisian block appears to be a novel therapeutic approach, but without detailed methodology or comparative data, its overall scientific novelty relative to existing electrophysiological interventions remains moderate."
-      },
-      "commercial_potential": {
-        "score": 4,
-        "reason": "While this paper demonstrates a successful procedural intervention, it describes a niche clinical technique rather than a scalable product, platform technology, or novel IP-protectable asset. Its commercial potential is limited to procedural training or specialized surgical tool refinement rather than broad market disruption."
-      },
-      "market_size": {
-        "score": 4,
-        "reason": "While cardiac arrhythmias are a significant clinical burden, cardioneuroablation is a niche interventional procedure targeting a specific subset of conduction disorders, limiting its immediate total addressable market compared to broader cardiovascular interventions. Its adoption depends on specialized operator skill and complex patient selection, constraining its potential for rapid, large-scale commercial scaling."
-      },
-      "trl": {
-        "score": 9,
-        "reason": "Cardioneuroablation is an established clinical procedure using existing commercial electrophysiology mapping and ablation technologies, meaning this application is already at the bedside and ready for clinical adoption."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "This paper describes a clinical observation regarding a medical procedure (cardioneuroablation) that is already known and practiced, making it a procedural report rather than a novel, patentable composition or device. Methods of medical treatment are generally difficult to patent, and this work lacks the core intellectual property required to build a proprietary defensible moat."
-      }
-    },
-    "pi": "Yoav Michowitz",
-    "pi_full_name": "Yoav Michowitz",
-    "pi_email": "",
-    "pi_affiliation": "Jesselson Integrated Heart Center, Shaare Zedek Medical Center, Jerusalem, Israel.; Faculty of Medicine, Hebrew University, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 2,
-    "hts_reason": "The paper describes a clinical procedure (cardioneuroablation) rather than a molecular target or a high-throughput screening assay. It lacks a drug-target discovery component suitable for HTS collaboration.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43239421",
-    "title": "Beyond Diagnosis: A Phenotype-Guided Hypothesis for Botulinum Toxin A in Complex Orofacial Pain.",
-    "authors": [
-      "Yair Sharav",
-      "Yaron Haviv"
-    ],
-    "journal": "Toxins",
-    "date": "2026-11-27",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43239421/",
-    "source": "PubMed",
-    "score": 25,
-    "summary": "This research explores the use of Botulinum Toxin A as a targeted therapeutic for complex orofacial pain by categorizing patients based on specific clinical phenotypes. It proposes a personalized medicine approach to move beyond general diagnosis, aiming to improve treatment outcomes for chronic pain conditions that currently lack effective standardized care.",
-    "opportunity": "The development of a phenotype-driven companion diagnostic could enable precision prescribing of neurotoxins for chronic orofacial pain, unlocking a significant market segment within the pain management therapeutics sector.",
-    "fields": [
-      "Clinical",
-      "Neuroscience"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 4,
-        "reason": "The paper focuses on a repositioning hypothesis for a well-established therapeutic agent rather than a de novo discovery or platform innovation. While clinically relevant, it lacks the technical novelty or proprietary breakthrough required for a high-impact investment score in a deep-tech context."
-      },
-      "commercial_potential": {
-        "score": 7,
-        "reason": "The proposal offers a clear path to clinical translation by repurposing an existing, FDA-approved therapeutic for a high-need indication, significantly reducing regulatory and safety barriers. While the commercial opportunity is strong due to the established infrastructure for BoNT-A delivery, the lack of novel IP regarding the drug itself necessitates a robust clinical data strategy to establish a differentiated, proprietary 'phenotype-guided' protocol."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "The target market—complex orofacial pain patients—represents a sizable segment of chronic pain sufferers, and botulinum toxin A already has established uses in pain management, indicating a substantial addressable demand, though not yet a fully mature or large-scale market."
-      },
-      "trl": {
-        "score": 4,
-        "reason": "This paper proposes a clinical hypothesis for a repurposed use of an already FDA-approved drug, positioning it as an early-stage clinical conceptual framework rather than a validated technology or novel therapeutic entity. While the drug is mature, the specific application remains at the stage of clinical observation and hypothesis testing, requiring significant prospective validation before commercialization."
-      },
-      "ip_strength": {
-        "score": 3,
-        "reason": "The paper focuses on a clinical hypothesis regarding the off-label use of an existing, generic drug (Botulinum Toxin A) for a new indication, which is notoriously difficult to protect via composition-of-matter patents. Defensibility would rely primarily on narrow method-of-use claims, which are difficult to enforce and carry a high risk of being circumvented by practitioners."
-      }
-    },
-    "pi": "Yaron Haviv",
-    "pi_full_name": "Yaron Haviv",
-    "pi_email": "",
-    "pi_affiliation": "Department of Oral Medicine, Sedation and Imaging, Hadassah Medical Center, Faculty of Dental Medicine, Hebrew University of Jerusalem, P.O. Box 12272, Jerusalem 91120, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 4,
-    "hts_reason": "The paper identifies a specific molecule (Botulinum Toxin A) and a clear disease link (orofacial pain), but it lacks a defined HTS-compatible assay for novel discovery, as it focuses on a clinical hypothesis rather than a screening methodology.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
@@ -9582,59 +9416,6 @@
     "hts_score": 4,
     "hts_reason": "This paper identifies a potential biocontrol agent (<i>Paenibacillus dendritiformis</i> C454) and links it to bacterial plant diseases, but it does not describe a specific molecule or target, nor does it provide a testable assay to measure its effect.",
     "hts_eval_model": "groq:llama-3.1-8b-instant"
-  },
-  {
-    "id": "pubmed_43237515",
-    "title": "Contemporary Glucose Management Pathways for Critically Ill and Noncritically Ill Patients in the Cardiac Care Unit.",
-    "authors": [
-      "Tal Sigawi",
-      "Eyal Herzog",
-      "Avivit Cahn"
-    ],
-    "journal": "Critical pathways in cardiology",
-    "date": "2026 Dec 24",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43237515/",
-    "source": "PubMed",
-    "score": 24,
-    "summary": "This paper reviews clinical strategies for managing glycemic control in patients within cardiac care units, contrasting protocols for critically ill versus noncritically ill individuals. It highlights the importance of balancing blood glucose stability to improve cardiovascular outcomes and reduce complications in high-risk hospital settings.",
-    "opportunity": "The findings support the development of AI-driven, automated glycemic control platforms that can personalize insulin titration and monitoring protocols in complex cardiac intensive care environments.",
-    "fields": [
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This paper represents a clinical review or practice guideline summary rather than original research, offering no new scientific discovery or proprietary technological innovation. It serves as a synthesis of existing literature and standard clinical protocols rather than creating new, protectable intellectual property."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The paper appears to describe clinical pathways rather than a novel technology or product, offering limited direct commercial opportunities for licensing or marketable solutions."
-      },
-      "market_size": {
-        "score": 9,
-        "reason": "Glucose management is a fundamental, high-frequency clinical intervention required across virtually all cardiac care units globally, representing a massive, recurring, and essential total addressable market in hospital-based critical care."
-      },
-      "trl": {
-        "score": 9,
-        "reason": "This paper discusses established clinical management pathways and standardized protocols currently utilized in cardiac care units, representing a technology and clinical practice that is already fully implemented in real-world medical settings."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper is a clinical review of existing glucose management pathways and does not present novel, patentable technological inventions or proprietary intellectual property. It summarizes standard-of-care practices rather than creating a defensible innovation or platform technology."
-      }
-    },
-    "pi": "Avivit Cahn",
-    "pi_full_name": "Avivit Cahn",
-    "pi_email": "",
-    "pi_affiliation": ". Internal Medicine Department A, Hadassah Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 1,
-    "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it merely discusses glucose management pathways in cardiac care, lacking a testable assay description.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_42844398",
@@ -11672,6 +11453,60 @@
     "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
+    "id": "pubmed_43237515",
+    "title": "Contemporary Glucose Management Pathways for Critically Ill and Noncritically Ill Patients in the Cardiac Care Unit.",
+    "authors": [
+      "Tal Sigawi",
+      "Eyal Herzog",
+      "Avivit Cahn"
+    ],
+    "journal": "Critical pathways in cardiology",
+    "date": "2026 Dec 24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237515/",
+    "source": "PubMed",
+    "score": 22,
+    "summary": "The paper outlines a dual-pathway clinical framework for managing blood sugar levels in both critically and noncritically ill cardiac patients. It focuses on distinguishing treatment protocols for acute conditions like ketoacidosis from long-term management through admission to discharge.",
+    "opportunity": "Developing automated clinical decision support systems or smart insulin delivery devices that can operationalize these specific dual-pathway protocols for cardiac care units.",
+    "fields": [
+      "Clinical",
+      "Medical Device",
+      "Software/AI"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 2,
+        "reason": "This paper is a clinical review or practice guideline rather than original research, focusing on the synthesis of existing standards of care rather than the introduction of a novel discovery or technology."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a clinical review paper outlining management protocols and guidelines rather than a presentation of a novel device, drug, or proprietary technology. It provides best practices for clinicians but does not describe a protectable or licensable product."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "The target market includes a massive, global patient population across cardiac care units, representing a significant clinical demand for glucose monitoring and insulin management solutions. However, the market is highly fragmented and competitive, consisting of established players in the diabetes and critical care sectors."
+      },
+      "trl": {
+        "score": 10,
+        "reason": "The paper describes established clinical protocols and standardized pathways that are currently implemented in standard medical practice. There is no new experimental technology being developed; rather, it outlines existing real-world application and care standards."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "The paper describes clinical management protocols and decision-making pathways rather than novel hardware, software, or biochemical inventions. These workflows are based on standard medical practice and are not subject to patent protection."
+      }
+    },
+    "pi": "Avivit Cahn",
+    "pi_full_name": "Avivit Cahn",
+    "pi_email": "",
+    "pi_affiliation": ". Internal Medicine Department A, Hadassah Medical Center and Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "24",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-28",
+    "hts_score": 1,
+    "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a particular target to a disease; it merely discusses glucose management pathways in cardiac care, lacking a testable assay description.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
     "id": "pubmed_43213820",
     "title": "Hidden passengers: mycoviruses as modulators of virulence in human and animal fungal pathogens.",
     "authors": [
@@ -12766,6 +12601,66 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43207088",
+    "title": "From evidence to infrastructure: building a sustainable system for evidence-based psychological care in Israel.",
+    "authors": [
+      "Jonathan D Huppert",
+      "Rivkah Ginat-Frolich",
+      "Asala Halaj",
+      "Snir Barzilay",
+      "Elad Zlotnick",
+      "Alexandra K Rafaeli",
+      "Yonatan Amster",
+      "Harely Mizrachi",
+      "Katherine A Dondaville"
+    ],
+    "journal": "Israel journal of health policy research",
+    "date": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207088/",
+    "source": "PubMed",
+    "score": 22,
+    "summary": "Researchers from Hebrew University and the Israeli Ministry of Health are working to bridge the mental health treatment gap by implementing evidence-based care and routine outcome monitoring in the public sector. The initiative focuses on scaling clinical training and improving the digital infrastructure used to track patient progress and treatment efficacy.",
+    "opportunity": "There is a significant market for scalable digital health platforms and automated routine outcome monitoring (ROM) software designed to integrate seamlessly into existing public healthcare workflows.",
+    "fields": [
+      "Software/AI",
+      "Clinical",
+      "Neuroscience"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The paper describes a policy and implementation case study centered on adapting existing international models (NHS Talking Therapies) rather than introducing a novel scientific discovery or a disruptive technological innovation. The work focuses on systems integration and capacity building rather than groundbreaking original research or new intellectual property."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The paper describes a public-sector implementation study and systemic capacity-building initiative rather than a proprietary technology, software platform, or scalable therapeutic product. While the methodology could potentially be adapted, the core output is a collaborative governmental service model rather than a licensable or commercializable asset."
+      },
+      "market_size": {
+        "score": 7,
+        "reason": "The target market encompasses a national public health system with massive, growing demand driven by systemic gaps and acute societal trauma. However, the focus on public sector infrastructure and government collaboration suggests a single-payer procurement model rather than a broad, scalable commercial market."
+      },
+      "trl": {
+        "score": 7,
+        "reason": "The work has moved beyond the lab into implementation science within a public health system, demonstrating real-world deployment and iterative refinement based on practitioner feedback. It is at a high level of integration within existing clinical workflows, though it describes a systemic service model rather than a discrete, scalable commercial product."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The paper describes a service-delivery model and a public health implementation strategy rather than a proprietary technology, algorithm, or novel therapeutic agent. There is no evidence of patentable intellectual property or technical defensibility; the innovation lies in systemic process adaptation and organizational capacity building."
+      }
+    },
+    "pi": "Harely Mizrachi",
+    "pi_full_name": "Jonathan D Huppert",
+    "pi_email": "jonathan.huppert@mail.huji.ac.il.",
+    "pi_affiliation": "The Center for Trauma Recovery, The Hebrew University, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "26",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 1,
+    "hts_reason": "The paper discusses healthcare infrastructure and evidence-based policy rather than identifying a specific biological molecule, disease target, or biochemical assay.",
+    "hts_eval_model": "gemma-4-26b-a4b-it"
+  },
+  {
     "id": "pubmed_42652769",
     "title": "Individualized Prediction of Recurrence Following Uterine-Preserving Pelvic Organ Prolapse Repair Using Internally Validated Machine Learning Models.",
     "authors": [
@@ -12884,6 +12779,61 @@
     "added_date": "2026-10-06",
     "hts_score": 2,
     "hts_reason": "The paper is a descriptive clinical review focused on diagnostic testing (MRD) rather than a mechanistic study. It lacks a specific druggable molecular target and does not describe a high-throughput screening assay for drug discovery.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43236590",
+    "title": "Pseudo-Mobitz II and intra-Hisian block abolished by cardioneuroablation.",
+    "authors": [
+      "Oholi Tovia-Brodie",
+      "Moshe Rav Acha",
+      "Michael Glikson",
+      "Yoav Michowitz"
+    ],
+    "journal": "HeartRhythm case reports",
+    "date": "2026 Dec 24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236590/",
+    "source": "PubMed",
+    "score": 21,
+    "summary": "The study demonstrates that cardioneuroablation can successfully eliminate specific high-risk heart rhythm disturbances like Pseudo-Mobitz II and intra-Hisian block. This procedure targets the autonomic nervous system inputs to the heart to prevent conduction issues.",
+    "opportunity": "Development of specialized ablation catheters and precision mapping software to standardize cardioneuroablation for treating complex conduction disorders.",
+    "fields": [
+      "Medical Device",
+      "Clinical",
+      "Neuroscience"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The paper appears to be a clinical case report or a small observational study demonstrating the efficacy of an existing procedure (cardioneuroablation) on specific arrhythmias, rather than presenting a novel mechanism or a new technological platform."
+      },
+      "commercial_potential": {
+        "score": 7,
+        "reason": "The study demonstrates a successful clinical application of cardioneuroablation for specific conduction pathologies, suggesting a high-value niche for specialized electrophysiology procedures. However, the absence of an abstract makes it difficult to assess if this is a repeatable device-driven platform or a highly specialized surgical technique with limited scalability."
+      },
+      "market_size": {
+        "score": 4,
+        "reason": "The paper focuses on a highly specific, niche electrophysiological subset (Pseudo-Mobitz II and intra-Hisian block), which represents a very small fraction of the total cardiac arrhythmia market. While clinically significant, the target patient population for this specific ablation technique is too narrow to drive massive commercial scale."
+      },
+      "trl": {
+        "score": 4,
+        "reason": "The title suggests a clinical case report or a small-scale pilot study demonstrating efficacy in a specific arrhythmia, which represents early-stage clinical validation rather than a proven, scalable commercial technology."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The paper describes a clinical observation of a procedure (cardioneuroablation) rather than a novel device or proprietary methodology. There is no indication of new intellectual property, patentable hardware, or a unique, protectable technical invention presented."
+      }
+    },
+    "pi": "Yoav Michowitz",
+    "pi_full_name": "Yoav Michowitz",
+    "pi_email": "",
+    "pi_affiliation": "Jesselson Integrated Heart Center, Shaare Zedek Medical Center, Jerusalem, Israel.; Faculty of Medicine, Hebrew University, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "25",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-28",
+    "hts_score": 2,
+    "hts_reason": "The paper describes a clinical procedure (cardioneuroablation) rather than a molecular target or a high-throughput screening assay. It lacks a drug-target discovery component suitable for HTS collaboration.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
@@ -14058,6 +14008,119 @@
     "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
+    "id": "epmc_43211724",
+    "title": "Quercetin confers sustained seizure suppression via Nrf2-associated redox modulation in rodent models of acute seizure and chronic epilepsy.",
+    "authors": [
+      "Rhoda Olowe Taiwo",
+      "Mariam Gabarin",
+      "Larin Deeb",
+      "Sereen Sandouka",
+      "Prince Kumar Singh",
+      "Aseel Saadi",
+      "Yara Sheeni",
+      "Andreas Lieb",
+      "Tawfeeq Shekh-Ahmad"
+    ],
+    "journal": "",
+    "date": "2026-12-18",
+    "url": "https://europepmc.org/article/MED/43211724",
+    "source": "Europe PMC",
+    "score": 20,
+    "summary": "Researchers found that the natural flavonoid quercetin can suppress both immediate and long-term seizures in rodent models by activating the brain's antioxidant Nrf2 pathway. The study highlights that the neuroprotective effects can persist even after the treatment period has ended.",
+    "opportunity": "Repurposing or optimizing quercetin-based compounds could lead to a new class of disease-modifying neuroprotective therapies for pharmacoresistant epilepsy.",
+    "fields": [
+      "Drug Discovery",
+      "Neuroscience",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The research investigates the well-established antioxidant effects of quercetin and the Nrf2 pathway, which are extensively documented in existing literature. While the study provides valuable mechanistic data on sustained seizure suppression, it represents an incremental application of known bioactive compounds rather than a groundbreaking scientific discovery or a novel therapeutic platform."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The study focuses on quercetin, a well-known, non-proprietary dietary flavonoid, which presents significant challenges for intellectual property protection and high-margin commercialization. While the mechanism of action is scientifically interesting, the lack of a novel chemical entity makes it difficult to develop a defensible, high-value pharmaceutical product."
+      },
+      "market_size": {
+        "score": 8,
+        "reason": "Epilepsy represents a massive global market with high unmet need, specifically targeting the ~30% of patients who are pharmacoresistant to current treatments. The study's focus on disease-modifying potential rather than just symptom management significantly increases the commercial value and addressable patient population."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "The study is strictly in the preclinical phase, demonstrating efficacy only in rodent models (PTZ and kainic acid). While it identifies a mechanism (Nrf2), it lacks human clinical data, pharmacokinetic optimization, or a defined formulation for clinical translation."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The study investigates quercetin, a naturally occurring flavonoid that is widely available and likely already in the public domain, making it nearly impossible to patent as a novel composition. Defensibility is extremely low as the innovation relies on a known compound rather than a novel chemical entity or a proprietary delivery platform."
+      }
+    },
+    "pi": "Tawfeeq Shekh-Ahmad",
+    "pi_full_name": "Tawfeeq Shekh-Ahmad",
+    "pi_email": "Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
+    "pi_affiliation": "The Institute for Drug Research, School of Pharmacy, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, 91120, Israel. Electronic address: Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "18",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-28",
+    "hts_score": 5,
+    "hts_reason": "The paper links a specific molecule (quercetin) to a specific condition (epilepsy) and provides biochemical assays, but it focuses on an existing natural product rather than a novel, druggable target suitable for a high-throughput screening campaign.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43239421",
+    "title": "Beyond Diagnosis: A Phenotype-Guided Hypothesis for Botulinum Toxin A in Complex Orofacial Pain.",
+    "authors": [
+      "Yair Sharav",
+      "Yaron Haviv"
+    ],
+    "journal": "Toxins",
+    "date": "2026-11-27",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239421/",
+    "source": "PubMed",
+    "score": 20,
+    "summary": "Researchers explored using Botulinum toxin A to treat complex facial pain by targeting specific clinical phenotypes rather than following a standard migraine protocol. The study suggests that individualized injection patterns targeting neurovascular and myofascial sites can significantly reduce severe, treatment-resistant orofacial pain.",
+    "opportunity": "There is a potential market for specialized clinical protocols, precision injection tools, or digital diagnostic software to standardize phenotype-guided BoNT-A administration for refractory facial pain syndromes.",
+    "fields": [
+      "Neuroscience",
+      "Clinical",
+      "Other"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The paper proposes a shift from diagnostic-based to phenotype-guided administration of an existing drug, which is a clinical strategy refinement rather than a fundamental scientific breakthrough. While the individualized injection protocol shows therapeutic promise, it lacks the technical novelty or platform-enabling innovation required for a higher score."
+      },
+      "commercial_potential": {
+        "score": 4,
+        "reason": "The paper describes an individualized, off-label clinical application of an existing drug rather than a new molecule or a proprietary delivery platform. While it suggests a new clinical protocol for orofacial pain, it lacks a clear path to a protected product, specialized device, or scalable service model that would differentiate it from standard practice."
+      },
+      "market_size": {
+        "score": 6,
+        "reason": "The paper identifies a high-value niche of refractory orofacial pain patients, but the market size is limited by the small, heterogeneous patient population and the off-label nature of the intervention. While the unmet need is significant, it represents a specialized subset rather than a broad, mass-market therapeutic indication."
+      },
+      "trl": {
+        "score": 4,
+        "reason": "The paper describes a very small N=3 case series using an off-label, existing drug rather than a novel technology. While it demonstrates clinical utility for a specific phenotype, it lacks the large-scale clinical trial data required for regulatory approval of a new indication."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The innovation is a clinical protocol for the off-label use of an existing, well-known therapeutic (BoNT-A), which lacks novel chemical entities or proprietary delivery mechanisms. The phenotype-guided injection strategy is difficult to patent and highly susceptible to being replicated as standard medical practice."
+      }
+    },
+    "pi": "Yaron Haviv",
+    "pi_full_name": "Yaron Haviv",
+    "pi_email": "",
+    "pi_affiliation": "Department of Oral Medicine, Sedation and Imaging, Hadassah Medical Center, Faculty of Dental Medicine, Hebrew University of Jerusalem, P.O. Box 12272, Jerusalem 91120, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "25",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-28",
+    "hts_score": 4,
+    "hts_reason": "The paper identifies a specific molecule (Botulinum Toxin A) and a clear disease link (orofacial pain), but it lacks a defined HTS-compatible assay for novel discovery, as it focuses on a clinical hypothesis rather than a screening methodology.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_42932471",
     "title": "AI-Assisted Molecular Review Refines SMO Inhibitor Candidacy in SHH Medulloblastoma.",
     "authors": [
@@ -14680,62 +14743,6 @@
     "hts_score": 1,
     "hts_reason": "The paper presents a benchmark framework for phenotype prediction from metagenomic data; it does not identify a specific new molecule or target, nor link it to a disease, and it does not describe a testable assay for a particular target.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
-  },
-  {
-    "id": "pubmed_43207566",
-    "title": "Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 1 Diabetes: A Real-World Cohort Study.",
-    "authors": [
-      "Almog Eliyahu Dahan",
-      "Lital Michaeli",
-      "Victoria Roul",
-      "Evyatar Yohanan",
-      "Arik Dahan",
-      "Carmil Azran"
-    ],
-    "journal": "The Journal of clinical endocrinology and metabolism",
-    "date": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43207566/",
-    "source": "PubMed",
-    "score": 20,
-    "summary": "The study examines long‑term clinical outcomes of metabolic bariatric surgery in adults with type 1 diabetes, providing real‑world evidence on weight loss, glycaemic control, and complication rates. It highlights potential benefits and risks of surgical intervention for this high‑risk population over an extended follow‑up period.",
-    "opportunity": "The findings support the development and commercialization of specialized bariatric surgical devices and peri‑operative management platforms tailored for type 1 diabetes patients, addressing a growing unmet clinical need.",
-    "fields": [
-      "Medical Device",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The study appears to be a retrospective real-world observational cohort study rather than a methodological or mechanistic innovation. While clinically valuable for establishing longitudinal evidence, it builds upon existing surgical practices rather than introducing a new scientific paradigm or technology."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The study evaluates an existing surgical procedure rather than a novel therapeutic or diagnostic technology, offering little in the way of intellectual property or a new, scalable product. Its commercial value is limited to potential impacts on clinical practice guidelines or insurance reimbursement models, which are secondary and non-proprietary outcomes."
-      },
-      "market_size": {
-        "score": 4,
-        "reason": "The target population is limited to adults with Type 1 Diabetes, which is a significantly smaller patient niche compared to Type 2 Diabetes or general obesity. While clinically important, the total addressable market for T1D metabolic surgery is constrained by the underlying pathophysiology and lower prevalence."
-      },
-      "trl": {
-        "score": 9,
-        "reason": "The study utilizes real-world cohort data to evaluate an existing clinical intervention (metabolic bariatric surgery), representing the highest level of readiness for assessing practical application and patient outcomes."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This is a clinical observational cohort study reporting on real-world outcomes, which generates clinical evidence rather than patentable intellectual property or proprietary technology."
-      }
-    },
-    "pi": "Carmil Azran",
-    "pi_full_name": "Carmil Azran",
-    "pi_email": "",
-    "pi_affiliation": "Medical Technology Department, Maccabi Health Services, Tel-Aviv, Israel.; School of Pharmacy, The Hebrew University, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 1,
-    "hts_reason": "The paper is a clinical cohort study focused on long-term patient outcomes of a surgical intervention rather than identifying a molecular target or a testable biochemical assay for HTS.",
-    "hts_eval_model": "gemma-4-26b-a4b-it"
   },
   {
     "id": "pubmed_43107687",
@@ -15594,6 +15601,63 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
+    "id": "pubmed_43207566",
+    "title": "Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 1 Diabetes: A Real-World Cohort Study.",
+    "authors": [
+      "Almog Eliyahu Dahan",
+      "Lital Michaeli",
+      "Victoria Roul",
+      "Evyatar Yohanan",
+      "Arik Dahan",
+      "Carmil Azran"
+    ],
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "date": "2026 Dec 17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207566/",
+    "source": "PubMed",
+    "score": 19,
+    "summary": "This study tracks the long-term effects of bariatric surgery on adults with Type 1 Diabetes, showing sustained weight loss and significant improvements in blood pressure. It highlights that surgical intervention can lead to long-term reductions in medication dependency and cardiovascular risk factors for this specific patient population.",
+    "opportunity": "There is a commercial opening for integrated digital health platforms or remote monitoring tools tailored to manage the long-term post-surgical metabolic and cardiovascular stability of T1D patients.",
+    "fields": [
+      "Clinical",
+      "Medical Device",
+      "Software/AI"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The study is a retrospective cohort analysis of existing surgical procedures rather than the development of a new technology or biological mechanism. While the longitudinal data is clinically valuable for T1D management, it represents incremental clinical evidence rather than a scientific or technological breakthrough."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a clinical observational study providing real-world evidence for an existing surgical procedure rather than a novel technology, drug, or device. It offers clinical validation for practitioners but does not represent a new, protectable, or licensable product for investment."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The target market is limited to the specific subset of adults with both Type 1 Diabetes and obesity, which is a significantly smaller population than the broader Type 2 Diabetes or general obesity markets. While clinically valuable, the niche indication limits the overall addressable demand for this specific therapeutic pathway."
+      },
+      "trl": {
+        "score": 10,
+        "reason": "The study evaluates a clinically established intervention (MBS) using real-world longitudinal data, demonstrating its long-term efficacy in a specific patient population. Since the technology (surgery) is already widely utilized in clinical practice, it represents the highest level of technological readiness."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a retrospective clinical cohort study observing outcomes of existing surgical procedures rather than a development of new proprietary technology, devices, or molecules. There is no novel intellectual property or defensible technical innovation presented that could be patented."
+      }
+    },
+    "pi": "Carmil Azran",
+    "pi_full_name": "Carmil Azran",
+    "pi_email": "",
+    "pi_affiliation": "Medical Technology Department, Maccabi Health Services, Tel-Aviv, Israel.; School of Pharmacy, The Hebrew University, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "20",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 1,
+    "hts_reason": "The paper is a clinical cohort study focused on long-term patient outcomes of a surgical intervention rather than identifying a molecular target or a testable biochemical assay for HTS.",
+    "hts_eval_model": "gemma-4-26b-a4b-it"
+  },
+  {
     "id": "pubmed_43172574",
     "title": "Cellular target of GABAergic general anesthetics in the mesopontine tegmentum (MPTA).",
     "authors": [
@@ -15652,66 +15716,6 @@
     "added_date": "2026-12-15",
     "hts_score": 4,
     "hts_reason": "The paper identifies a target region (mesopontine tegmentum) and a broad pharmacological class (GABAergic anesthetics) but lacks a specific molecular target or a clear disease-modifying therapeutic link. While the site of action implies an assay, the lack of a defined molecular receptor candidate limits its immediate HTS potential.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "epmc_43211724",
-    "title": "Quercetin confers sustained seizure suppression via Nrf2-associated redox modulation in rodent models of acute seizure and chronic epilepsy.",
-    "authors": [
-      "Rhoda Olowe Taiwo",
-      "Mariam Gabarin",
-      "Larin Deeb",
-      "Sereen Sandouka",
-      "Prince Kumar Singh",
-      "Aseel Saadi",
-      "Yara Sheeni",
-      "Andreas Lieb",
-      "Tawfeeq Shekh-Ahmad"
-    ],
-    "journal": "",
-    "date": "2026-12-18",
-    "url": "https://europepmc.org/article/MED/43211724",
-    "source": "Europe PMC",
-    "score": 18,
-    "summary": "Hebrew University researchers have demonstrated that the natural flavonoid quercetin provides sustained seizure suppression and neuroprotection in rodent epilepsy models. The study links these therapeutic benefits to the activation of the Nrf2-associated antioxidant pathway, suggesting a novel mechanism for addressing drug-resistant epilepsy.",
-    "opportunity": "Quercetin or its synthetic derivatives represent a promising pipeline for developing disease-modifying, antioxidant-based therapeutics for patients with pharmacoresistant epilepsy.",
-    "fields": [
-      "Drug Discovery",
-      "Clinical",
-      "Neuroscience"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "Quercetin is a well-characterized flavonoid with extensive prior literature regarding its antioxidant properties and Nrf2 modulation, making this study an incremental application to established epilepsy models rather than a groundbreaking discovery. The research lacks the transformative novelty or proprietary edge typically required for a high-impact deep-tech investment."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "Quercetin is a widely available, non-patentable nutraceutical with poor bioavailability and a well-documented history in scientific literature, making it a difficult candidate for proprietary drug development or high-margin clinical commercialization. While the mechanism is interesting, the lack of a novel chemical entity or optimized delivery platform severely limits the intellectual property value and competitive advantage required for a commercial investment."
-      },
-      "market_size": {
-        "score": 7,
-        "reason": "Epilepsy affects approximately 50 million people globally with a significant unmet need in the 30% of pharmacoresistant patients, representing a substantial total addressable market. However, the score is capped due to the commodity nature of quercetin, which creates significant hurdles for IP protection and premium market positioning compared to novel synthetic small molecules or biologics."
-      },
-      "trl": {
-        "score": 3,
-        "reason": "This is a fundamental preclinical study using rodent models to validate a therapeutic hypothesis; while it provides proof-of-concept for a bioactive molecule, it remains far from clinical trials, drug formulation, or human regulatory approval."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The underlying innovation uses quercetin, a well-known, naturally occurring dietary flavonoid, which faces significant hurdles regarding non-obviousness and patentability. The mechanism (Nrf2 activation) is already extensively documented in literature, offering very low defensibility against generic competitors."
-      }
-    },
-    "pi": "Tawfeeq Shekh-Ahmad",
-    "pi_full_name": "Tawfeeq Shekh-Ahmad",
-    "pi_email": "Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
-    "pi_affiliation": "The Institute for Drug Research, School of Pharmacy, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, 91120, Israel. Electronic address: Tawfeeq.Shekh-Ahmad@mail.huji.ac.il.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 5,
-    "hts_reason": "The paper links a specific molecule (quercetin) to a specific condition (epilepsy) and provides biochemical assays, but it focuses on an existing natural product rather than a novel, druggable target suitable for a high-throughput screening campaign.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
@@ -17185,57 +17189,6 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
-    "id": "pubmed_43156694",
-    "title": "\"First, do no harm\": a qualitative empirical ethics exploration of implementing a home-visitation program in a peripheral hospital setting.",
-    "authors": [
-      "L Shalev"
-    ],
-    "journal": "Frontiers in health services",
-    "date": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43156694/",
-    "source": "PubMed",
-    "score": 16,
-    "summary": "This study conducts an ethical analysis of deploying home-visitation programs within hospital frameworks in marginalized geographic regions. It focuses on the sociotechnical challenges and patient-care implications of extending clinical services beyond traditional hospital boundaries.",
-    "opportunity": "The findings can inform the design of user-centric software platforms and operational protocols for remote patient monitoring and decentralized healthcare delivery systems.",
-    "fields": [
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "This study addresses established implementation science frameworks within a standard clinical ethics context, offering incremental qualitative insights rather than groundbreaking technological or methodological innovation. It lacks the platform-enabling potential or novel proprietary insights typically required for high-impact deep-tech investment."
-      },
-      "commercial_potential": {
-        "score": 1,
-        "reason": "This paper is a qualitative ethical study focused on healthcare implementation policy rather than a developable technology, product, or licensable IP. It offers no pathway to commercialization, as its core contribution is academic discourse rather than technical innovation."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "This is a qualitative ethics study focused on a niche hospital implementation process rather than a scalable product, technology, or platform. It lacks a commercial value proposition or a defined addressable market size."
-      },
-      "trl": {
-        "score": 9,
-        "reason": "This study focuses on the implementation and operational ethics of a home-visitation program in a real-world clinical setting, representing a high level of operational maturity near the point of service delivery. It addresses the practical barriers to scaling clinical care models, which is a critical final step in healthcare commercialization and service deployment."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This is a qualitative ethics study based on social science research and hospital operational implementation, which lacks any novel technical invention, proprietary technology, or patentable subject matter."
-      }
-    },
-    "pi": "L Shalev",
-    "pi_full_name": "L Shalev",
-    "pi_email": "",
-    "pi_affiliation": "School of Public Health, Hebrew University, Jerusalem, Israel.; Department of Social Work, Tel Hai University of Kiryat Shmona in the Galilee, Tel-Hai, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-15",
-    "hts_score": 1,
-    "hts_reason": "This paper is a qualitative ethics study regarding clinical implementation and does not identify molecular targets, specific disease mechanisms for drug discovery, or HTS-compatible assays.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_43153799",
     "title": "Relationship between glycemic excursions and concomitant sleep macro- and micro-architecture among adolescents with type 1 diabetes.",
     "authors": [
@@ -17980,6 +17933,59 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43225932",
+    "title": "Humans adaptively delay planning using cognitive maps.",
+    "authors": [
+      "Paul B Sharp",
+      "Eran Eldar"
+    ],
+    "journal": "Psychological science",
+    "date": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225932/",
+    "source": "PubMed",
+    "score": 15,
+    "summary": "The study demonstrates that humans can intelligently delay cognitive planning tasks to conserve mental energy by using internal cognitive maps. This research shows that people don't just learn from trial and error, but rather use structured mental models to decide when active decision-making is most valuable.",
+    "opportunity": "The modeling of metacontrol computations and cognitive maps provides a framework for developing neuro-adaptive AI agents and cognitive training software that optimize computational resource allocation.",
+    "fields": [
+      "Software/AI",
+      "Neuroscience",
+      "Other"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 6,
+        "reason": "The paper introduces a novel mechanistic link between cognitive maps and metacontrol strategies, but it builds upon established theories of cognitive architecture rather than introducing a fundamentally new paradigm. While the specific application to adaptive planning delays is an innovative behavioral finding, it represents an incremental advancement in computational psychiatry and cognitive science."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The paper is fundamental cognitive science research that establishes a theoretical model of human decision-making rather than presenting a tangible technology, platform, or therapeutic intervention. While the findings could inform future AI architectures or neurocognitive assessments, there is no direct path to a product, service, or licensable IP described here."
+      },
+      "market_size": {
+        "score": 2,
+        "reason": "The paper is fundamental cognitive science research focused on understanding human mental processes, which lacks a direct commercial application or a defined addressable market. While it may inform future neurotech or AI, it does not propose a product or service targeting a specific industrial or clinical market segment."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is fundamental basic research in cognitive neuroscience focused on understanding human mental processes via behavioral modeling. It lacks a direct technological application, product prototype, or clinical intervention framework required for higher TRL scores."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "The paper describes fundamental cognitive psychology research and theoretical modeling of human behavior, which lacks the industrial application or proprietary technology required for patentability. While scientifically significant, the findings represent observable natural phenomena and mathematical models that are difficult to defend as unique intellectual property."
+      }
+    },
+    "pi": "Eran Eldar",
+    "pi_full_name": "Eran Eldar",
+    "pi_email": "",
+    "pi_affiliation": "Department of Psychology, Hebrew University of Jerusalem.; Cognitive and Brain Sciences Departments, Hebrew University of Jerusalem.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "13",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-28",
+    "hts_score": 1,
+    "hts_reason": "The paper discusses adaptive planning using cognitive maps, which does not identify a specific new molecule or target, nor link it to a disease, and no assay or method is described for testing a molecular target.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
     "id": "pubmed_43223064",
     "title": "Emotion regulation usage during prolonged trauma exposure - longitudinal associations of rumination with traumatic stress symptoms and functional impairment.",
     "authors": [
@@ -18030,6 +18036,66 @@
     "added_date": "2026-12-28",
     "hts_score": 1,
     "hts_reason": "The article discusses psychological constructs (rumination, emotion regulation) rather than a specific molecular target, provides no link to a particular disease at the molecular level, and does not describe any assay or method for testing a molecular effect.",
+    "hts_eval_model": "groq:openai/gpt-oss-20b"
+  },
+  {
+    "id": "pubmed_43210171",
+    "title": "Motion-in-Depth Perception Following Optic Neuritis.",
+    "authors": [
+      "Ruth Abulafia",
+      "Yael Backner",
+      "Ioav Chinchilla",
+      "Haya Glick-Shames",
+      "Atira S Bick",
+      "Adi Vaknin-Dembinsky",
+      "Alex R Wade",
+      "Netta Levin"
+    ],
+    "journal": "Investigative ophthalmology & visual science",
+    "date": "2026-12-10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210171/",
+    "source": "PubMed",
+    "score": 15,
+    "summary": "Researchers found that patients recovering from optic neuritis suffer from impaired depth perception during motion, even when standard visual acuity is normal. The study links this impairment to a delay in the synchronization of neural signals between the two eyes rather than a problem with a single eye's vision.",
+    "opportunity": "There is a commercial opportunity to develop specialized neuro-ophthalmology diagnostic tools that use motion-in-depth testing to identify subtle binocular synchronization deficits that traditional eye exams miss.",
+    "fields": [
+      "Medical Device",
+      "Diagnostics",
+      "Neuroscience",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 4,
+        "reason": "The study performs a clinical characterization of an existing sensory deficit rather than introducing a new mechanism or a transformative technology. While it provides valuable physiological correlation between interocular delay and motion perception, it follows a standard observational methodology applied to a known pathology."
+      },
+      "commercial_potential": {
+        "score": 3,
+        "reason": "The study identifies a specific functional deficit in optic neuritis patients, but it is primarily descriptive clinical research rather than a platform for a novel device, therapeutic, or diagnostic tool. While it could inform future rehabilitation protocols, it lacks a clear pathway to a proprietary product or licensable technology."
+      },
+      "market_size": {
+        "score": 3,
+        "reason": "The market is highly niche, limited specifically to patients suffering from the sequelae of optic neuritis, which represents a relatively small patient population compared to broader neuro-ophthalmology or vision impairment markets. While the finding is clinically significant for diagnosis, it lacks the broad addressable demand required for a high market size score."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "This is a fundamental clinical characterization study establishing a physiological correlation between optic neuritis and sensory deficit. While it identifies a potential diagnostic metric, the work remains at the basic research/proof-of-concept stage rather than being a developed diagnostic device or clinical tool."
+      },
+      "ip_strength": {
+        "score": 2,
+        "reason": "This is a clinical observational study describing a physiological phenomenon rather than a novel device, composition, or diagnostic method that is inherently patentable. The findings establish a correlation but do not present a proprietary technology or a unique, defensible platform."
+      }
+    },
+    "pi": "Netta Levin",
+    "pi_full_name": "Netta Levin",
+    "pi_email": "",
+    "pi_affiliation": "Department of Neurology, Hadassah Medical Organization and Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "14",
+    "prev_eval_model": "groq:openai/gpt-oss-20b",
+    "added_date": "2026-12-21",
+    "hts_score": 1,
+    "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a target to a disease or describe a testable assay; it appears to be a descriptive study of visual perception after optic neuritis.",
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
@@ -18582,65 +18648,6 @@
     "hts_score": 1,
     "hts_reason": "The title indicates this is a review paper ('the known and unknown links') rather than original research. It lacks a specific molecule/target and a described assay for HTS application.",
     "hts_eval_model": "gemma-4-26b-a4b-it"
-  },
-  {
-    "id": "pubmed_43210171",
-    "title": "Motion-in-Depth Perception Following Optic Neuritis.",
-    "authors": [
-      "Ruth Abulafia",
-      "Yael Backner",
-      "Ioav Chinchilla",
-      "Haya Glick-Shames",
-      "Atira S Bick",
-      "Adi Vaknin-Dembinsky",
-      "Alex R Wade",
-      "Netta Levin"
-    ],
-    "journal": "Investigative ophthalmology & visual science",
-    "date": "2026-12-10",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43210171/",
-    "source": "PubMed",
-    "score": 14,
-    "summary": "The study investigates how optic neuritis affects the ability to perceive motion in depth, a visual function that relies on complex neural processing. It examines changes in visual perception following inflammation of the optic nerve, shedding light on neural recovery and deficits.",
-    "opportunity": "Develop a diagnostic tool or therapeutic monitoring platform that quantifies motion-in-depth perception to assess and track recovery in optic neuritis patients.",
-    "fields": [
-      "Neuroscience",
-      "Diagnostics",
-      "Medical Device"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 3,
-        "reason": "The study appears to extend existing knowledge on visual perception deficits after optic neuritis, focusing on a specific aspect (motion-in-depth). It does not introduce a fundamentally new concept or technology, so its novelty is modest."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "The study appears to be basic neuroscience research on visual perception after optic neuritis, with no clear immediate product or licensable technology, and limited direct commercial application."
-      },
-      "market_size": {
-        "score": 3,
-        "reason": "The study addresses a specialized neuro-ophthalmological phenomenon with limited direct commercial applications, suggesting a small, niche market primarily for academic or specialized clinical research rather than a large, broadly addressable demand."
-      },
-      "trl": {
-        "score": 3,
-        "reason": "The study appears to be basic neuroscience research on visual perception in patients with optic neuritis, with no indication of prototype development, clinical trials, or commercial application. It is at an early laboratory stage (TRL 3)."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "The study appears to be basic neuroscience research on visual perception after optic neuritis, which is unlikely to yield novel, patent‑eligible inventions or defensible technology; it is more descriptive than innovative."
-      }
-    },
-    "pi": "Netta Levin",
-    "pi_full_name": "Netta Levin",
-    "pi_email": "",
-    "pi_affiliation": "Department of Neurology, Hadassah Medical Organization and Faculty of Medicine, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "groq:openai/gpt-oss-20b",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-21",
-    "hts_score": 1,
-    "hts_reason": "The paper does not identify a specific new molecule or target, nor does it link a target to a disease or describe a testable assay; it appears to be a descriptive study of visual perception after optic neuritis.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_43106177",
@@ -19488,58 +19495,6 @@
     "hts_score": 2,
     "hts_reason": "The paper focuses on nutritional physiology in honey bees rather than human disease pathology, lacking a druggable molecular target or a translational assay suitable for pharmaceutical HTS.",
     "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43225932",
-    "title": "Humans adaptively delay planning using cognitive maps.",
-    "authors": [
-      "Paul B Sharp",
-      "Eran Eldar"
-    ],
-    "journal": "Psychological science",
-    "date": "2026 Dec 22",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225932/",
-    "source": "PubMed",
-    "score": 13,
-    "summary": "This research reveals that humans strategically postpone complex planning until necessary, relying on internal cognitive maps to manage mental resources efficiently. By mapping how the brain balances effort and goal-directed action, the study provides a computational framework for understanding human decision-making processes.",
-    "opportunity": "These findings can be integrated into AI-driven neuro-feedback platforms and cognitive behavioral software to optimize workflow efficiency, training programs, and assistive tools for neurodivergent populations.",
-    "fields": [
-      "Software/AI",
-      "Neuroscience"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 4,
-        "reason": "While the paper provides a nuanced behavioral insight into cognitive science, it contributes incremental empirical evidence to existing models of cognitive mapping rather than introducing a novel technological or therapeutic platform. It lacks the immediate industrial or clinical application required to move beyond basic research novelty."
-      },
-      "commercial_potential": {
-        "score": 3,
-        "reason": "While this research provides valuable insights into cognitive neuroscience, it is foundational in nature and lacks a clear, direct path to a tangible product, therapeutic, or proprietary technology platform. Translating abstract findings on human cognitive mapping into an actionable commercial application would require significant further development and a defined use case in fields like AI interface design or neuro-rehabilitation."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "This is a fundamental cognitive neuroscience paper exploring basic behavioral mechanisms, which lacks direct commercial application or a defined addressable market. While the insights into cognitive mapping could theoretically inform future AI architectures, the research as presented is far too abstract and removed from industrial or clinical utility to offer significant market value."
-      },
-      "trl": {
-        "score": 2,
-        "reason": "This is fundamental cognitive neuroscience research focused on understanding theoretical mechanisms of human planning, which lacks immediate industrial or clinical application. It sits at a basic research stage and has not yet been translated into a diagnostic, therapeutic, or engineering tool."
-      },
-      "ip_strength": {
-        "score": 2,
-        "reason": "This paper describes fundamental research in cognitive neuroscience and behavioral psychology, which is generally considered non-patentable discovery of natural phenomena or human mental processes. The findings offer minimal direct IP defensibility, as they lack the technical utility or tangible apparatus required for strong patent protection."
-      }
-    },
-    "pi": "Eran Eldar",
-    "pi_full_name": "Eran Eldar",
-    "pi_email": "",
-    "pi_affiliation": "Department of Psychology, Hebrew University of Jerusalem.; Cognitive and Brain Sciences Departments, Hebrew University of Jerusalem.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 1,
-    "hts_reason": "The paper discusses adaptive planning using cognitive maps, which does not identify a specific new molecule or target, nor link it to a disease, and no assay or method is described for testing a molecular target.",
-    "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
     "id": "pubmed_43065438",
@@ -22501,6 +22456,59 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
+    "id": "pubmed_43242084",
+    "title": "Mental Health Literacy Among Older Arab Adults in Israel's Triangle Region: A Qualitative Study.",
+    "authors": [
+      "Ahlam Abu Fani",
+      "Hanan AboJabel"
+    ],
+    "journal": "Journal of gerontological social work",
+    "date": "2026 Dec 25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242084/",
+    "source": "PubMed",
+    "score": 9,
+    "summary": "This qualitative study examines how older Arab adults in Israel's Triangle region perceive and understand mental health issues. It identifies key barriers to care, including cultural stigma, the normalization of symptoms as aging, and a lack of awareness regarding available professional services.",
+    "opportunity": "Development of culturally tailored digital health platforms and AI-driven outreach tools designed to improve mental health literacy and service navigation within underserved or non-Westernized demographics.",
+    "fields": [
+      "Software/AI",
+      "Clinical",
+      "Other"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 2,
+        "reason": "The study is a qualitative descriptive analysis using an established framework (Jorm's) to document existing social phenomena rather than introducing a new methodology, technology, or scientific paradigm. While culturally valuable, it lacks the technical or conceptual breakthrough required for high scientific novelty."
+      },
+      "commercial_potential": {
+        "score": 2,
+        "reason": "This is a qualitative sociological study that provides academic insights into cultural perceptions rather than developing a proprietary technology, drug, or scalable digital therapeutic. While it informs public health strategy, it lacks the direct path to a protectable product or licensable intellectual property required for high commercial scoring."
+      },
+      "market_size": {
+        "score": 2,
+        "reason": "The study is a localized, qualitative academic inquiry focusing on a very small, specific demographic niche (20 elderly Arab adults in one sub-region), offering no evidence of a scalable commercial market or broad addressable demand."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is a qualitative social science study focused on understanding cultural perceptions and does not involve the development of a technical product, platform, or clinical intervention. It provides foundational insights for market sizing or localization but lacks a technological component to advance toward commercialization."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "The study is a qualitative sociological investigation of social perceptions and does not involve any proprietary technology, novel drug compounds, or patentable methodologies. There is no underlying technical innovation or intellectual property present to defend."
+      }
+    },
+    "pi": "Hanan AboJabel",
+    "pi_full_name": "Hanan AboJabel",
+    "pi_email": "",
+    "pi_affiliation": "Paul Baerwald School of Social Work and Social Welfare, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "7",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-28",
+    "hts_score": 1,
+    "hts_reason": "This paper is a qualitative study on mental health literacy and lacks a specific molecular target, a defined disease pathology for drug intervention, or any HTS-compatible assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43197236",
     "title": "Does the motor cortex draw on a wire plane? A diffeological model of the two-thirds power law.",
     "authors": [
@@ -22599,6 +22607,58 @@
     "added_date": "2026-12-15",
     "hts_score": 1,
     "hts_reason": "This paper is a discussion on clinical decision-making and ethical consent in a perioperative setting; it does not identify a molecular target, link a target to a disease, or describe a biological assay.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "pubmed_43156694",
+    "title": "\"First, do no harm\": a qualitative empirical ethics exploration of implementing a home-visitation program in a peripheral hospital setting.",
+    "authors": [
+      "L Shalev"
+    ],
+    "journal": "Frontiers in health services",
+    "date": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156694/",
+    "source": "PubMed",
+    "score": 9,
+    "summary": "This research investigates the ethical implications of implementing a hospital-led home-visitation program aimed at preventing childhood injuries in peripheral communities. The study uses qualitative analysis to evaluate how medical staff and families navigate principles like autonomy, non-maleficence, and social justice in a real-world setting.",
+    "opportunity": "The study highlights the need for digital health platforms and remote monitoring tools designed with ethical frameworks to support community-based preventative care and home-based clinical interventions.",
+    "fields": [
+      "Clinical",
+      "Software/AI",
+      "Other"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 3,
+        "reason": "The paper applies standard bioethical frameworks (Principlism) to a specific case study, which offers incremental descriptive value but lacks groundbreaking theoretical or methodological innovation. It does not introduce new scientific principles or technological advancements that shift the paradigm of the field."
+      },
+      "commercial_potential": {
+        "score": 1,
+        "reason": "This is a qualitative academic study on bioethical frameworks and does not describe a patentable technology, medical device, or scalable commercial product. The findings provide social/ethical insights rather than a licensable or industrially relevant asset."
+      },
+      "market_size": {
+        "score": 1,
+        "reason": "The paper is a qualitative ethical study rather than a commercial technology or therapeutic product, offering no scalable market opportunity or addressable industrial demand. It describes a specific hospital-based social program rather than a platform or product with quantifiable market value."
+      },
+      "trl": {
+        "score": 3,
+        "reason": "This is a qualitative socio-ethical analysis of an existing program rather than the development of a new technology or medical device. While it examines a real-world implementation, it functions as social science research rather than a technical advancement moving toward commercialization."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "The paper is a qualitative ethical analysis of a clinical service implementation and does not involve any novel technology, molecular entities, or proprietary methodologies capable of patent protection."
+      }
+    },
+    "pi": "L Shalev",
+    "pi_full_name": "L Shalev",
+    "pi_email": "",
+    "pi_affiliation": "School of Public Health, Hebrew University, Jerusalem, Israel.; Department of Social Work, Tel Hai University of Kiryat Shmona in the Galilee, Tel-Hai, Israel.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "16",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-15",
+    "hts_score": 1,
+    "hts_reason": "This paper is a qualitative ethics study regarding clinical implementation and does not identify molecular targets, specific disease mechanisms for drug discovery, or HTS-compatible assays.",
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
@@ -23592,122 +23652,6 @@
     "hts_eval_model": "gemini-3.1-flash-lite"
   },
   {
-    "id": "pubmed_43243999",
-    "title": "Corrigendum to \"Clinical and population genetic insights into primary complement component 2 (C2) deficiency: A founder variant in Ashkenazi Jews\" [Clin. Immunol. 287 (2026) 110758].",
-    "authors": [
-      "Oded Shamriz",
-      "Vered Molho-Pessach",
-      "Stephanie Benshushan",
-      "Amos J Simon",
-      "Odelia Orbaum-Harel",
-      "Enosh Askenasy",
-      "Maya Slovik",
-      "Avraham Shaag",
-      "Oded Volovelsky",
-      "Amir Shimonov",
-      "Yacov Berkun",
-      "Yuval Tal",
-      "Sigal Matza-Porges"
-    ],
-    "journal": "Clinical immunology (Orlando, Fla.)",
-    "date": "2026-12-28",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43243999/",
-    "source": "PubMed",
-    "score": 7,
-    "summary": "This document is a formal correction to a previously published research paper concerning genetic variations in the C2 complement component among the Ashkenazi Jewish population. It does not present new research findings but addresses errors in the original clinical and population genetic data.",
-    "opportunity": "There is no immediate commercial opportunity arising from this corrigendum, as it serves only to correct existing scientific literature.",
-    "fields": [
-      "Genomics",
-      "Immunology",
-      "Clinical"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 1,
-        "reason": "This is a corrigendum to a previously published paper, which by definition performs no new research and provides no novel scientific innovation."
-      },
-      "commercial_potential": {
-        "score": 1,
-        "reason": "This is a corrigendum to a previously published clinical genetics study, which represents a technical correction rather than a new technology, product, or actionable commercial asset."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "This is a corrigendum concerning a rare genetic deficiency (C2 deficiency) in a specific sub-population, representing an ultra-orphan condition with extremely limited commercial addressable demand. It lacks the scale, platform utility, or therapeutic breadth required to command a significant market opportunity."
-      },
-      "trl": {
-        "score": 2,
-        "reason": "This is a corrigendum to a clinical genetics study characterizing a founder variant, which describes biological discovery rather than the development of a therapeutic, diagnostic, or commercial technology. It contributes to fundamental knowledge of disease etiology but lacks any translational or TRL-advancing components."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This paper is a corrigendum to a clinical genetics study focused on describing a founder variant in a specific population, which represents fundamental observational research rather than a proprietary, patentable invention or technology platform."
-      }
-    },
-    "pi": "Sigal Matza-Porges",
-    "pi_full_name": "Sigal Matza-Porges",
-    "pi_email": "sigalpo@jmc.ac.il.",
-    "pi_affiliation": "Department of Genetics, Hadassah Medical Organization, Jerusalem, Israel; Department of Medical Laboratory Sciences, Jerusalem Multidisciplinary College, Jerusalem, Israel. Electronic address: sigalpo@jmc.ac.il.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 1,
-    "hts_reason": "This is a corrigendum to a clinical genetics paper and does not identify a druggable target, provide a disease-modifying molecule, or describe a screening assay suitable for HTS collaboration.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
-    "id": "pubmed_43242084",
-    "title": "Mental Health Literacy Among Older Arab Adults in Israel's Triangle Region: A Qualitative Study.",
-    "authors": [
-      "Ahlam Abu Fani",
-      "Hanan AboJabel"
-    ],
-    "journal": "Journal of gerontological social work",
-    "date": "2026 Dec 25",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43242084/",
-    "source": "PubMed",
-    "score": 7,
-    "summary": "This study examines the understanding and perception of mental health issues among older adults within the Arab-Israeli community in the Triangle region. It highlights cultural and social barriers that hinder the recognition and treatment of psychological conditions in this demographic.",
-    "opportunity": "The findings provide essential market intelligence for developing culturally adapted digital mental health platforms and telehealth solutions tailored for marginalized, high-barrier populations.",
-    "fields": [
-      "Clinical",
-      "Software/AI"
-    ],
-    "score_breakdown": {
-      "novelty": {
-        "score": 2,
-        "reason": "This study is a localized, descriptive qualitative analysis that lacks the technological innovation or novel clinical methodology required for high-impact investment potential. It contributes to sociological knowledge rather than providing a scalable, proprietary, or platform-enabling scientific breakthrough."
-      },
-      "commercial_potential": {
-        "score": 1,
-        "reason": "This is a descriptive qualitative study on cultural mental health literacy, which lacks an actionable intervention, proprietary technology, or scalable product model. It does not provide a roadmap for commercialization or intellectual property development."
-      },
-      "market_size": {
-        "score": 2,
-        "reason": "The study focuses on a highly localized, niche demographic (older Arab adults in Israel's Triangle region), which lacks the scalability and breadth required for a significant addressable market in a life-science or deep-tech investment context."
-      },
-      "trl": {
-        "score": 1,
-        "reason": "This is a descriptive qualitative study focused on social and psychological literacy, which produces insights for public health policy rather than developing a proprietary technology, platform, or commercializable product."
-      },
-      "ip_strength": {
-        "score": 1,
-        "reason": "This is a qualitative sociological study based on interviews, which produces descriptive, non-proprietary knowledge rather than a novel, patentable technological invention or platform."
-      }
-    },
-    "pi": "Hanan AboJabel",
-    "pi_full_name": "Hanan AboJabel",
-    "pi_email": "",
-    "pi_affiliation": "Paul Baerwald School of Social Work and Social Welfare, The Hebrew University of Jerusalem, Jerusalem, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
-    "added_date": "2026-12-28",
-    "hts_score": 1,
-    "hts_reason": "This paper is a qualitative study on mental health literacy and lacks a specific molecular target, a defined disease pathology for drug intervention, or any HTS-compatible assay.",
-    "hts_eval_model": "gemini-3.1-flash-lite"
-  },
-  {
     "id": "pubmed_43240290",
     "title": "Return visits among children with measles: a multicenter retrospective cohort study.",
     "authors": [
@@ -24264,6 +24208,71 @@
     "hts_eval_model": "groq:openai/gpt-oss-20b"
   },
   {
+    "id": "pubmed_43243999",
+    "title": "Corrigendum to \"Clinical and population genetic insights into primary complement component 2 (C2) deficiency: A founder variant in Ashkenazi Jews\" [Clin. Immunol. 287 (2026) 110758].",
+    "authors": [
+      "Oded Shamriz",
+      "Vered Molho-Pessach",
+      "Stephanie Benshushan",
+      "Amos J Simon",
+      "Odelia Orbaum-Harel",
+      "Enosh Askenasy",
+      "Maya Slovik",
+      "Avraham Shaag",
+      "Oded Volovelsky",
+      "Amir Shimonov",
+      "Yacov Berkun",
+      "Yuval Tal",
+      "Sigal Matza-Porges"
+    ],
+    "journal": "Clinical immunology (Orlando, Fla.)",
+    "date": "2026-12-28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243999/",
+    "source": "PubMed",
+    "score": 6,
+    "summary": "This document is a corrigendum, which is a formal correction to a previously published study regarding a genetic variant causing complement component 2 (C2) deficiency in Ashkenazi Jews. It provides technical updates or corrections to the original data rather than presenting new scientific discoveries.",
+    "opportunity": "The underlying research supports the development of targeted genetic screening panels and personalized immunology diagnostics for specific ethnic populations.",
+    "fields": [
+      "Genomics",
+      "Immunology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "score_breakdown": {
+      "novelty": {
+        "score": 1,
+        "reason": "This is a corrigendum, which is a formal correction to a previously published paper rather than a presentation of new scientific research or innovation. It holds zero scientific novelty as its purpose is to rectify errors in existing literature."
+      },
+      "commercial_potential": {
+        "score": 1,
+        "reason": "This is a corrigendum, which is a formal correction to a previously published academic paper rather than a presentation of new technology or a product. It carries no independent commercial or intellectual property value."
+      },
+      "market_size": {
+        "score": 1,
+        "reason": "This is a corrigendum to a scientific paper regarding a rare genetic deficiency, which identifies a niche clinical finding rather than describing a commercial product or a broad therapeutic market."
+      },
+      "trl": {
+        "score": 2,
+        "reason": "This is a corrigendum to a clinical/population genetics paper, which is basic academic research focused on identifying genetic variants rather than developing a therapeutic or diagnostic product. It represents foundational knowledge at the very early stages of the value chain."
+      },
+      "ip_strength": {
+        "score": 1,
+        "reason": "This is a corrigendum (an error correction) to a clinical and population genetics paper, which describes observational findings rather than a novel invention, platform, or therapeutic modality capable of IP protection."
+      }
+    },
+    "pi": "Sigal Matza-Porges",
+    "pi_full_name": "Sigal Matza-Porges",
+    "pi_email": "sigalpo@jmc.ac.il.",
+    "pi_affiliation": "Department of Genetics, Hadassah Medical Organization, Jerusalem, Israel; Department of Medical Laboratory Sciences, Jerusalem Multidisciplinary College, Jerusalem, Israel. Electronic address: sigalpo@jmc.ac.il.",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "7",
+    "prev_eval_model": "gemini-3.1-flash-lite",
+    "added_date": "2026-12-28",
+    "hts_score": 1,
+    "hts_reason": "This is a corrigendum to a clinical genetics paper and does not identify a druggable target, provide a disease-modifying molecule, or describe a screening assay suitable for HTS collaboration.",
+    "hts_eval_model": "gemini-3.1-flash-lite"
+  },
+  {
     "id": "pubmed_43236511",
     "title": "Unusual findings in a patient with vagally mediated atrioventricular block and atrial fibrillation.",
     "authors": [
@@ -24276,43 +24285,42 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43236511/",
     "source": "PubMed",
     "score": 6,
-    "summary": "This case study details the clinical presentation of a patient experiencing the rare concurrent occurrence of vagally mediated atrioventricular block and atrial fibrillation. The research highlights the complex diagnostic challenges in distinguishing between these potentially conflicting cardiac rhythm disturbances.",
-    "opportunity": "The findings support the development of AI-driven diagnostic software capable of analyzing complex ECG telemetry data to improve real-time differentiation between vagally mediated and pathological arrhythmias.",
+    "summary": "This paper describes a clinical case study of a patient experiencing a specific combination of heart rhythm disturbances mediated by the vagus nerve. It details unusual physiological interactions between atrial fibrillation and atrioventricular block in a single subject.",
+    "opportunity": "The findings could contribute to refining diagnostic algorithms or personalized cardiac monitoring protocols for autonomic dysfunction.",
     "fields": [
+      "Clinical",
       "Medical Device",
-      "Diagnostics",
-      "Software/AI",
-      "Clinical"
+      "Diagnostics"
     ],
     "score_breakdown": {
       "novelty": {
         "score": 2,
-        "reason": "This is a single-patient case report describing a clinical observation, which is inherently incremental and lacks the transformative technical or therapeutic innovation required for a higher novelty rating."
+        "reason": "The title indicates a clinical case report describing specific patient observations rather than the development of a new methodology, platform, or therapeutic breakthrough. While it may offer clinical insight, it lacks the fundamental scientific innovation required for high novelty scores."
       },
       "commercial_potential": {
         "score": 1,
-        "reason": "This is a single-patient clinical case report describing a rare physiological phenomenon, which lacks the scalability, intellectual property potential, or translational path required for a commercial life-science asset."
+        "reason": "This is a clinical case report describing an idiosyncratic patient presentation, which lacks the systematic data, scalable platform potential, or technological innovation required for commercialization."
       },
       "market_size": {
         "score": 1,
-        "reason": "This is a single-patient case report detailing a specific, unusual clinical presentation rather than a scalable technology, platform, or therapeutic solution with broad market potential."
+        "reason": "This is a single case report describing unusual clinical findings in one individual, which lacks any scalable commercial application or addressable market potential."
       },
       "trl": {
         "score": 1,
-        "reason": "This is a single-patient clinical case report describing a specific medical presentation, which lacks the scalability, technological intervention, or industrial application required for a higher TRL score."
+        "reason": "This is a clinical case report describing an observation in a single patient, which represents the most basic level of medical observation rather than a developed technology or intervention."
       },
       "ip_strength": {
         "score": 1,
-        "reason": "This paper is a clinical case report describing a specific patient presentation rather than an invention, discovery of a novel composition of matter, or a technical process, rendering it ineligible for IP protection."
+        "reason": "The title describes a clinical case report of unusual physiological observations, which constitutes medical knowledge rather than a patentable invention or a defensible technology."
       }
     },
     "pi": "Bernard Belhassen",
     "pi_full_name": "Bernard Belhassen",
     "pi_email": "",
     "pi_affiliation": "Heart Institute, Hadassah Medical Center, Jerusalem, Israel.; Gray Faculty of Medical and Health Sciences, Tel Aviv University, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "6",
+    "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-28",
     "hts_score": 2,
     "hts_reason": "The paper is a clinical case report and does not identify a specific druggable molecular target for HTS or describe a screening assay. It lacks two of the three required elements, focusing on clinical observation rather than translational molecular discovery.",
@@ -24879,42 +24887,43 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43238601/",
     "source": "PubMed",
     "score": 5,
-    "summary": "This paper reports a rare clinical case of a posterior calcaneal ganglion cyst exerting mechanical pressure on the sural nerve. It serves as a diagnostic case study detailing the anatomical presentation and potential nerve impairment associated with such localized soft-tissue growths.",
-    "opportunity": "The findings contribute to the knowledge base for diagnostic imaging and orthopedic surgical planning, potentially informing the development of specialized ultrasound or minimally invasive surgical tools for small-joint nerve decompression.",
+    "summary": "This clinical case report documents a rare ganglion cyst located at the heel that caused bone erosion and sural nerve compression. The patient was successfully treated through surgical excision, bone curettage, and the application of synthetic bone grafting.",
+    "opportunity": "The case highlights a niche clinical need for high-resolution point-of-care ultrasound and advanced synthetic bone graft materials for treating complex musculoskeletal cystic lesions.",
     "fields": [
-      "Clinical",
+      "Medical Device",
       "Imaging",
-      "Medical Device"
+      "Materials",
+      "Clinical"
     ],
     "score_breakdown": {
       "novelty": {
         "score": 1,
-        "reason": "This paper is a routine clinical case report describing a known pathology in a common anatomical location, offering no new scientific, diagnostic, or therapeutic innovation. It provides no novel insights or platform-enabling technology that would be considered groundbreaking or protectable in a deep-tech context."
+        "reason": "This is a clinical case report describing a rare anatomical occurrence rather than the development of new technology, methodologies, or scientific paradigms. It offers incremental diagnostic value to medical literature but lacks the groundbreaking innovation required for a high novelty score in a deep-tech context."
       },
       "commercial_potential": {
         "score": 1,
-        "reason": "This is a single-patient case report documenting a rare clinical anatomical presentation with no underlying proprietary technology, therapeutic platform, or scalable commercial invention."
+        "reason": "This is a clinical case report describing a rare pathological occurrence rather than a novel technology, device, or therapeutic platform. It offers diagnostic insight for clinicians but lacks any inherent commercializable intellectual property or scalable product potential."
       },
       "market_size": {
         "score": 1,
-        "reason": "This paper reports on a singular, rare clinical case study of a specific anatomical anomaly with no broader commercial application, platform potential, or scalable market demand."
+        "reason": "The paper is a case report describing a rare, singular clinical occurrence rather than a product, platform, or therapeutic class. There is no addressable market for a specific medical condition that is characterized by its rarity."
       },
       "trl": {
         "score": 1,
-        "reason": "This is a single-patient clinical case report describing a standard surgical diagnostic and treatment outcome, which does not constitute a new technology or a scalable innovation."
+        "reason": "This is a clinical case report documenting a single patient occurrence rather than a new technology, device, or therapeutic intervention. It describes existing diagnostic and surgical standards applied to a rare pathology, offering no new technological development to advance toward commercialization."
       },
       "ip_strength": {
         "score": 1,
-        "reason": "This is a clinical case report describing a medical observation, which lacks the novelty, inventive step, and industrial application required for patent protection or defensibility."
+        "reason": "This is a clinical case report describing a rare patient presentation and standard surgical intervention, which lacks any novel therapeutic, device, or platform technology capable of being patented or defended."
       }
     },
     "pi": "Hani Robinson",
     "pi_full_name": "Hani Robinson",
     "pi_email": "",
     "pi_affiliation": "Department of Dermatology, Hadassah Medical Center, Jerusalem 9112001, Israel.",
-    "eval_model": "gemini-3.1-flash-lite",
-    "prev_score": "",
-    "prev_eval_model": "",
+    "eval_model": "gemma-4-26b-a4b-it",
+    "prev_score": "5",
+    "prev_eval_model": "gemini-3.1-flash-lite",
     "added_date": "2026-12-28",
     "hts_score": 1,
     "hts_reason": "This is a clinical case report describing a localized anatomical pathology (ganglion cyst) rather than a molecular target, disease mechanism, or HTS-compatible assay.",
